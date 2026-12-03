@@ -1,0 +1,61 @@
+extends Node
+## Autoload GameData — reads JSON content tables once at startup.
+## All game numbers live in res://data, never hardcoded (GDD §14).
+
+const INGREDIENTS_PATH := "res://data/ingredients.json"
+const RECIPES_PATH := "res://data/recipes.json"
+
+var ingredients := {}   # id -> ingredient dict
+var recipes := []        # array of recipe dicts
+
+
+func _ready() -> void:
+	ingredients = _index_by_id(_load_json(INGREDIENTS_PATH))
+	recipes = _load_json(RECIPES_PATH)
+
+
+func ingredient(id: String) -> Dictionary:
+	return ingredients.get(id, {})
+
+
+func ingredient_color(id: String) -> Color:
+	var arr: Array = ingredient(id).get("color", [0.5, 0.5, 0.5])
+	return Color(arr[0], arr[1], arr[2])
+
+
+func recipe_for(combo: Array) -> Dictionary:
+	## Find a recipe whose combo matches the ordered (or unordered) ingredients.
+	for r in recipes:
+		var expected: Array = r.get("combo", [])
+		if expected.size() != combo.size():
+			continue
+		if r.get("order_matters", true):
+			if expected == combo:
+				return r
+		else:
+			var a := expected.duplicate()
+			var b := combo.duplicate()
+			a.sort()
+			b.sort()
+			if a == b:
+				return r
+	return {}
+
+
+func _load_json(path: String) -> Variant:
+	var f := FileAccess.open(path, FileAccess.READ)
+	if f == null:
+		push_error("GameData: cannot open %s" % path)
+		return []
+	var parsed = JSON.parse_string(f.get_as_text())
+	if parsed == null:
+		push_error("GameData: bad JSON in %s" % path)
+		return []
+	return parsed
+
+
+func _index_by_id(arr: Array) -> Dictionary:
+	var d := {}
+	for item in arr:
+		d[item.get("id", "")] = item
+	return d

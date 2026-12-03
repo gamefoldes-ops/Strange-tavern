@@ -1,0 +1,12 @@
+[
+  { "id": "water",   "name": "Ключевая вода",   "color": [0.55, 0.75, 0.9], "category": "liquid", "hint_type": "color", "hint_text": "Прозрачная, холодная", "stench": 0.0, "tier": 1 },
+  { "id": "malt",    "name": "Солод",           "color": [0.78, 0.6, 0.32], "category": "grain",  "hint_type": "color", "hint_text": "Соломенного цвета",  "stench": 0.1, "tier": 1 },
+  { "id": "hops",    "name": "Хмель",           "color": [0.6, 0.75, 0.35], "category": "herb",   "hint_type": "smell", "hint_text": "Терпко пахнет",     "stench": 0.2, "tier": 1 },
+  { "id": "yeast",   "name": "Дрожжи",          "color": [0.9, 0.85, 0.6],  "category": "living", "hint_type": "feel",  "hint_text": "Шевелятся",          "stench": 0.3, "tier": 1 },
+  { "id": "wheat",   "name": "Мягкое зерно",    "color": [0.85, 0.78, 0.5], "category": "grain",  "hint_type": "color", "hint_text": "Бледное, мутное",    "stench": 0.1, "tier": 1 },
+  { "id": "berries", "name": "Лесные ягоды",    "color": [0.65, 0.15, 0.3], "category": "fruit",  "hint_type": "color", "hint_text": "Тёмно-красные",      "stench": 0.15, "tier": 2 },
+  { "id": "honey",   "name": "Тёмный мёд",      "color": [0.75, 0.5, 0.15], "category": "sweet",  "hint_type": "smell", "hint_text": "Сладко-тяжёлый",     "stench": 0.2, "tier": 2 },
+  { "id": "ashcap",  "name": "Пепельный гриб",  "color": [0.5, 0.48, 0.5],  "category": "fungus", "hint_type": "smell", "hint_text": "Пахнет костром",     "stench": 0.5, "tier": 2 },
+  { "id": "dreamroot", "name": "Корень грёз",   "color": [0.45, 0.3, 0.7],  "category": "root",   "hint_type": "feel",  "hint_text": "Тёплый на ощупь",    "stench": 0.6, "tier": 3 },
+  { "id": "ironbark", "name": "Железная кора",  "color": [0.4, 0.35, 0.3],  "category": "bark",   "hint_type": "feel",  "hint_text": "Твёрдая, холодная",  "stench": 0.35, "tier": 2 }
+]

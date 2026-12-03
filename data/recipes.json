@@ -1,0 +1,74 @@
+[
+  {
+    "id": "lager",
+    "name": "Повседневный лагер",
+    "type": "beer",
+    "combo": ["water", "malt", "yeast"],
+    "order_matters": true,
+    "target_steam_color": [0.55, 0.75, 0.35],
+    "base_price": 4,
+    "effect_text": "Пенистое и честное."
+  },
+  {
+    "id": "dark_ale",
+    "name": "Тёмный эль",
+    "type": "beer",
+    "combo": ["water", "malt", "hops", "yeast"],
+    "order_matters": true,
+    "target_steam_color": [0.35, 0.55, 0.25],
+    "base_price": 6,
+    "effect_text": "Терпкое, тянет в сон."
+  },
+  {
+    "id": "wheat_beer",
+    "name": "Пшеничное",
+    "type": "beer",
+    "combo": ["water", "wheat", "yeast"],
+    "order_matters": true,
+    "target_steam_color": [0.8, 0.78, 0.45],
+    "base_price": 5,
+    "effect_text": "Мутное, мягкое."
+  },
+  {
+    "id": "berry_stout",
+    "name": "Ягодный стаут",
+    "type": "beer",
+    "combo": ["water", "malt", "berries", "yeast"],
+    "order_matters": true,
+    "target_steam_color": [0.6, 0.25, 0.35],
+    "base_price": 8,
+    "effect_text": "Сладковатое, тяжёлое."
+  },
+  {
+    "id": "honey_brew",
+    "name": "Медовуха",
+    "type": "beer",
+    "combo": ["water", "honey", "yeast"],
+    "order_matters": true,
+    "target_steam_color": [0.85, 0.6, 0.2],
+    "base_price": 7,
+    "effect_text": "Пьянит быстрее, чем кажется."
+  },
+  {
+    "id": "dream_draught",
+    "name": "Напиток грёз",
+    "type": "potion",
+    "combo": ["water", "dreamroot", "honey"],
+    "order_matters": true,
+    "target_steam_color": [0.5, 0.35, 0.75],
+    "base_price": 30,
+    "stench": 0.6,
+    "effect_text": "Усыпляет и показывает мать."
+  },
+  {
+    "id": "iron_tonic",
+    "name": "Железный тоник",
+    "type": "potion",
+    "combo": ["water", "ironbark", "ashcap"],
+    "order_matters": true,
+    "target_steam_color": [0.45, 0.42, 0.35],
+    "base_price": 26,
+    "stench": 0.5,
+    "effect_text": "Крепит кости, воняет костром."
+  }
+]
