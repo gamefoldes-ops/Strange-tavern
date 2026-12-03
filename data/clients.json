@@ -1,0 +1,7 @@
+[
+  { "id": "bruno",  "name": "Бруно-шахтёр",   "color": [0.75, 0.3, 0.25], "wants": "lager",       "line": "Кружку настоящего, не вашу бурду!", "pay": 5,  "patience": 45 },
+  { "id": "greta",  "name": "Грета",          "color": [0.3, 0.55, 0.4],  "wants": "wheat_beer",  "line": "Пшеничного, как в прошлый раз.",    "pay": 6,  "patience": 40 },
+  { "id": "thor",   "name": "Тор каменщик",   "color": [0.5, 0.45, 0.6],  "wants": "dark_ale",    "line": "Тёмного. И побыстрей, стена ждёт.",  "pay": 7,  "patience": 35 },
+  { "id": "old_mila", "name": "Мила",         "color": [0.7, 0.6, 0.35],  "wants": "berry_stout", "line": "Вечер, ягоды, стаут — красота.",     "pay": 9,  "patience": 50 },
+  { "id": "captain", "name": "Капитан стражи", "color": [0.85, 0.8, 0.5], "wants": "honey_brew", "line": "Медовухи. И чтобы никто не видел.", "pay": 12, "patience": 30 }
+]

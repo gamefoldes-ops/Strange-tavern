@@ -4,7 +4,9 @@ extends Node
 
 signal money_changed(amount: int)
 signal item_added(item_id: String, count: int)
+signal item_removed(item_id: String, count: int)
 signal suspicion_changed(value: float)
+signal message(text: String)
 
 var money: int = 20
 var suspicion: float = 0.0  # 0..100, no number on HUD in final (read via world)
@@ -30,6 +32,7 @@ func remove_item(id: String, count: int = 1) -> bool:
 	inventory[id] = inventory.get(id, 0) - count
 	if inventory[id] <= 0:
 		inventory.erase(id)
+	item_removed.emit(id, count)
 	return true
 
 
@@ -45,3 +48,7 @@ func add_money(delta: int) -> void:
 func add_suspicion(delta: float) -> void:
 	suspicion = clampf(suspicion + delta, 0.0, 100.0)
 	suspicion_changed.emit(suspicion)
+
+
+func say(text: String) -> void:
+	message.emit(text)

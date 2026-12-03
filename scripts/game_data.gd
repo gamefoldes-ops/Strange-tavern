@@ -4,14 +4,24 @@ extends Node
 
 const INGREDIENTS_PATH := "res://data/ingredients.json"
 const RECIPES_PATH := "res://data/recipes.json"
+const CLIENTS_PATH := "res://data/clients.json"
 
 var ingredients := {}   # id -> ingredient dict
 var recipes := []        # array of recipe dicts
+var clients := []        # array of client dicts
 
 
 func _ready() -> void:
 	ingredients = _index_by_id(_load_json(INGREDIENTS_PATH))
 	recipes = _load_json(RECIPES_PATH)
+	clients = _load_json(CLIENTS_PATH)
+
+
+func recipe_by_id(id: String) -> Dictionary:
+	for r in recipes:
+		if r.get("id", "") == id:
+			return r
+	return {}
 
 
 func ingredient(id: String) -> Dictionary:

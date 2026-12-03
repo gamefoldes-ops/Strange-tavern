@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/customer.gd" id="1_cu"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_cust"]
+size = Vector3(0.6, 1.2, 0.4)
+
+[node name="Customer" type="Node3D"]
+script = ExtResource("1_cu")
+
+[node name="Body" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0)
+mesh = SubResource("BoxMesh_cust")
+
+[node name="Bubble" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
+pixel_size = 0.008
+outline_size = 12
+outline_modulate = Color(0, 0, 0, 0.7)
+billboard_mode = 2
+text = ""
