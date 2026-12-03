@@ -8,5 +8,9 @@
   { "id": "honey",   "name": "Тёмный мёд",      "color": [0.75, 0.5, 0.15], "category": "sweet",  "hint_type": "smell", "hint_text": "Сладко-тяжёлый",     "stench": 0.2, "tier": 2 },
   { "id": "ashcap",  "name": "Пепельный гриб",  "color": [0.5, 0.48, 0.5],  "category": "fungus", "hint_type": "smell", "hint_text": "Пахнет костром",     "stench": 0.5, "tier": 2 },
   { "id": "dreamroot", "name": "Корень грёз",   "color": [0.45, 0.3, 0.7],  "category": "root",   "hint_type": "feel",  "hint_text": "Тёплый на ощупь",    "stench": 0.6, "tier": 3 },
-  { "id": "ironbark", "name": "Железная кора",  "color": [0.4, 0.35, 0.3],  "category": "bark",   "hint_type": "feel",  "hint_text": "Твёрдая, холодная",  "stench": 0.35, "tier": 2 }
+  { "id": "ironbark", "name": "Железная кора",  "color": [0.4, 0.35, 0.3],  "category": "bark",   "hint_type": "feel",  "hint_text": "Твёрдая, холодная",  "stench": 0.35, "tier": 2 },
+  { "id": "bourbon",  "name": "Бурбон",         "color": [0.62, 0.32, 0.12],"category": "liquid", "hint_type": "color", "hint_text": "Янтарное, дымное",   "stench": 0.25, "tier": 2 },
+  { "id": "wine",     "name": "Вино",           "color": [0.55, 0.12, 0.24],"category": "liquid", "hint_type": "color", "hint_text": "Тёмное, кислое",     "stench": 0.15, "tier": 2 },
+  { "id": "moonshine","name": "Самогон",        "color": [0.86, 0.86, 0.82],"category": "liquid", "hint_type": "feel",  "hint_text": "Прозрачное, жгучее", "stench": 0.45, "tier": 3 },
+  { "id": "butterfly","name": "Бабочки",        "color": [0.35, 0.7, 0.9],  "category": "rare",   "hint_type": "smell", "hint_text": "Дурманит, блестит",  "stench": 0.55, "tier": 3 }
 ]

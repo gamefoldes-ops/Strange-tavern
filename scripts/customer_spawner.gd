@@ -14,6 +14,7 @@ extends Node3D
 
 
 func _ready() -> void:
+	add_to_group("spawner")
 	_schedule(first_delay)
 
 
@@ -23,13 +24,21 @@ func _schedule(after: float) -> void:
 
 
 func _try_spawn() -> void:
+	# Arrivals are off until enabled via the cheat panel (GameState flag).
+	if GameState.customers_enabled:
+		spawn_one()
+	_schedule(randf_range(min_gap, max_gap))
+
+
+## Spawn one customer if there is room. Works regardless of the auto flag so
+## the cheat panel can summon customers on demand. Returns true if spawned.
+func spawn_one() -> bool:
 	var present := get_tree().get_nodes_in_group("customers").size()
 	if present >= max_customers or GameData.clients.is_empty():
-		_schedule(min_gap)
-		return
+		return false
 	var client: Dictionary = GameData.clients.pick_random()
 	var slot := queue_start + queue_step * present
 	var cust := preload("res://scenes/customer.tscn").instantiate()
 	_parent.add_child(cust)  # ready runs synchronously, @onready vars are set
 	cust.setup(client, slot, door)
-	_schedule(randf_range(min_gap, max_gap))
+	return true

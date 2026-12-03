@@ -40,6 +40,21 @@ func recipe_by_id(id: String) -> Dictionary:
 	return {}
 
 
+func alchemy_recipes() -> Array:
+	## Potion recipes (the alchemy tree), sorted by tier then name.
+	var out := []
+	for r in recipes:
+		if r.get("type", "") == "potion":
+			out.append(r)
+	out.sort_custom(func(a, b):
+		var ta := int(a.get("tier", 1))
+		var tb := int(b.get("tier", 1))
+		if ta != tb:
+			return ta < tb
+		return str(a.get("name", "")) < str(b.get("name", "")))
+	return out
+
+
 func ingredient(id: String) -> Dictionary:
 	return ingredients.get(id, {})
 

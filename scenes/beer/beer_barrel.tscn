@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/beer/beer_barrel.gd" id="1_bar"]
+[ext_resource type="PackedScene" path="res://assets/models/superboshka.glb" id="2_glb"]
+
+[node name="BeerBarrel" type="StaticBody3D"]
+script = ExtResource("1_bar")
+
+[node name="Model" parent="." instance=ExtResource("2_glb")]

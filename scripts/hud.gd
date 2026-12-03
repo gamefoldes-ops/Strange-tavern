@@ -5,6 +5,7 @@ extends CanvasLayer
 
 var _top: Label
 var _msg: Label
+var _hint: Label
 
 
 func _ready() -> void:
@@ -19,6 +20,17 @@ func _ready() -> void:
 	_top.position = Vector2(16, 12)
 	_top.add_theme_font_size_override("font_size", 18)
 	root.add_child(_top)
+
+	_hint = Label.new()
+	_hint.set_anchors_preset(Control.PRESET_TOP_RIGHT)
+	_hint.offset_left = -220
+	_hint.offset_top = 12
+	_hint.offset_right = -12
+	_hint.offset_bottom = 36
+	_hint.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	_hint.add_theme_font_size_override("font_size", 14)
+	_hint.modulate = Color(1, 1, 1, 0.5)
+	root.add_child(_hint)
 
 	_msg = Label.new()
 	_msg.set_anchors_preset(Control.PRESET_CENTER_BOTTOM)
@@ -39,8 +51,11 @@ func _ready() -> void:
 
 func _refresh() -> void:
 	var beer: int = int(GameState.inventory.get("beer", 0))
-	_top.text = "Монеты: %d    Бочки пива: %d    Подозрение: %d" % [
-		GameState.money, beer, int(GameState.suspicion)]
+	var line := "Монеты: %d    Бочки пива: %d" % [GameState.money, beer]
+	if GameState.suspicion_enabled:
+		line += "    Подозрение: %d" % int(GameState.suspicion)
+	_top.text = line
+	_hint.text = "ЧИТ-ПАНЕЛЬ: F1"
 
 
 func _show_msg(text: String) -> void:

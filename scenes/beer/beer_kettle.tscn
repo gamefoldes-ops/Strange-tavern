@@ -1,18 +1,15 @@
 [gd_scene load_steps=5 format=3]
 
 [ext_resource type="Script" path="res://scripts/beer/beer_kettle.gd" id="1_k"]
-[ext_resource type="PackedScene" path="res://assets/models/kotel.fbx" id="2_kotel"]
-[ext_resource type="Texture2D" path="res://assets/textures/metal.png" id="3_metal"]
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_metal"]
-albedo_texture = ExtResource("3_metal")
-metallic = 0.4
-roughness = 0.55
+[ext_resource type="PackedScene" path="res://assets/models/kotel2.glb" id="2_kotel"]
+[ext_resource type="PackedScene" path="res://assets/models/kotel_lid.glb" id="4_lid"]
+[ext_resource type="PackedScene" path="res://assets/models/kostyor.glb" id="5_fire"]
 
 [node name="BeerKettle" type="StaticBody3D"]
 script = ExtResource("1_k")
 
 [node name="Kotel" parent="." instance=ExtResource("2_kotel")]
 
-[node name="Cylinder" parent="Kotel"]
-material_override = SubResource("StandardMaterial3D_metal")
+[node name="Lid" parent="." instance=ExtResource("4_lid")]
+
+[node name="Fire" parent="." instance=ExtResource("5_fire")]

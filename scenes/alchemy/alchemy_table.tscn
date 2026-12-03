@@ -1,0 +1,25 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/alchemy/alchemy_table.gd" id="1_a"]
+[ext_resource type="PackedScene" path="res://assets/models/kotel.fbx" id="2_kotel"]
+[ext_resource type="Texture2D" path="res://assets/textures/metal.png" id="3_metal"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_metal"]
+albedo_texture = ExtResource("3_metal")
+metallic = 0.4
+roughness = 0.55
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_table"]
+size = Vector3(2.1, 0.92, 1.2)
+
+[node name="AlchemyTable" type="StaticBody3D"]
+script = ExtResource("1_a")
+
+[node name="Kotel" parent="." instance=ExtResource("2_kotel")]
+
+[node name="Cylinder" parent="Kotel"]
+material_override = SubResource("StandardMaterial3D_metal")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46, 0)
+shape = SubResource("BoxShape3D_table")

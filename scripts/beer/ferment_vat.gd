@@ -27,13 +27,10 @@ func _ready() -> void:
 	_top_y = body.global_position.y + aabb.position.y + aabb.size.y
 	_liquid = MeshInstance3D.new()
 	var mesh := CylinderMesh.new()
-	mesh.top_radius = minf(aabb.size.x, aabb.size.z) * 0.35
+	mesh.top_radius = minf(aabb.size.x, aabb.size.z) * 0.32
 	mesh.bottom_radius = mesh.top_radius
 	mesh.height = 0.03
-	var mat := StandardMaterial3D.new()
-	mat.albedo_color = C_WORT
-	mat.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
-	_liquid.material_override = mat
+	_liquid.material_override = PsxTex.psx_material(PsxTex.liquid(2718, 32, 0.14, 12), C_WORT)
 	_liquid.mesh = mesh
 	_liquid.position = Vector3(0, _top_y + 0.02, 0)
 	_liquid.visible = false

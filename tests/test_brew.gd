@@ -28,10 +28,15 @@ func _ready() -> void:
 	var stench: float = BrewLogic.combo_stench(["water", "dreamroot", "honey"])
 	checks += 1; fails += _expect(stench > 0.2 and stench < 0.4, "potion combo stench ~0.27")
 
-	# integration: boot the real scene, let the spawner run
+	# integration: boot the real scene, spawn via spawner (auto-arrival is off)
 	var main: Node = load("res://scenes/main.tscn").instantiate()
 	add_child(main)
-	await get_tree().create_timer(5.0).timeout
+	await get_tree().physics_frame
+	var spawner: Node = get_tree().get_first_node_in_group("spawner")
+	checks += 1; fails += _expect(spawner != null, "spawner registered")
+	if spawner != null:
+		checks += 1; fails += _expect(spawner.spawn_one(), "spawner.spawn_one() works")
+	await get_tree().physics_frame
 	var custs := get_tree().get_nodes_in_group("customers")
 	checks += 1; fails += _expect(custs.size() >= 1, "spawner created %d customer(s)" % custs.size())
 	if not custs.is_empty():

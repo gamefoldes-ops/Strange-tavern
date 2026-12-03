@@ -63,6 +63,17 @@ static func brew(combo: Array, hold: float, timing: float) -> BrewResult:
 	return r
 
 
+static func brew_sequence(combo: Array, step_scores: Array, drain_timing: float) -> BrewResult:
+	## KCD-style run: each ingredient was boiled to some quality (step_scores ->
+	## strength = mean reaction), then a final draw sets purity (drain_timing).
+	## A weak draw (<0.25) or wrong order still yields slop, never an empty run.
+	var s := 0.0
+	for x in step_scores:
+		s += float(x)
+	var strength := s / step_scores.size() if not step_scores.is_empty() else 0.5
+	return brew(combo, strength, drain_timing)
+
+
 static func _quality_label(strength: float, purity: float) -> String:
 	var score := (strength + purity) * 0.5
 	if score >= 0.85:
