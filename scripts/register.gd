@@ -42,4 +42,4 @@ func _nearest_waiting() -> Node:
 
 
 func _pname(id: String) -> String:
-	return GameData.recipe_by_id(id).get("name", id)
+	return GameData.product_name(id)

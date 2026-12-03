@@ -1,0 +1,10 @@
+{
+  "boil_seconds": 18,
+  "overcook_grace": 12,
+  "foam_period": 2.6,
+  "hop_additions": 2,
+  "ferment_seconds": 40,
+  "barrels_per_batch": 4,
+  "bonus_barrel_quality": 0.8,
+  "needs": { "water": 1, "malt": 1 }
+}

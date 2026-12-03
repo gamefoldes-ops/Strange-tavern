@@ -85,5 +85,4 @@ func _walk_to(point: Vector3, delta: float) -> bool:
 
 
 func _product_name(id: String) -> String:
-	var r := GameData.recipe_by_id(id)
-	return r.get("name", id)
+	return GameData.product_name(id)

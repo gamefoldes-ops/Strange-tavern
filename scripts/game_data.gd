@@ -5,16 +5,32 @@ extends Node
 const INGREDIENTS_PATH := "res://data/ingredients.json"
 const RECIPES_PATH := "res://data/recipes.json"
 const CLIENTS_PATH := "res://data/clients.json"
+const BEER_PROCESS_PATH := "res://data/beer_process.json"
+const PRODUCTS_PATH := "res://data/products.json"
 
 var ingredients := {}   # id -> ingredient dict
 var recipes := []        # array of recipe dicts
 var clients := []        # array of client dicts
+var beer_process := {}   # beer brewing pipeline constants
+var products := {}       # id -> {name}
 
 
 func _ready() -> void:
 	ingredients = _index_by_id(_load_json(INGREDIENTS_PATH))
 	recipes = _load_json(RECIPES_PATH)
 	clients = _load_json(CLIENTS_PATH)
+	beer_process = _load_json(BEER_PROCESS_PATH)
+	products = _load_json(PRODUCTS_PATH)
+
+
+func bp(key: String, fallback: float = 0.0) -> float:
+	return float(beer_process.get(key, fallback))
+
+
+func product_name(id: String) -> String:
+	if products.has(id):
+		return products[id].get("name", id)
+	return recipe_by_id(id).get("name", id)
 
 
 func recipe_by_id(id: String) -> Dictionary:

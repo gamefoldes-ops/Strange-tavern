@@ -1,0 +1,33 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/beer/ferment_vat.gd" id="1_v"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wood"]
+albedo_color = Color(0.4, 0.27, 0.15, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_vat"]
+material = SubResource("StandardMaterial3D_wood")
+size = Vector3(1, 1.2, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vat"]
+size = Vector3(1, 1.2, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_tube"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.35
+
+[node name="FermentVat" type="StaticBody3D"]
+script = ExtResource("1_v")
+
+[node name="Body" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0)
+mesh = SubResource("BoxMesh_vat")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0)
+shape = SubResource("BoxShape3D_vat")
+
+[node name="AirlockTube" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3, 1.45, 0.3)
+mesh = SubResource("CylinderMesh_tube")

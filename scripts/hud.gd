@@ -38,7 +38,9 @@ func _ready() -> void:
 
 
 func _refresh() -> void:
-	_top.text = "Монеты: %d    Подозрение: %d" % [GameState.money, int(GameState.suspicion)]
+	var beer: int = int(GameState.inventory.get("beer", 0))
+	_top.text = "Монеты: %d    Бочки пива: %d    Подозрение: %d" % [
+		GameState.money, beer, int(GameState.suspicion)]
 
 
 func _show_msg(text: String) -> void:
