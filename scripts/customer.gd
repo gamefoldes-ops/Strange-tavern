@@ -19,6 +19,8 @@ extends Node3D
 ## the corpus lines, guest_witness.gd sees/hears/remembers; the public probes
 ## below (witness, hear_rumor, personal_suspicion, alert_text) forward to them.
 
+const TableAvoid := preload("res://scripts/tavern/table_avoid.gd")
+
 enum State { WALK_IN, WAIT, WALK_TO_TABLE, SIT, DRINK, LEAVE }
 
 const WALK_SPEED := 1.6
@@ -684,7 +686,10 @@ func _walk_to(point: Vector3, speed: float, delta: float) -> bool:
 	var to := Vector3(point.x - flat.x, 0.0, point.z - flat.z)
 	if to.length() < 0.15:
 		return true
-	var dir := to.normalized()
+	# round the tables, never through them (the centre table above all)
+	var dir := TableAvoid.heading(get_tree(), flat, point)
+	if dir == Vector3.ZERO:
+		dir = to.normalized()
 	_walking = true
 	global_position = flat + dir * speed * delta
 	rotation.y = atan2(dir.x, dir.z)

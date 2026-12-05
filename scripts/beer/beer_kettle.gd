@@ -1310,9 +1310,9 @@ func _fit_ladle() -> void:
 		var longest: float = maxf(bb.size.x, maxf(bb.size.y, bb.size.z))
 		if longest > 0.001:
 			_ladle.scale *= plen / longest
-		# handle runs along the model's long axis; stand it up and tip the bowl inward.
-		# The offset along x is the orbit radius: the Y-turn of the pivot then walks
-		# the bowl around the wall instead of spinning it on the pot's spindle.
+		# scoop down, handle up at 18° off vertical (checked against the raw model:
+		# at +90 the scoop lands on TOP and hangs over the rim). The x offset is
+		# the orbit radius: the pivot's Y-turn walks the scoop around the pot.
 		_ladle.rotation = Vector3(deg_to_rad(-72.0), 0.0, 0.0)
 		_ladle.position = Vector3(_bore_r * 0.5, 0.0, 0.0)
 		bb = _aabb_of(_ladle)

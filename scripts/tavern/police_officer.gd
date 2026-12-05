@@ -11,6 +11,8 @@ extends Node3D
 ## then he says how it ended (police_resolution) and leaves. Numbers:
 ## data/suspicion.json "police".
 
+const TableAvoid := preload("res://scripts/tavern/table_avoid.gd")
+
 const DialogueBook := preload("res://scripts/tavern/dialogue_book.gd")
 const Suspicion := preload("res://scripts/tavern/suspicion.gd")
 const Alibi := preload("res://scripts/tavern/alibi.gd")
@@ -181,7 +183,9 @@ func _walk_to(point: Vector3, speed: float, delta: float) -> bool:
 	var to := point - flat
 	if to.length() < 0.2:
 		return true
-	var dir := to.normalized()
+	var dir := TableAvoid.heading(get_tree(), flat, point)
+	if dir == Vector3.ZERO:
+		dir = Vector3(to.x, 0.0, to.z).normalized()
 	_walking = true
 	global_position = flat + dir * speed * delta
 	rotation.y = atan2(dir.x, dir.z)
