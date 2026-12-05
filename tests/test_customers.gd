@@ -346,7 +346,10 @@ func _check_seats(tables: Array, chairs: Array) -> void:
 			continue
 		checks += 1
 		fails += _expect(c.top_y > 0.25 and c.top_y < 0.7, "%s seat at sane height (%.2f m)" % [c.name, c.top_y])
-		var d: float = c.global_position.distance_to(c.table.global_position)
+		var tc: Vector3 = c.pair_centre
+		if tc == Vector3.INF:
+			tc = c.table.center_point() if c.table.has_method("center_point") else c.table.global_position
+		var d: float = Vector2(c.global_position.x - tc.x, c.global_position.z - tc.z).length()
 		var model: Node3D = c.table.get_node_or_null("Model")
 		var widest := 0.0
 		if model != null:
@@ -356,7 +359,9 @@ func _check_seats(tables: Array, chairs: Array) -> void:
 		fails += _expect(widest <= 0.0 or d > widest * 0.46,
 			"%s clears the tabletop edge (d=%.2f, table %.2f m)" % [c.name, d, widest])
 		checks += 1
-		var away: Vector3 = (c.table.global_position - c.global_position).normalized()
+		var away: Vector3 = tc - c.global_position
+		away.y = 0.0
+		away = away.normalized()
 		fails += _expect(away.dot(c.facing) > 0.9, "%s faces the table" % c.name)
 	var t0: Node = tables[0]
 	var m0: Node3D = t0.get_node_or_null("Model")

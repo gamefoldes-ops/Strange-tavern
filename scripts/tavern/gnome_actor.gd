@@ -193,6 +193,9 @@ func _build_elf(ps: PackedScene, target_h: float, tint: Color) -> bool:
 	var s := target_h / (hi.y - lo.y)
 	var c := (lo + hi) * 0.5
 	var cloak := ELF_CLOAK if tint.a <= 0.0 else tint
+	# pale client colours blew out under the torchlight and read as a blank
+	# white model; deepening the robe keeps its hue in the warm hall
+	cloak = cloak.darkened(0.45)
 	var mat_cloak := _flat(cloak)
 	var mat_skin := _flat(ELF_SKIN)
 	_wrap = Node3D.new()
