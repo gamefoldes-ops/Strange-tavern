@@ -1360,7 +1360,10 @@ func _drop_point(kind: String) -> Vector3:
 ## Vector3(...) lines for the scene; leaving the mode with F3 also saves.
 ## Shift+Backspace deletes the file and F5 returns the scene values. The file
 ## wins over the scene, so bake the numbers and delete it.
+## res://data/carry_pose.cfg ships the common defaults for everyone; the local
+## user:// file is only an override on top of it.
 const TUNE_FILE := "user://carry_pose.cfg"
+const TUNE_BASE := "res://data/carry_pose.cfg"
 const TUNE_SLOTS := {
 	"malt": "sack", "water": "bucket", "wort": "bucket", "bucket": "bucket",
 	"keg": "keg", "wood": "wood", "ladle": "ladle", "rod": "rod", "yeast": "yeast",
@@ -1431,8 +1434,13 @@ func _sync_rest(slot: String) -> void:
 
 
 func _load_carry_pose() -> void:
+	_apply_pose_file(TUNE_BASE)
+	_apply_pose_file(TUNE_FILE)
+
+
+func _apply_pose_file(path: String) -> void:
 	var cfg := ConfigFile.new()
-	if cfg.load(TUNE_FILE) != OK:
+	if cfg.load(path) != OK:
 		return
 	for slot in TUNE_ALL:
 		var n := _holder_for(slot)
@@ -1455,6 +1463,8 @@ func _load_carry_pose() -> void:
 ## position, the user asked for exactly that. States never tuned show the scene
 ## pose captured at start.
 func _apply_hand_pose(state: String) -> void:
+	var base_cfg := ConfigFile.new()
+	var have_base := base_cfg.load(TUNE_BASE) == OK
 	var cfg := ConfigFile.new()
 	var have := cfg.load(TUNE_FILE) == OK
 	for which in TUNE_HANDS:
@@ -1466,6 +1476,10 @@ func _apply_hand_pose(state: String) -> void:
 		n.rotation = base.basis.get_euler()
 		n.scale = base.basis.get_scale()
 		var sec := _hand_section(state, which)
+		if have_base and base_cfg.has_section(sec):
+			n.position = base_cfg.get_value(sec, "pos", n.position)
+			n.rotation = base_cfg.get_value(sec, "rot", n.rotation)
+			n.scale = base_cfg.get_value(sec, "scale", n.scale)
 		if have and cfg.has_section(sec):
 			n.position = cfg.get_value(sec, "pos", n.position)
 			n.rotation = cfg.get_value(sec, "rot", n.rotation)
