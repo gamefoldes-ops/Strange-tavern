@@ -41,7 +41,9 @@ func _ready() -> void:
 	if keg == null:
 		_done()
 		return
-	checks += 1; fails += _expect(absf(keg.global_position.y - rack.shelf_y) < 0.05,
+	# the grid may be lifted/lowered as a whole with the T tuner's row_offset,
+	# so the contract is "shelf_y above that offset", not a world height
+	checks += 1; fails += _expect(absf(keg.position.y - (rack.row_offset.y + rack.shelf_y)) < 0.05,
 		"keg sits on the shelf height")
 	checks += 1; fails += _expect(rack.get_node_or_null("MugShelf") == null and rack._mug_stack.is_empty(),
 		"no placeholder plank hangs above the rack")

@@ -96,10 +96,11 @@ var _foam_flip_t := 0.0
 ## Inner radius of the pot wall at the floor and at the full level, measured off
 ## kotel2.glb. The disc is squeezed to these so it never pokes through the taper.
 @export var liquid_floor_r := 0.235
-@export var liquid_full_r := 0.262
+## Tuned live with U; these are the shipped values.
+@export var liquid_full_r := 0.314
 ## Thickness multiplier of the authored liquid disc (1 = as imported). Live knob
-## in the kettle tuner: aim at the pot, press H.
-@export var liquid_thickness_k := 1.0
+## in the kettle tuner: aim at the pot, press U.
+@export var liquid_thickness_k := 0.99
 ## Fuel at or below this many seconds lets you throw another bundle straight on
 ## the burning pile, extending the timer instead of waiting for it to go out.
 @export var feed_threshold := 10.0
@@ -382,13 +383,13 @@ const FILL_MIN := 0.12
 const FILL_MIN_LIFT := 0.1
 
 var charge_h := [0.0, 0.0, 0.0]
+## The three charge levels (malt alone, 1 and 2 buckets) as tuned live on the
+## FILL page of the U tuner for this pot.
+const CHARGE_H := [0.2769, 0.2649, 0.4529]
 
 
 func _default_charge_h() -> Array:
-	var span := _fill_span()
-	return [FILL_MIN * span + FILL_MIN_LIFT,
-		span * (FILL_MIN + (1.0 - FILL_MIN) / 3.0),
-		span * (FILL_MIN + (1.0 - FILL_MIN) * 2.0 / 3.0)]
+	return CHARGE_H.duplicate()
 
 
 func _fill_span() -> float:
@@ -691,9 +692,9 @@ var _fill_sel := 0
 var water_color := C_WATER    # plain water in the pot; tuned live with U
 ## The foam cap: spread and thickness multiply his authored sheet, lift is metres
 ## above the wort surface. Foam look is its own colour, same RGB + [/] as water.
-var foam_spread := 1.0
+var foam_spread := 1.014   # tuned live; shipped values
 var foam_thick := 1.0
-var foam_lift := 0.0
+var foam_lift := -0.15
 var foam_color := C_FOAM
 var _foam_mat: StandardMaterial3D
 

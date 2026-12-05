@@ -16,7 +16,7 @@ const CHEAT_FILL := 12      # F1 "Пополнить кадки дрожжей"
 @export var supply_item := "yeast"     # auction lot item that refills the tub
 ## Diameter of the yeast heap in his taz, metres. 0 = sized from the tub itself.
 ## The live R tuner writes it and the saved file wins over the Inspector.
-@export var heap_d := 0.0
+@export var heap_d := 0.484   # tuned live with R; 0 = auto from the tub
 
 var _left := 0.0
 var _stock_left := 0

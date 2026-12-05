@@ -9,14 +9,9 @@ extends Node
 const MENU := "res://scenes/start_menu.tscn"
 const LEVEL := "res://scenes/main.tscn"
 const INTRO := "res://scenes/cutscenes/intro.tscn"
-## The game's name on the window/taskbar. It is NOT application/config/name:
-## renaming the project would rename user:// and orphan every tuned cfg on
-## the players' machines.
-const TITLE := "Gnome's Pub"
 
 
 func _ready() -> void:
-	get_window().title = TITLE
 	_boot_into_level.call_deferred()
 
 

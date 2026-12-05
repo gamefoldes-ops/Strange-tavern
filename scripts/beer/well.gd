@@ -30,18 +30,19 @@ const IN_HAND := ["bucket", "water", "wort"]
 ## The water surface inside the shaft, in well-local metres. Measured against
 ## kolodec.glb: the inner wall runs at r 0.54..0.67 from y 0 up to the rim 1.45,
 ## so r 0.60 leaves no see-through gap. Tune here and press F5.
-@export var water_y := 0.55
+@export var water_y := 0.854
 @export var water_r := 0.60
 @export var water_visible := true
 ## Кран ворота: центр вращения и ось правятся В ИГРЕ — наведись на колодец и
 ## нажми H (панель «ВОРОТ / ВОДА»). Сдвиг — в местных метрах колодца от
 ## автоцентра барабана; ось 0 = авто (длинная ось самой ручки).
-@export var crank_pivot_offset := Vector3.ZERO
-@export var crank_axis_override := Vector3.ZERO
+## Значения ниже — уже настроенные в игре, это дефолт для чистой установки.
+@export var crank_pivot_offset := Vector3(-0.01, 0.12, 0.0)
+@export var crank_axis_override := Vector3(1, 0, 0)
 ## Вода в поднятом ведре на крюке: радиус диска, толщина и высота в ведре.
-@export var bucket_water_r := 0.088
-@export var bucket_water_h := 0.014
-@export var bucket_water_y := 0.088
+@export var bucket_water_r := 0.186
+@export var bucket_water_h := 0.022
+@export var bucket_water_y := 0.272
 
 var _left := 0.0
 var hand_placed := false   # his kolodec model was placed/tuned by hand: viewport wins
@@ -453,13 +454,13 @@ func _cast_rod(player: Node) -> void:
 	var die := maxi(1, int(GameData.fishing.get("die", 20)))
 	var roll := randi_range(1, die)
 	var band := _loot_band(roll)
-	var items: Array = band.get("items", [])
+	var pool := _loot_pool(band)
 	var count := int(band.get("count", 0))
 	var got := {}
 	for i in count:
-		if items.is_empty():
+		if pool.is_empty():
 			break
-		var id := str(items[randi_range(0, items.size() - 1)])
+		var id := str(pool[randi_range(0, pool.size() - 1)])
 		got[id] = got.get(id, 0) + 1
 	if got.is_empty():
 		GameState.say("Бросок d%d: %d — %s." % [die, roll, str(band.get("text", "ничего"))])
@@ -477,6 +478,40 @@ func _loot_band(roll: int) -> Dictionary:
 		if roll >= int(band.get("min", 0)) and roll <= int(band.get("max", 0)):
 			return band
 	return {}
+
+
+## Список видов колодца на сегодня: в fishing.json "species" — накопительный
+## список по дням (0 = Пн): в понедельник один вид, каждый день +1, с субботы все.
+func _unlocked_species() -> Array:
+	var days: Variant = GameData.fishing.get("species", [])
+	if not (days is Array) or (days as Array).is_empty():
+		return []
+	var dc := get_node_or_null("/root/DayClock")
+	var d := 0 if dc == null else int(dc.day)
+	return (days as Array)[clampi(d, 0, (days as Array).size() - 1)]
+
+
+## Добыча полосы, урезанная до открытых видов. Если полоса целиком закрыта
+## (например, «волос» во вторник), достаётся лучший по тиру из открытых видов —
+## высокий бросок и в начале недели даёт лучшее, что сегодня есть.
+func _loot_pool(band: Dictionary) -> Array:
+	var unlocked := _unlocked_species()
+	if unlocked.is_empty():
+		return band.get("items", [])
+	var pool: Array = []
+	for id in band.get("items", []):
+		if str(id) in unlocked:
+			pool.append(str(id))
+	if not pool.is_empty():
+		return pool
+	var best := 0
+	for id in unlocked:
+		best = maxi(best, int(GameData.ingredient(str(id)).get("tier", 1)))
+	var top: Array = []
+	for id in unlocked:
+		if int(GameData.ingredient(str(id)).get("tier", 1)) == best:
+			top.append(str(id))
+	return top
 
 
 func _hang_bucket(player: Node) -> void:
@@ -572,8 +607,8 @@ var _preview_t := 0.0
 var _tune_before := {}
 # water in the HANDS bucket: fractions of the player's bucket model (mirrors
 # player.gd bucket_water_*; the setters there re-shape the disc live)
-var hand_water_r := 0.36
-var hand_water_top := 0.82
+var hand_water_r := 0.478
+var hand_water_top := 0.68
 var hand_water_h := 0.012
 var _hand_loaded := false
 # liquid in any bucket standing on the floor: same fractions, one tuning shared
@@ -584,7 +619,7 @@ var floor_water_h := 0.012
 var _floor_loaded := false
 # the water surface inside the well shaft itself (metres, mirrors water_r/y)
 var well_water_r := 0.60
-var well_water_y := 0.55
+var well_water_y := 0.854
 var well_water_h := 0.015
 
 

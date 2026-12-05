@@ -23,8 +23,9 @@ const ROW_SQUASH := 0.85
 ## bundle copies, so the look can be authored in the editor instead of here.
 @export var model_path: NodePath = ^"Model"
 ## Height of the bottom row in the pile root's own metres (0 = the root's origin).
-## The live F tuner writes it and the saved file wins over the Inspector.
-@export var stack_base := 0.0
+## The live F tuner writes it and the saved file wins over the Inspector; the
+## shipped default is the value tuned in game, so a fresh install stacks right.
+@export var stack_base := -0.7
 ## Gap between the rows, metres. 0 = measured from the bundle model itself.
 @export var row_gap := 0.0
 

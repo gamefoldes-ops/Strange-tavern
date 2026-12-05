@@ -87,7 +87,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6512181, 0)
 shape = SubResource("CylinderShape3D_ifeun")
 
 [node name="Liquid" type="MeshInstance3D" parent="BeerKettle" unique_id=2047836084]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.03251028, 0.849, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.03251028, 0.881, 0)
 material_override = SubResource("StandardMaterial3D_liq")
 mesh = SubResource("CylinderMesh_liq")
 
@@ -220,10 +220,6 @@ transform = Transform3D(-7.86805e-09, 0.18, -7.868049e-09, -3.8116484e-23, -7.86
 transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, -0.034851074, 0.80024874, -1.8568547)
 shape = SubResource("BoxShape3D_1x3kl")
 
-[node name="CollisionShape3D2" type="CollisionShape3D" parent="ToolShelf" unique_id=363567646]
-transform = Transform3D(0.23, 1.2222579e-10, 7.41629e-13, -1.2222587e-10, 0.22998303, 0.0027961954, 7.41629e-13, -0.0027961954, 0.22998303, 1.6352873, 1.565324, -1.3382308)
-shape = SubResource("BoxShape3D_bmmkb")
-
 [node name="SpareBucket" parent="." unique_id=290973399 instance=ExtResource("18_bucket")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5810704, -0.01862806, -2.0637174)
 
@@ -238,3 +234,10 @@ transform = Transform3D(-4.2662315e-08, 0, 0.976, 0, 0.976, 0, -0.976, 0, -4.266
 [node name="CollisionShape3D" type="CollisionShape3D" parent="BeerBarrel4" unique_id=2088630304]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.420714, 0)
 shape = SubResource("BoxShape3D_r3nmj")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=711895299]
+transform = Transform3D(0.23, 1.2222579e-10, 7.41629e-13, -1.2222587e-10, 0.22998303, 0.0027961954, 7.41629e-13, -0.0027961954, 0.22998303, 6.3364058, 1.565324, -5.180953)
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="StaticBody3D" unique_id=363567646]
+transform = Transform3D(1, 6.6912215e-17, 8.6736174e-19, -1.02457105e-17, 1, 0, 0, 0, 1, 0, 0, 0)
+shape = SubResource("BoxShape3D_bmmkb")

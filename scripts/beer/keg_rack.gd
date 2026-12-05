@@ -20,8 +20,9 @@ const DialogStyle := preload("res://scripts/ui/dialog_style.gd")
 ## Всего кегов, колонок в ряду и шаги сетки (в метрах стеллажа). 12 = 4×3.
 @export var slots := 12
 @export var per_row := 4
-@export var slot_step := 0.36
-@export var row_step := 0.34
+## Tuned in game with T; the saved cfg wins, these are the shipped values.
+@export var slot_step := 0.26
+@export var row_step := 0.29
 @export var shelf_y := 0.48
 @export var mug_y := 1.12
 @export var show_rack := false
@@ -32,7 +33,8 @@ const DialogStyle := preload("res://scripts/ui/dialog_style.gd")
 ## is turned or pushed aside does not pull the kegs with it: move the WHOLE row
 ## with row_offset, turn it with row_yaw (radians about Y). Both are tunable in
 ## game — aim at the rack, press F4 (see the tuner at the bottom of the file).
-@export var row_offset := Vector3.ZERO
+## The shipped offset is the tuned anchor spot of the first keg (bottom-left).
+@export var row_offset := Vector3(-0.255, -0.31, -0.1)
 @export var row_yaw := 0.0
 ## The board the clean mug stack stands on. Authored as a `MugShelf` node in
 ## scenes/tavern/sale_area.tscn so it can be dragged onto real furniture; when
@@ -374,18 +376,17 @@ var _tune_before := {"off": Vector3.ZERO, "yaw": 0.0, "step": 0.36, "row_step": 
 
 func _load_tune() -> void:
 	var cfg := ConfigFile.new()
-	var anchored := false
-	if cfg.load(TUNE_FILE) == OK:
-		row_offset = cfg.get_value("row", "offset", row_offset)
-		row_yaw = float(cfg.get_value("row", "yaw", row_yaw))
-		slot_step = float(cfg.get_value("row", "step", slot_step))
-		row_step = float(cfg.get_value("row", "row_step", row_step))
-		anchored = int(cfg.get_value("row", "anchor", 0)) >= 2
-	if anchored:
+	if cfg.load(TUNE_FILE) != OK:
+		return   # the shipped exports are already the tuned, anchored values
+	row_offset = cfg.get_value("row", "offset", row_offset)
+	row_yaw = float(cfg.get_value("row", "yaw", row_yaw))
+	slot_step = float(cfg.get_value("row", "step", slot_step))
+	row_step = float(cfg.get_value("row", "row_step", row_step))
+	if int(cfg.get_value("row", "anchor", 0)) >= 2:
 		return
-	# Older files (and the scene defaults) centred a row ON row_offset. The
-	# tuner now pins the first keg instead, so shift the origin left by half a
-	# row: every keg — and the tuned look — stays exactly where it was.
+	# Older files centred a row ON row_offset. The tuner now pins the first
+	# keg instead, so shift the origin left by half a row: every keg — and the
+	# tuned look — stays exactly where it was.
 	var half := float(maxi(1, per_row) - 1) * 0.5
 	row_offset -= Basis(Vector3.UP, row_yaw) * Vector3(half * slot_step, 0.0, 0.0)
 
