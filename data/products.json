@@ -1,4 +1,9 @@
 {
   "beer": { "name": "Бочное пиво" },
-  "slop": { "name": "Бурда" }
+  "bad_beer": { "name": "Плохое пиво" },
+  "slop": { "name": "Бурда" },
+  "mug": { "name": "Кружка" },
+  "beer_mug": { "name": "Кружка пива" },
+  "keg": { "name": "Кег" },
+  "firewood": { "name": "Дрова" }
 }

@@ -1,9 +1,23 @@
-[gd_scene load_steps=5 format=3]
+[gd_scene load_steps=10 format=3]
 
 [ext_resource type="Script" path="res://scripts/beer/beer_kettle.gd" id="1_k"]
 [ext_resource type="PackedScene" path="res://assets/models/kotel2.glb" id="2_kotel"]
 [ext_resource type="PackedScene" path="res://assets/models/kotel_lid.glb" id="4_lid"]
 [ext_resource type="PackedScene" path="res://assets/models/kostyor.glb" id="5_fire"]
+[ext_resource type="PackedScene" path="res://assets/models/koster.glb" id="6_ring"]
+[ext_resource type="PackedScene" path="res://assets/models/mernaia_loshka.glb" id="7_ladle"]
+[ext_resource type="ArrayMesh" path="res://assets/meshes/foam_slant.tres" id="8_foam"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_liq"]
+shading_mode = 0
+albedo_color = Color(0.42, 0.36, 0.26, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_liq"]
+top_radius = 0.2626953
+bottom_radius = 0.2626953
+height = 0.02
+radial_segments = 24
+rings = 1
 
 [node name="BeerKettle" type="StaticBody3D"]
 script = ExtResource("1_k")
@@ -13,3 +27,15 @@ script = ExtResource("1_k")
 [node name="Lid" parent="." instance=ExtResource("4_lid")]
 
 [node name="Fire" parent="." instance=ExtResource("5_fire")]
+
+[node name="FireRing" parent="." instance=ExtResource("6_ring")]
+
+[node name="Ladle" parent="." instance=ExtResource("7_ladle")]
+
+[node name="Liquid" type="MeshInstance3D" parent="."]
+material_override = SubResource("StandardMaterial3D_liq")
+mesh = SubResource("CylinderMesh_liq")
+
+[node name="Foam" type="MeshInstance3D" parent="."]
+transform = Transform3D(1.24, 0, 0, 0, 1, 0, 0, 0, 1.24, 0, 0, 0)
+mesh = ExtResource("8_foam")

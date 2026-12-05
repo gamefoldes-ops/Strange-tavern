@@ -1,0 +1,44 @@
+[gd_resource type="ArrayMesh" format=4 uid="uid://b87nd36pfw55n"]
+
+[ext_resource type="Texture2D" uid="uid://ujg6c5jea23p" path="res://assets/models/chain_scep.png" id="1_3qe8s"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jc5qr"]
+resource_name = "Material.007"
+transparency = 4
+cull_mode = 2
+albedo_texture = ExtResource("1_3qe8s")
+roughness = 0.5
+texture_filter = 2
+metadata/_gltf_primary_texture_coord = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_4ujxg"]
+_surfaces = [{
+"aabb": AABB(-1, -1.0000002, -1, 2, 2.0000005, 2),
+"format": 34896613377,
+"index_count": 12,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUA"),
+"name": "Material.007",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAD/f///AAD///9/AAAAAP///3///wAAAAD/fwAAAAD/f/////8AAP9/AAAAAAAA/38AAP//AAD/f/7/AAAAAA==")
+}]
+blend_shape_mode = 0
+
+[resource]
+resource_name = "chain_Plane"
+_surfaces = [{
+"aabb": AABB(-1, -1.0000002, -1, 2, 2.0000005, 2),
+"attribute_data": PackedByteArray("Rh78a/////9GHv/////8a0Ye/Gv/////Rh7//////Gs="),
+"format": 34896613399,
+"index_count": 12,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUA"),
+"material": SubResource("StandardMaterial3D_jc5qr"),
+"name": "Material.007",
+"primitive": 3,
+"uv_scale": Vector4(8.455996, 2.3705935, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAD/f///VNX///9/AABU1f///3///1TVAAD/fwAAVNX/f///////v/9/AAAAAP+//38AAP///7//f/7/AAD/v1TVqipU1aoqVNWqKlTVqir/fwAA/38AAP9/AAD/fwAA")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_4ujxg")

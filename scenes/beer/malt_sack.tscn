@@ -1,6 +1,9 @@
-[gd_scene load_steps=2 format=3]
+[gd_scene load_steps=3 format=3]
 
 [ext_resource type="Script" path="res://scripts/beer/malt_sack.gd" id="1_sack"]
+[ext_resource type="PackedScene" path="res://assets/models/meshok.glb" id="2_meshok"]
 
 [node name="MaltSack" type="StaticBody3D"]
 script = ExtResource("1_sack")
+
+[node name="Model" parent="." instance=ExtResource("2_meshok")]

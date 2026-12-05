@@ -1,19 +1,238 @@
-[gd_scene load_steps=3 format=3]
+[gd_scene format=3 uid="uid://cf77xegsk7cp5"]
 
-[ext_resource type="Script" path="res://scripts/player.gd" id="1_player"]
+[ext_resource type="Script" uid="uid://dxhl5nv54oavy" path="res://scripts/player.gd" id="1_player"]
+[ext_resource type="ArrayMesh" uid="uid://d4jq3rky8mvqk" path="res://assets/meshes/arm_left.tres" id="2_arm_left"]
+[ext_resource type="PackedScene" uid="uid://davlmn5jnupj7" path="res://assets/models/sklanka.glb" id="3_flask"]
+[ext_resource type="ArrayMesh" uid="uid://0inis6lmfwoq" path="res://assets/meshes/arm_right.tres" id="5_arm_right"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_dwarf"]
-radius = 0.35
-height = 1.25
+radius = 0.16357422
+height = 0.6713867
 
-[node name="Player" type="CharacterBody3D"]
+[sub_resource type="Animation" id="Animation_g2els"]
+resource_name = "Item take"
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Arms/HandR/Arms2:rotation:z")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0, 0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, -0.29981196, -0.075, 0.049968664, 0, 0, -0.29981196, -0.046666674, 0, 0, 0, -1.1277831, -0.044999998, 0.13799518, 0, 0),
+"times": PackedFloat32Array(0, 0.45, 0.73, 1)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Arms/HandR/Arms2:rotation:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0, 0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, -0.7493291, -0.075, 0.12488819, 0, 0, -0.0112032145, -0.046666674, -0.123020984, 0, 0, 4.096403e-09, -0.044999998, -0.0018672032, 0, 0),
+"times": PackedFloat32Array(0, 0.45, 0.73, 1)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Arms/HandR/Arms2:rotation:x")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0, 0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 0.24636889, -0.075, -0.041061483, 0, 0, 0.24636886, -0.046666674, 4.967054e-09, 0, 0, -0.14543979, -0.044999998, 0.06530144, 0, 0),
+"times": PackedFloat32Array(0, 0.45, 0.73, 1)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Arms/HandR/Arms2:position:z")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0, 0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, -6.8525076, -0.075, 1.1420846, 0, 0, -6.8525076, -0.046666674, 0, 0, 0, -0.8161292, -0.044999998, -1.0060631, 0, 0),
+"times": PackedFloat32Array(0, 0.45, 0.73, 1)
+}
+tracks/4/type = "bezier"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Arms/HandR/Arms2:position:y")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0, 0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 0.61110973, -0.075, -0.10185163, 0, 0, 0.61110973, -0.046666674, 0, 0, 0, 3.166616, -0.044999998, -0.42591774, 0, 0),
+"times": PackedFloat32Array(0, 0.45, 0.73, 1)
+}
+tracks/5/type = "bezier"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Arms/HandR/Arms2:position:x")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0, 0),
+"points": PackedFloat32Array(0, -0.25, 0, 0.25, 0, 3.126105, -0.075, -0.52101755, 0, 0, 1.4651227, -0.046666674, 0.2768304, 0, 0, 2.611364, -0.044999998, -0.1910402, 0, 0),
+"times": PackedFloat32Array(0, 0.45, 0.73, 1)
+}
+
+[sub_resource type="Animation" id="Animation_dqkch"]
+resource_name = "RESET"
+length = 0.001
+
+[sub_resource type="Animation" id="Animation_flask"]
+resource_name = "flask_pour"
+length = 2.4
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../../../FlaskPour:position:x")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0, 0, 0),
+"points": PackedFloat32Array(-0.84930027, -0.08, 0, 0.08, 0, -0.84930027, -0.08, 0, 0.08, 0, -0.84930027, -0.08, 0, 0.08, 0, -0.84930027, -0.08, 0, 0.08, 0, -0.84930027, -0.08, 0, 0.08, 0),
+"times": PackedFloat32Array(0, 0.35, 0.8, 2, 2.4)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../../../FlaskPour:position:y")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0, 0, 0),
+"points": PackedFloat32Array(0.5502739, -0.08, 0, 0.08, 0, 0.6102739, -0.08, 0, 0.08, 0, 0.6502739, -0.08, 0, 0.08, 0, 0.6502739, -0.08, 0, 0.08, 0, 0.5502739, -0.08, 0, 0.08, 0),
+"times": PackedFloat32Array(0, 0.35, 0.8, 2, 2.4)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../../../FlaskPour:position:z")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0, 0, 0),
+"points": PackedFloat32Array(-1.086282, -0.08, 0, 0.08, 0, -1.126282, -0.08, 0, 0.08, 0, -1.166282, -0.08, 0, 0.08, 0, -1.166282, -0.08, 0, 0.08, 0, -1.086282, -0.08, 0, 0.08, 0),
+"times": PackedFloat32Array(0, 0.35, 0.8, 2, 2.4)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("../../../FlaskPour:rotation:x")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0, 0, 0),
+"points": PackedFloat32Array(0, -0.08, 0, 0.08, 0, 0, -0.08, 0, 0.08, 0, 0, -0.08, 0, 0.08, 0, 0, -0.08, 0, 0.08, 0, 0, -0.08, 0, 0.08, 0),
+"times": PackedFloat32Array(0, 0.35, 0.8, 2, 2.4)
+}
+tracks/4/type = "bezier"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("../../../FlaskPour:rotation:y")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0, 0, 0),
+"points": PackedFloat32Array(0, -0.08, 0, 0.08, 0, 0, -0.08, 0, 0.08, 0, 0, -0.08, 0, 0.08, 0, 0, -0.08, 0, 0.08, 0, 0, -0.08, 0, 0.08, 0),
+"times": PackedFloat32Array(0, 0.35, 0.8, 2, 2.4)
+}
+tracks/5/type = "bezier"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("../../../FlaskPour:rotation:z")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0, 0, 0),
+"points": PackedFloat32Array(0, -0.08, 0, 0.08, 0, 0, -0.08, 0, 0.08, 0, 0, -0.08, 0, 0.08, 0, 0, -0.08, 0, 0.08, 0, 0, -0.08, 0, 0.08, 0),
+"times": PackedFloat32Array(0, 0.35, 0.8, 2, 2.4)
+}
+tracks/6/type = "bezier"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("../../../FlaskPour/sklanka:rotation:x")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0, 0, 0),
+"points": PackedFloat32Array(0, -0.08, 0, 0.08, 0, 0, -0.08, 0, 0.08, 0, -0.16, -0.08, 0, 0.08, 0, -0.16, -0.08, 0, 0.08, 0, 0, -0.08, 0, 0.08, 0),
+"times": PackedFloat32Array(0, 0.35, 0.8, 2, 2.4)
+}
+tracks/7/type = "bezier"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("../../../FlaskPour/sklanka:rotation:z")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0, 0, 0),
+"points": PackedFloat32Array(0, -0.08, 0, 0.08, 0, 0, -0.08, 0, 0.08, 0, 0.08, -0.08, 0, 0.08, 0, 0.08, -0.08, 0, 0.08, 0, 0, -0.08, 0, 0.08, 0),
+"times": PackedFloat32Array(0, 0.35, 0.8, 2, 2.4)
+}
+tracks/8/type = "bezier"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("..:rotation:x")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0, 0, 0),
+"points": PackedFloat32Array(0, -0.08, 0, 0.08, 0, -0.06, -0.08, 0, 0.08, 0, -0.08, -0.08, 0, 0.08, 0, -0.08, -0.08, 0, 0.08, 0, 0, -0.08, 0, 0.08, 0),
+"times": PackedFloat32Array(0, 0.35, 0.8, 2, 2.4)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_dqkch"]
+_data = {
+&"Item take": SubResource("Animation_g2els"),
+&"RESET": SubResource("Animation_dqkch"),
+&"flask_pour": SubResource("Animation_flask")
+}
+
+[node name="Player" type="CharacterBody3D" unique_id=253769625]
 script = ExtResource("1_player")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.625, 0)
+[node name="FlaskPour" type="Node3D" parent="." unique_id=2065681724]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.84930027, 0.5502739, -1.086282)
+
+[node name="sklanka" parent="FlaskPour" unique_id=64923951 instance=ExtResource("3_flask")]
+transform = Transform3D(0.057999995, 0, 0, 0, 0.040912356, 0, 0, 0, 0.057999995, 0.8549423, 0.10334456, 0.13748515)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1614858922]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.33569336, 0)
 shape = SubResource("CapsuleShape3D_dwarf")
 
-[node name="Head" type="Node3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 0)
+[node name="Head" type="Node3D" parent="." unique_id=1093966540]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.855, 0)
 
-[node name="Camera3D" type="Camera3D" parent="Head"]
+[node name="Camera3D" type="Camera3D" parent="Head" unique_id=1499239417]
+transform = Transform3D(0.99999994, 0, 0, 0, 1, 0, 0, 0, 0.99999994, 0, -0.15515286, 0)
+
+[node name="VM" type="Node3D" parent="Head/Camera3D" unique_id=2130281838]
+
+[node name="Arms" type="Node3D" parent="Head/Camera3D/VM" unique_id=1534344001]
+
+[node name="HandL" type="Node3D" parent="Head/Camera3D/VM/Arms" unique_id=1549035759]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, -0.18, -0.35)
+
+[node name="Arms2" type="Node3D" parent="Head/Camera3D/VM/Arms/HandL" unique_id=850154965]
+
+[node name="arm_left" type="MeshInstance3D" parent="Head/Camera3D/VM/Arms/HandL/Arms2" unique_id=1731047972]
+transform = Transform3D(0.47583684, 0, 0, 0, 0.5967293, 0, 0, 0, 1.8065474, 0, 0, 0)
+mesh = ExtResource("2_arm_left")
+
+[node name="HandR" type="Node3D" parent="Head/Camera3D/VM/Arms" unique_id=824427803]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, 0, -0.18, -0.35)
+
+[node name="Arms2" type="Node3D" parent="Head/Camera3D/VM/Arms/HandR" unique_id=562733791]
+transform = Transform3D(1.0000001, 0, 0, 0, 0.9999998, 0, 0, 0, 1.0000001, 0, 0, 0)
+
+[node name="arm_right" type="MeshInstance3D" parent="Head/Camera3D/VM/Arms/HandR/Arms2" unique_id=727952231]
+transform = Transform3D(0.47583684, 0, 0, 0, 0.59672946, 0, 0, 0, 1.8065476, 0, 0, 0)
+mesh = ExtResource("5_arm_right")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Head/Camera3D/VM" unique_id=1754492739]
+libraries/ = SubResource("AnimationLibrary_dqkch")

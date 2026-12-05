@@ -1,0 +1,218 @@
+[gd_scene format=3 uid="uid://c7y2anlugnl6q"]
+
+[ext_resource type="Script" uid="uid://dgl6wl4nm44rg" path="res://scripts/customer_spawner.gd" id="1_sp"]
+[ext_resource type="Script" uid="uid://k1g5b3wt5ndq" path="res://scripts/tavern/table.gd" id="2_tb"]
+[ext_resource type="Script" uid="uid://c8r7m220qftxw" path="res://scripts/tavern/chair.gd" id="3_ch"]
+[ext_resource type="PackedScene" uid="uid://c7mrto2gxx167" path="res://assets/models/stol2.glb" id="5_stol"]
+[ext_resource type="PackedScene" uid="uid://b2hgw3feg2erc" path="res://assets/models/chair.glb" id="6_stul"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_1x3kl"]
+height = 0.4554502
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ifeun"]
+size = Vector3(0.21478271, 0.32312012, 0.22583008)
+
+[node name="Guests" type="Node3D" unique_id=1292467751]
+
+[node name="Spawner" type="Node3D" parent="." unique_id=2096151467]
+script = ExtResource("1_sp")
+queue_start = Vector3(-2.47, 0, -3.5)
+
+[node name="Table_hall" type="StaticBody3D" parent="." unique_id=2113627328]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.55, 0.15, 1.3)
+script = ExtResource("2_tb")
+
+[node name="Model" parent="Table_hall" unique_id=1729180368 instance=ExtResource("5_stol")]
+transform = Transform3D(0.18, 0, 0, 0, 0.18, 0, 0, 0, 0.18, 0.6233783, 0.17109162, -0.39381588)
+
+[node name="ChairNorth" type="Node3D" parent="Table_hall" unique_id=233562073]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.7)
+script = ExtResource("3_ch")
+
+[node name="Model" parent="Table_hall/ChairNorth" unique_id=1199552865 instance=ExtResource("6_stul")]
+transform = Transform3D(0.345, 0, 0, 0, 0.345, 0, 0, 0, 0.345, 1.9748411, 0.14999995, 1.3024399)
+top_level = true
+
+[node name="ChairSouth" type="Node3D" parent="Table_hall" unique_id=403858503]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.7)
+script = ExtResource("3_ch")
+
+[node name="Model" parent="Table_hall/ChairSouth" unique_id=1181798010 instance=ExtResource("6_stul")]
+transform = Transform3D(0.345, 0, 0, 0, 0.345, 0, 0, 0, 0.345, 1.2959795, 0.09510216, 1.9791088)
+top_level = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Table_hall" unique_id=1616686685]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6341523, 0.19635311, -0.38928258)
+shape = SubResource("CylinderShape3D_1x3kl")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Table_hall" unique_id=571567260]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.010090113, 0.13256836, -0.41817832)
+shape = SubResource("BoxShape3D_ifeun")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Table_hall" unique_id=1628974140]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.68179333, 0.12445068, 0.23625481)
+shape = SubResource("BoxShape3D_ifeun")
+
+[node name="Table_hall2" type="StaticBody3D" parent="." unique_id=1417923178]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2901587, 0.12171626, 0.11112356)
+script = ExtResource("2_tb")
+
+[node name="Model" parent="Table_hall2" unique_id=1184594657 instance=ExtResource("5_stol")]
+transform = Transform3D(0.18, 0, 0, 0, 0.18, 0, 0, 0, 0.18, 0.6233783, 0.19505507, -0.39381552)
+
+[node name="ChairNorth" type="Node3D" parent="Table_hall2" unique_id=293306266]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.7)
+script = ExtResource("3_ch")
+
+[node name="Model" parent="Table_hall2/ChairNorth" unique_id=2041968684 instance=ExtResource("6_stul")]
+transform = Transform3D(0.345, 0, 0, 0, 0.345, 0, 0, 0, 0.345, 1.9748411, 0.11441645, 0.35251927)
+top_level = true
+
+[node name="ChairSouth" type="Node3D" parent="Table_hall2" unique_id=1466088283]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.7)
+script = ExtResource("3_ch")
+
+[node name="Model" parent="Table_hall2/ChairSouth" unique_id=828806013 instance=ExtResource("6_stul")]
+transform = Transform3D(0.345, 0, 0, 0, 0.345, 0, 0, 0, 0.345, 1.3116121, 0.083715826, -0.3043034)
+top_level = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Table_hall2" unique_id=1431475019]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6341523, 0.19635311, -0.38928258)
+shape = SubResource("CylinderShape3D_1x3kl")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Table_hall2" unique_id=822246945]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.010090113, 0.123895764, -0.41817832)
+shape = SubResource("BoxShape3D_ifeun")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Table_hall2" unique_id=2087365431]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.68179333, 0.12445068, 0.23625481)
+shape = SubResource("BoxShape3D_ifeun")
+
+[node name="Table_hall3" type="StaticBody3D" parent="." unique_id=561693536]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.5750825, 0.27171627, 0.2681632)
+script = ExtResource("2_tb")
+
+[node name="Model" parent="Table_hall3" unique_id=1556435432 instance=ExtResource("5_stol")]
+transform = Transform3D(0.18, 0, 0, 0, 0.18, 0, 0, 0, 0.18, 0.4940279, 0.0025274456, -0.3736837)
+
+[node name="ChairNorth" type="Node3D" parent="Table_hall3" unique_id=1794101807]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.7)
+script = ExtResource("3_ch")
+
+[node name="Model" parent="Table_hall3/ChairNorth" unique_id=686791958 instance=ExtResource("6_stul")]
+transform = Transform3D(0.345, 0, 0, 0, 0.345, 0, 0, 0, 0.345, -1.9892373, 0.10566959, 1.344986)
+top_level = true
+
+[node name="ChairSouth" type="Node3D" parent="Table_hall3" unique_id=1333908331]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.7)
+script = ExtResource("3_ch")
+
+[node name="Model" parent="Table_hall3/ChairSouth" unique_id=1408784027 instance=ExtResource("6_stul")]
+transform = Transform3D(0.345, 0, 0, 0, 0.345, 0, 0, 0, 0.345, -1.3359294, 0.08665642, 1.9927197)
+top_level = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Table_hall3" unique_id=1648512824]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.504802, 0.0042547286, -0.38928258)
+shape = SubResource("CylinderShape3D_1x3kl")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Table_hall3" unique_id=1260706040]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.11926028, 0.0058811307, -0.41817832)
+shape = SubResource("BoxShape3D_ifeun")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Table_hall3" unique_id=1913110332]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5524429, 0.05410397, 0.23625481)
+shape = SubResource("BoxShape3D_ifeun")
+
+[node name="Table_hall4" type="StaticBody3D" parent="." unique_id=64626343]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -1.3152413, 0.24343252, 1.4570396)
+script = ExtResource("2_tb")
+
+[node name="Model" parent="Table_hall4" unique_id=1926635843 instance=ExtResource("5_stol")]
+transform = Transform3D(0.18, 0, 0, 0, 0.18, 0, 0, 0, 0.18, 0.6233783, 0.032081008, -0.5231657)
+
+[node name="ChairNorth" type="Node3D" parent="Table_hall4" unique_id=1031663035]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.7)
+script = ExtResource("3_ch")
+
+[node name="Model" parent="Table_hall4/ChairNorth" unique_id=2041369729 instance=ExtResource("6_stul")]
+transform = Transform3D(0.345, 0, 0, 0, 0.345, 0, 0, 0, 0.345, -1.9892373, 0.11441645, 0.3950653)
+top_level = true
+
+[node name="ChairSouth" type="Node3D" parent="Table_hall4" unique_id=1451174014]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.7)
+script = ExtResource("3_ch")
+
+[node name="Model" parent="Table_hall4/ChairSouth" unique_id=77057663 instance=ExtResource("6_stul")]
+transform = Transform3D(0.345, 0, 0, 0, 0.345, 0, 0, 0, 0.345, -1.3359294, 0.083715826, -0.29069257)
+top_level = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Table_hall4" unique_id=544788448]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6341522, 0.028882772, -0.5186329)
+shape = SubResource("CylinderShape3D_1x3kl")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Table_hall4" unique_id=1229570881]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.010090113, 0.123895764, -0.54752886)
+shape = SubResource("BoxShape3D_ifeun")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Table_hall4" unique_id=1756988995]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.68179345, 0.12445068, 0.10690427)
+shape = SubResource("BoxShape3D_ifeun")
+
+[node name="Table_hall5" type="StaticBody3D" parent="." unique_id=1960587001]
+transform = Transform3D(1, 0, 1.7484555e-07, 0, 1, 0, -1.7484555e-07, 0, 1, -0.5786978, 0.48686504, 1.4178088)
+script = ExtResource("2_tb")
+
+[node name="Model" parent="Table_hall5" unique_id=1724247912 instance=ExtResource("5_stol")]
+transform = Transform3D(0.18, 0, 0, 0, 0.18, 0, 0, 0, 0.18, 0.62337804, -0.20450836, -0.5231657)
+
+[node name="ChairNorth" type="Node3D" parent="Table_hall5" unique_id=60621523]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.7)
+script = ExtResource("3_ch")
+
+[node name="Model" parent="Table_hall5/ChairNorth" unique_id=1043837382 instance=ExtResource("6_stul")]
+transform = Transform3D(0.345, 0, 0, 0, 0.345, 0, 0, 0, 0.345, -0.5569601, 0.11441645, 0.8724909)
+top_level = true
+
+[node name="ChairSouth" type="Node3D" parent="Table_hall5" unique_id=375143506]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.7)
+script = ExtResource("3_ch")
+
+[node name="Model" parent="Table_hall5/ChairSouth" unique_id=157558089 instance=ExtResource("6_stul")]
+transform = Transform3D(0.345, 0, 0, 0, 0.345, 0, 0, 0, 0.345, 0.09634781, 0.083715826, 1.5322045)
+top_level = true
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Table_hall5" unique_id=921969835]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.63415205, -0.20572078, -0.5186329)
+shape = SubResource("CylinderShape3D_1x3kl")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="Table_hall5" unique_id=967141326]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0100899935, -0.23674476, -0.54752886)
+shape = SubResource("BoxShape3D_ifeun")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Table_hall5" unique_id=494749749]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.68179345, -0.19602871, 0.10690427)
+shape = SubResource("BoxShape3D_ifeun")
+
+[node name="ChairNorth2" type="Node3D" parent="Table_hall5" unique_id=1368436187]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3310044, 0, -1.3599391)
+script = ExtResource("3_ch")
+
+[node name="Model" parent="Table_hall5/ChairNorth2" unique_id=1648738 instance=ExtResource("6_stul")]
+transform = Transform3D(0.345, 0, 0, 0, 0.345, 0, 0, 0, 0.345, 0.0072698593, 0.07993725, 0.23592371)
+top_level = true
+
+[node name="ChairSouth2" type="Node3D" parent="Table_hall5" unique_id=1958209391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.3310044, 0, 0.040060878)
+script = ExtResource("3_ch")
+
+[node name="Model" parent="Table_hall5/ChairSouth2" unique_id=496916397 instance=ExtResource("6_stul")]
+transform = Transform3D(0.345, 0, 0, 0, 0.345, 0, 0, 0, 0.345, 0.6895128, 0.083715826, 0.91010463)
+top_level = true
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="Table_hall5" unique_id=1842510039]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5988774, -0.072687864, -1.1673949)
+shape = SubResource("BoxShape3D_ifeun")
+
+[node name="CollisionShape3D5" type="CollisionShape3D" parent="Table_hall5" unique_id=280872002]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2705808, -0.20501506, -0.5129618)
+shape = SubResource("BoxShape3D_ifeun")

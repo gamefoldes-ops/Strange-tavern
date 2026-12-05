@@ -1,0 +1,11 @@
+{
+  "_comment": "Рыбалка в колодце: забросил — сразу бросок d20, чем выше, тем лучше добыча. items — id из ingredients.json.",
+  "die": 20,
+  "loot": [
+    {"min": 1,  "max": 5,  "count": 0, "items": [], "text": "только тина, пусто"},
+    {"min": 6,  "max": 10, "count": 1, "items": ["acorn", "orchid"]},
+    {"min": 11, "max": 15, "count": 1, "items": ["pollen", "foot", "venom"]},
+    {"min": 16, "max": 19, "count": 1, "items": ["hair"]},
+    {"min": 20, "max": 20, "count": 2, "items": ["hair", "pollen", "foot", "venom"]}
+  ]
+}

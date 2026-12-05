@@ -1,0 +1,28 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" uid="uid://3tttjedebar0" path="res://scripts/hud.gd" id="1_hud"]
+[ext_resource type="Script" uid="uid://u8geowxrumnj" path="res://scripts/ui/cheat_panel.gd" id="2_cheat"]
+[ext_resource type="Script" path="res://scripts/ui/pause_menu.gd" id="4_pause"]
+[ext_resource type="Script" path="res://scripts/ui/suspicion_meter.gd" id="5_susp"]
+[ext_resource type="Script" path="res://scripts/ui/tutorial.gd" id="6_tut"]
+[ext_resource type="Script" path="res://scripts/ui/week_schedule.gd" id="7_week"]
+
+[node name="UILayer" type="Node"]
+
+[node name="HUD" type="CanvasLayer" parent="."]
+script = ExtResource("1_hud")
+
+[node name="CheatPanel" type="CanvasLayer" parent="."]
+script = ExtResource("2_cheat")
+
+[node name="PauseMenu" type="CanvasLayer" parent="."]
+script = ExtResource("4_pause")
+
+[node name="SuspicionMeter" type="CanvasLayer" parent="."]
+script = ExtResource("5_susp")
+
+[node name="Tutorial" type="CanvasLayer" parent="."]
+script = ExtResource("6_tut")
+
+[node name="WeekSchedule" type="CanvasLayer" parent="."]
+script = ExtResource("7_week")

@@ -1,0 +1,25 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/tavern/map_collision.gd" id="1_map"]
+[ext_resource type="PackedScene" path="res://assets/models/MAP.glb" id="2_glb"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_flight"]
+size = Vector3(1.02, 0.4, 2.5656)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cellar"]
+size = Vector3(2.3558, 0.4, 1.0)
+
+[node name="Map" type="StaticBody3D"]
+script = ExtResource("1_map")
+
+[node name="Model" parent="." instance=ExtResource("2_glb")]
+
+[node name="WalkRamps" type="StaticBody3D" parent="."]
+
+[node name="KitchenStairs" type="CollisionShape3D" parent="WalkRamps"]
+transform = Transform3D(1, 0, 0, 0, 0.8575, 0.5145, 0, -0.5145, 0.8575, 2.37, -0.6115, -6.2971)
+shape = SubResource("BoxShape3D_flight")
+
+[node name="CellarStairs" type="CollisionShape3D" parent="WalkRamps"]
+transform = Transform3D(0.857493, -0.514496, 0, 0.514496, 0.857493, 0, 0, 0, 1, -5.3371, -1.6375, -8.3)
+shape = SubResource("BoxShape3D_cellar")

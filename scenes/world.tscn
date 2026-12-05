@@ -1,0 +1,44 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/tavern/map.tscn" id="1_map"]
+[ext_resource type="PackedScene" path="res://scenes/tavern/door_main.tscn" id="2_dmain"]
+[ext_resource type="PackedScene" path="res://scenes/tavern/door_simple.tscn" id="3_dsimple"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_sky"]
+
+[sub_resource type="Sky" id="Sky_default"]
+sky_material = SubResource("ProceduralSkyMaterial_sky")
+
+[sub_resource type="Environment" id="Environment_world"]
+background_mode = 2
+sky = SubResource("Sky_default")
+
+[node name="World" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_world")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.8253356, 0.39910355, -0.39942145, 0, 0.7073882, 0.7068252, 0.5646425, -0.583368, 0.5838327, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Map" parent="." instance=ExtResource("1_map")]
+
+[node name="DoorMain" parent="." instance=ExtResource("2_dmain")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.7576, 1.1494, 3.5429)
+decorative = true
+
+[node name="DoorKitchen" parent="." instance=ExtResource("3_dsimple")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9775, 1.1928, -4.447)
+open_angle_deg = -100.0
+
+[node name="DoorCellar" parent="." instance=ExtResource("3_dsimple")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -3.6403, -0.086, -7.8763)
+open_angle_deg = -100.0
+lockable = true
+
+[node name="RoomLight" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.85, 0)
+light_color = Color(1, 0.85, 0.6, 1)
+light_energy = 3.0
+omni_range = 8.0

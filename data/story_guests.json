@@ -1,0 +1,70 @@
+{
+  "poll_seconds": 1.0,
+  "guests": [
+    {
+      "id": "heir_envoy",
+      "name": "Посланник наследника",
+      "day": 1,
+      "hour": 13,
+      "group": "heir_quest",
+      "wants": "growth",
+      "fallback": true,
+      "pay": 45,
+      "patience": 100,
+      "color": [0.82, 0.84, 0.92],
+      "done": "Посланник унёс заказ наследнику Серебряного Листа. Слух о вашем ремесле пошёл по эльфийским домам."
+    },
+    {
+      "id": "incubator_keeper",
+      "name": "Смотритель инкубатора",
+      "day": 2,
+      "hour": 15,
+      "group": "incubator_quest",
+      "wants": "sleep",
+      "fallback": true,
+      "pay": 45,
+      "patience": 100,
+      "color": [0.45, 0.75, 0.55],
+      "done": "Инкубатор получил своё зелье. Редкие бабочки переживут холодную ночь."
+    },
+    {
+      "id": "auction_decoder",
+      "name": "Переводчик аукциона",
+      "day": 3,
+      "hour": 16,
+      "group": "decode_auction_quest",
+      "wants": "tear",
+      "fallback": true,
+      "pay": 60,
+      "patience": 110,
+      "color": [0.55, 0.7, 0.85],
+      "done": "Переводчик унёс «Слезу чистоты». Язык аукционных записок теперь вам не помеха."
+    },
+    {
+      "id": "trade_broker",
+      "name": "Торговый посредник",
+      "day": 4,
+      "hour": 17,
+      "group": "trade_negotiation",
+      "wants": "dispel",
+      "fallback": true,
+      "pay": 70,
+      "patience": 110,
+      "color": [0.7, 0.65, 0.4],
+      "done": "Посредник заплатил по-крупному. Сделка на аукционе закреплена."
+    },
+    {
+      "id": "silver_heir",
+      "name": "Наследник Серебряного Листа",
+      "day": 6,
+      "hour": 12,
+      "group": "heir_quest",
+      "wants": "world_tree",
+      "fallback": true,
+      "pay": 130,
+      "patience": 140,
+      "color": [0.95, 0.9, 0.7],
+      "done": "Наследник сам явился за «Древнем». Неделя закончилась выгодной сделкой с эльфийским домом."
+    }
+  ]
+}

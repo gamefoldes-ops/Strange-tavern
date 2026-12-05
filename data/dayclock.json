@@ -1,0 +1,14 @@
+{
+  "start_hour": 10,
+  "end_hour": 22,
+  "minute_seconds": 2.0,
+  "days": [
+    {"name": "Понедельник", "quest": 15},
+    {"name": "Вторник", "quest": 35},
+    {"name": "Среда", "quest": 55},
+    {"name": "Четверг", "quest": 75},
+    {"name": "Пятница", "quest": 100},
+    {"name": "Суббота", "quest": 140},
+    {"name": "Воскресенье", "quest": 200}
+  ]
+}

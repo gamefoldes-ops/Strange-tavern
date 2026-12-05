@@ -1,14 +1,21 @@
 {
   "boil1_seconds": 30,
   "foam_seconds": 10,
-  "boil2_seconds": 30,
+  "boil2_seconds": 40,
+  "stir_strokes": 5,
   "water_per_kettle": 3,
-  "malt_per_kettle": 1,
   "buckets_per_kettle": 3,
   "kettles_per_barrel": 2,
   "ferment_seconds": 150,
-  "barrels_per_batch": 4,
-  "wort_quality": 0.85,
+  "keg_servings": 6,
+  "buckets_per_keg": 3,
+  "keg_height": 0.46,
+  "pour_seconds": 1.6,
+  "wort_quality_good": 0.9,
+  "wort_quality_bad": 0.4,
+  "good_beer_quality": 0.7,
   "fill_seconds": 1.2,
-  "needs": { "water": 3, "malt": 1 }
+  "fuel_start": 40,
+  "fuel_per_log": 50,
+  "foam_skim_hits": 1
 }

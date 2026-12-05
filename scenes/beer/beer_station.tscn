@@ -1,0 +1,240 @@
+[gd_scene format=3 uid="uid://jmhtr8n7n032"]
+
+[ext_resource type="Script" uid="uid://c5cag33odrdci" path="res://scripts/beer/beer_kettle.gd" id="1_k"]
+[ext_resource type="PackedScene" uid="uid://d35jup8o1138j" path="res://assets/models/kotel2.glb" id="2_kotel"]
+[ext_resource type="PackedScene" uid="uid://i0ixoy4h1m2a" path="res://assets/models/kostyor.glb" id="4_fire"]
+[ext_resource type="ArrayMesh" uid="uid://ctd3lr2hgg2ri" path="res://assets/meshes/pena.tres" id="5_nw7ct"]
+[ext_resource type="PackedScene" uid="uid://mbbaolsaqok7" path="res://assets/models/koster.glb" id="5_ring"]
+[ext_resource type="PackedScene" uid="uid://d2qxlu875ffi1" path="res://assets/models/mernaia_loshka.glb" id="6_ladle"]
+[ext_resource type="Script" uid="uid://btrq2kdwfnkyq" path="res://scripts/beer/well.gd" id="7_well"]
+[ext_resource type="PackedScene" uid="uid://daxb5dcpaqfr1" path="res://assets/models/kolodec.glb" id="8_kolodec"]
+[ext_resource type="ArrayMesh" uid="uid://bplbs5qfogmff" path="res://assets/meshes/kranv.tres" id="8_nw7ct"]
+[ext_resource type="ArrayMesh" uid="uid://c5pdhq1rta12f" path="res://assets/meshes/kranh.tres" id="9_dcamk"]
+[ext_resource type="ArrayMesh" uid="uid://0qy265mjlh31" path="res://assets/meshes/meshok_hmel.tres" id="9_g38v5"]
+[ext_resource type="Script" uid="uid://y7le4055um1g" path="res://scripts/beer/malt_sack.gd" id="9_sack"]
+[ext_resource type="Script" uid="uid://c8kdy7ajjk20b" path="res://scripts/beer/beer_barrel.gd" id="11_bar"]
+[ext_resource type="PackedScene" uid="uid://bov6aeatx3l4r" path="res://assets/models/superboshka.glb" id="12_boshka"]
+[ext_resource type="Script" uid="uid://b2esi2piysami" path="res://scripts/beer/yeast_bin.gd" id="13_yeast"]
+[ext_resource type="Script" uid="uid://cin8haxnwosvj" path="res://scripts/props/wood_pile.gd" id="14_wood"]
+[ext_resource type="PackedScene" uid="uid://dfpyg6fgicb5j" path="res://assets/models/drova.glb" id="15_drova"]
+[ext_resource type="Script" uid="uid://bu4na657hpc72" path="res://scripts/props/tool_shelf.gd" id="16_shelf"]
+[ext_resource type="PackedScene" path="res://scenes/props/bucket.tscn" id="18_bucket"]
+[ext_resource type="PackedScene" uid="uid://d3qii0soet1hc" path="res://assets/models/hmel1.glb" id="20_hmel1"]
+[ext_resource type="PackedScene" uid="uid://8a8ucbtxje76" path="res://assets/models/hmel2.glb" id="21_hmel2"]
+[ext_resource type="PackedScene" uid="uid://bd8m08p5uspra" path="res://assets/models/taz.glb" id="22_taz"]
+[ext_resource type="PackedScene" uid="uid://cojen47u2ofeh" path="res://assets/models/openboshka.glb" id="23_openboshka"]
+[ext_resource type="PackedScene" uid="uid://bachxqd1r6tl2" path="res://assets/models/toolpolka.glb" id="24_toolpolka"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_ifeun"]
+height = 0.91156006
+radius = 0.30615234
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_liq"]
+shading_mode = 0
+albedo_color = Color(0.42, 0.36, 0.26, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_liq"]
+top_radius = 0.2626953
+bottom_radius = 0.2626953
+height = 0.02
+radial_segments = 24
+rings = 1
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_1x3kl"]
+height = 2.361023
+radius = 0.73046875
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w2s06"]
+size = Vector3(0.5293274, 0.64772034, 0.3184204)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_bmmkb"]
+height = 1.3066406
+radius = 0.1586914
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_r3nmj"]
+size = Vector3(1.982544, 2.0185547, 1.9955444)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_w2s06"]
+height = 2.4543457
+radius = 0.26464844
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ifeun"]
+size = Vector3(1.4040527, 1.1728516, 1.8050537)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1x3kl"]
+size = Vector3(0.2154541, 0.42297363, 1.2753906)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_bmmkb"]
+size = Vector3(13.989685, 35.463806, 15.85553)
+
+[node name="BeerStation" type="Node3D" unique_id=150239905]
+
+[node name="BeerKettle" type="StaticBody3D" parent="." unique_id=33821396]
+transform = Transform3D(2.541, 0, 0, 0, 1.135, 0, 0, 0, 2.541, 2.5889711, -0.21169317, -5.3760824)
+script = ExtResource("1_k")
+
+[node name="FireRing" parent="BeerKettle" unique_id=1533182798 instance=ExtResource("5_ring")]
+transform = Transform3D(0.347, 0, 0, 0, 0.347, 0, 0, 0, 0.347, 0.019187927, 1.0968943, 0.0033502579)
+
+[node name="Kotel" parent="BeerKettle" unique_id=1509813475 instance=ExtResource("2_kotel")]
+transform = Transform3D(0.276696, 0, 0, 0, 0.276696, 0, 0, 0, 0.276696, 0.030324936, 0.8952908, 0)
+
+[node name="Fire" parent="BeerKettle" unique_id=2124450269 instance=ExtResource("4_fire")]
+transform = Transform3D(0.332, 0, 0, 0, 0.332, 0, 0, 0, 0.332, 0.0058341026, 0.9340852, -0.0067014694)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BeerKettle" unique_id=1049939430]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6512181, 0)
+shape = SubResource("CylinderShape3D_ifeun")
+
+[node name="Liquid" type="MeshInstance3D" parent="BeerKettle" unique_id=2047836084]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.03251028, 0.849, 0)
+material_override = SubResource("StandardMaterial3D_liq")
+mesh = SubResource("CylinderMesh_liq")
+
+[node name="Foam" type="MeshInstance3D" parent="BeerKettle" unique_id=510254332]
+transform = Transform3D(0.25358772, 0.0033748187, 0.05250978, -0.00421045, 0.211972, -6.5281315e-11, -0.052502844, -0.0006987229, 0.25362125, 0.03148842, 0.6967759, 0.0050792694)
+mesh = ExtResource("5_nw7ct")
+
+[node name="Well" type="StaticBody3D" parent="." unique_id=166756101]
+transform = Transform3D(0.926355, 0, -0.082258105, 0, 0.93, 0, 0.082258105, 0, 0.926355, 1.0782042, -0.5286314, -2.180272)
+script = ExtResource("7_well")
+
+[node name="Model" parent="Well" unique_id=1317778687 instance=ExtResource("8_kolodec")]
+transform = Transform3D(0.562796, 0, 0, 0, 0.562796, 0, 0, 0, 0.562796, 0, 1.203889, -0.010224)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Well" unique_id=2111838724]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1888367, 0)
+shape = SubResource("CylinderShape3D_1x3kl")
+
+[node name="Kranv" type="MeshInstance3D" parent="Well" unique_id=1017338221]
+transform = Transform3D(-1.5954656e-08, 0, -0.365, 0, 0.365, 0, 0.365, 0, -1.5954656e-08, 0.010255337, 1.5959356, 0.007927895)
+mesh = ExtResource("8_nw7ct")
+
+[node name="Kranh" type="MeshInstance3D" parent="Well" unique_id=1042445258]
+transform = Transform3D(-1.5954654e-08, 0, 0.36499995, 0, 0.36499995, 0, -0.36499995, 0, -1.5954654e-08, 0.017904282, 1.5977272, -0.0054979324)
+mesh = ExtResource("9_dcamk")
+
+[node name="MaltSack_barley" type="StaticBody3D" parent="." unique_id=602931837]
+transform = Transform3D(-1, 0, 8.742278e-08, 8.742278e-08, -4.371139e-08, 1, 3.821371e-15, 1, 4.371139e-08, 2.796905, 0.19470578, -8.316747)
+script = ExtResource("9_sack")
+sack_label = "Ячменный солод"
+grain = Vector3(0.78, 0.6, 0.32)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MaltSack_barley" unique_id=66398130]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0025634766, 0.30401093, 0)
+shape = SubResource("BoxShape3D_w2s06")
+
+[node name="Model" parent="MaltSack_barley" unique_id=1933247919 instance=ExtResource("21_hmel2")]
+transform = Transform3D(0.325, 0, 0, 0, 0.325, 0, 0, 0, 0.325, 0, 0.3844937, 0)
+
+[node name="MaltSack_ale" type="StaticBody3D" parent="." unique_id=44455405]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 2.120095, 0.20285162, -8.301355)
+script = ExtResource("9_sack")
+beer_style = "dark_ale"
+sack_label = "Хмелевой солод"
+grain = Vector3(0.42, 0.34, 0.18)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MaltSack_ale" unique_id=365384942]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.31, 0.009246826)
+shape = SubResource("BoxShape3D_w2s06")
+
+[node name="Model" parent="MaltSack_ale" unique_id=607381309 instance=ExtResource("20_hmel1")]
+transform = Transform3D(-0.325, 0, 2.8412401e-08, 0, 0.325, 0, -2.8412401e-08, 0, -0.325, 0, 0.3844937, 0)
+
+[node name="MaltSack_honey" type="StaticBody3D" parent="." unique_id=1805191334]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.5437245, 0, -8.051339)
+script = ExtResource("9_sack")
+beer_style = "honey_brew"
+sack_label = "Мёд"
+grain = Vector3(0.85, 0.6, 0.2)
+flat_stack = false
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MaltSack_honey" unique_id=352127257]
+transform = Transform3D(1.64, 0, 0, 0, 1.64, 0, 0, 0, 1.64, 0.005705476, 0.98010695, 0)
+shape = SubResource("CylinderShape3D_bmmkb")
+
+[node name="Model" parent="MaltSack_honey" unique_id=1692345833 instance=ExtResource("23_openboshka")]
+transform = Transform3D(0.22, 0, 0, 0, 0.22, 0, 0, 0, 0.22, 0, 0.38892907, 0)
+
+[node name="MaltSack_wheat" type="StaticBody3D" parent="." unique_id=351235243]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4548573, 0, -8.162235)
+script = ExtResource("9_sack")
+beer_style = "wheat_beer"
+sack_label = "Пшеничный солод"
+grain = Vector3(0.85, 0.78, 0.5)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MaltSack_wheat" unique_id=805393558]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.0077056885, 0.20447022, 0.24249268)
+shape = SubResource("BoxShape3D_w2s06")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="MaltSack_wheat" unique_id=185581714]
+transform = Transform3D(-0.325, 0, 2.8412401e-08, 2.8412401e-08, -1.4206201e-08, 0.325, 1.2419455e-15, 0.325, 1.4206201e-08, 0, 0.19666812, 0.28173828)
+mesh = ExtResource("9_g38v5")
+
+[node name="BeerBarrel3" type="StaticBody3D" parent="." unique_id=523356131]
+transform = Transform3D(-2.1855693e-07, 0, -1, 0, 1, 0, 1, 0, -2.1855693e-07, -9.892836, -1.0164824, -3.2057424)
+script = ExtResource("11_bar")
+model_yaw = -90.0
+
+[node name="Model" parent="BeerBarrel3" unique_id=720288491 instance=ExtResource("12_boshka")]
+transform = Transform3D(-4.2662315e-08, 0, 0.976, 0, 0.976, 0, -0.976, 0, -4.2662315e-08, 0, 0.420714, -0.079286)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BeerBarrel3" unique_id=1183877183]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.420714, 0)
+shape = SubResource("BoxShape3D_r3nmj")
+
+[node name="YeastBin" type="StaticBody3D" parent="." unique_id=452471974]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.42363477, 0, -7.9077034)
+script = ExtResource("13_yeast")
+
+[node name="Model" parent="YeastBin" unique_id=452471975 instance=ExtResource("22_taz")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0.043, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="YeastBin" unique_id=1416330589]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1837158, 0)
+shape = SubResource("CylinderShape3D_w2s06")
+
+[node name="WoodPile" type="StaticBody3D" parent="." unique_id=334740088]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.597923, 0.67270684, -7.3827624)
+script = ExtResource("14_wood")
+
+[node name="Model" parent="WoodPile" unique_id=1336952028 instance=ExtResource("15_drova")]
+transform = Transform3D(0.785, 0, 0, 0, 0.785, 0, 0, 0, 0.785, -0.26152706, -2.2552204, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WoodPile" unique_id=533858352]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.217, 0)
+shape = SubResource("BoxShape3D_ifeun")
+
+[node name="ToolShelf" type="StaticBody3D" parent="." unique_id=1185256367]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.7011185, 0, -3.8427222)
+script = ExtResource("16_shelf")
+tool_kinds = Array[String](["ladle", "rod"])
+
+[node name="Rack" parent="ToolShelf" unique_id=1550128401 instance=ExtResource("24_toolpolka")]
+transform = Transform3D(0.23, 1.2222579e-10, 7.41629e-13, -1.2222587e-10, 0.22998303, 0.0027961954, 7.41629e-13, -0.0027961954, 0.22998303, 0.021728516, 0.85345215, -1.4996383)
+
+[node name="Model_ladle" parent="ToolShelf" unique_id=941237909 instance=ExtResource("6_ladle")]
+transform = Transform3D(-7.86805e-09, 0.18, -7.868049e-09, -3.8116484e-23, -7.868049e-09, -0.18, -0.18, -7.86805e-09, 3.4392336e-16, -0.10559082, 1.2029232, -1.8568547)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ToolShelf" unique_id=175997293]
+transform = Transform3D(-4.371139e-08, 1, -4.371139e-08, 0, -4.371139e-08, -1, -1, -4.371139e-08, 1.9106855e-15, -0.034851074, 0.80024874, -1.8568547)
+shape = SubResource("BoxShape3D_1x3kl")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="ToolShelf" unique_id=363567646]
+transform = Transform3D(0.23, 1.2222579e-10, 7.41629e-13, -1.2222587e-10, 0.22998303, 0.0027961954, 7.41629e-13, -0.0027961954, 0.22998303, 1.6352873, 1.565324, -1.3382308)
+shape = SubResource("BoxShape3D_bmmkb")
+
+[node name="SpareBucket" parent="." unique_id=290973399 instance=ExtResource("18_bucket")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5810704, -0.01862806, -2.0637174)
+
+[node name="BeerBarrel4" type="StaticBody3D" parent="." unique_id=1354614392]
+transform = Transform3D(-2.1855693e-07, 0, -1, 0, 1, 0, 1, 0, -2.1855693e-07, -9.892836, -1.0164824, -1.190247)
+script = ExtResource("11_bar")
+model_yaw = -90.0
+
+[node name="Model" parent="BeerBarrel4" unique_id=1750687695 instance=ExtResource("12_boshka")]
+transform = Transform3D(-4.2662315e-08, 0, 0.976, 0, 0.976, 0, -0.976, 0, -4.2662315e-08, 0, 0.420714, -0.079286)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BeerBarrel4" unique_id=2088630304]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.420714, 0)
+shape = SubResource("BoxShape3D_r3nmj")

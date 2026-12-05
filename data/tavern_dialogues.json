@@ -1,0 +1,5622 @@
+{
+  "language": "ru",
+  "total": 600,
+  "speaker_counts": {
+    "tavern": 200,
+    "police": 150,
+    "elf": 250
+  },
+  "integration_note": "All 600 original IDs, speaker, category and trigger_group values are preserved. The 55 plot event_hint values have been replaced with new thematic contexts, not completed events. Other event_hint values are unchanged. Use actual game-state gates before selecting lines: suspicion, correct/failed order, customer knowledge of the casino or debt, and enabled optional systems. The heir, incubator, cipher, auction, vane, ricochet, witness, alibi and suspicion algorithm are proposed mechanics, not confirmed implementations. The separate story pack is optional. Canon: ~100 pints lost at Dub Casino, 200 due at 18:00 at end of week, potions and butterflies; no invented poisoning quest.",
+  "dialogues": [
+    {
+      "id": "tavern_joy_001",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "О-о! Вот ради чего я сегодня не пришиб начальника киркой!"
+    },
+    {
+      "id": "tavern_joy_002",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Первый глоток — и будто жалованье опять целое."
+    },
+    {
+      "id": "tavern_joy_003",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Хозяин, этой бочке надо поставить памятник. Только пустой."
+    },
+    {
+      "id": "tavern_joy_004",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Смотри, Грум, у него пена выше твоей шапки!"
+    },
+    {
+      "id": "tavern_joy_005",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я жене обещал одну кружку. О размере мы не договаривались."
+    },
+    {
+      "id": "tavern_joy_006",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вот теперь я верю, что у гномов есть будущее."
+    },
+    {
+      "id": "tavern_joy_007",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "За такую варку даже эльфу простил бы его рост."
+    },
+    {
+      "id": "tavern_joy_008",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Погоди, не уноси! Я ещё с последним глотком прощаюсь."
+    },
+    {
+      "id": "tavern_joy_009",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Ух, аж пальцы на ногах разжались после смены!"
+    },
+    {
+      "id": "tavern_joy_010",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Дружище, сегодня твоя бочка выиграла у всех остальных."
+    },
+    {
+      "id": "tavern_joy_011",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Пиво такое доброе, что я почти готов заплатить налоги."
+    },
+    {
+      "id": "tavern_joy_012",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Эх, если бы кубики приносили столько радости, сколько твой эль!"
+    },
+    {
+      "id": "tavern_joy_013",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вот это дело. Никаких костей, ставок и жуликов — только пиво."
+    },
+    {
+      "id": "tavern_joy_014",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Слышь, музыкант! Играй что-нибудь, под что борода танцует!"
+    },
+    {
+      "id": "tavern_joy_015",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я зашёл погреться, а нашёл причину остаться до вечера."
+    },
+    {
+      "id": "tavern_joy_016",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "На шахте сегодня нашли серебро. А настоящее золото, оказывается, тут."
+    },
+    {
+      "id": "tavern_joy_017",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Ха! Сосед теперь сам просит показать, где я такое взял."
+    },
+    {
+      "id": "tavern_joy_018",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Тише, братцы. Дайте мне пережить этот прекрасный глоток."
+    },
+    {
+      "id": "tavern_joy_019",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Твои бочки явно переживут нашу городскую управу."
+    },
+    {
+      "id": "tavern_joy_020",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "С таким элем можно и тёщу пригласить. Хотя нет, не настолько хорошим я стал."
+    },
+    {
+      "id": "tavern_joy_021",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вчера было прилично, а сегодня прямо праздник какой-то!"
+    },
+    {
+      "id": "tavern_joy_022",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Закажу ещё. Домой всё равно по той же дороге."
+    },
+    {
+      "id": "tavern_joy_023",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вот это я называю хорошим вложением пинтов!"
+    },
+    {
+      "id": "tavern_joy_024",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Поднимем кружки за тех, кто работает, а не живёт с чужих долгов!"
+    },
+    {
+      "id": "tavern_joy_025",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Клянусь молотом, у тебя сегодня рука лёгкая."
+    },
+    {
+      "id": "tavern_joy_026",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Наконец-то место, где меня не спрашивают, почему я такой короткий."
+    },
+    {
+      "id": "tavern_joy_027",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "С таким пивом даже воскресные колокола звучат приятнее."
+    },
+    {
+      "id": "tavern_joy_028",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Оставьте хозяину проход! Человек нам счастье носит."
+    },
+    {
+      "id": "tavern_joy_029",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если кто спросит, я сегодня был на дегустации. Звучит солидно."
+    },
+    {
+      "id": "tavern_joy_030",
+      "speaker": "tavern",
+      "category": "joy",
+      "trigger_group": "order_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Хозяин, не вздумай закрываться! У нас ещё столько поводов радоваться."
+    },
+    {
+      "id": "tavern_thanks_001",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "От души, старина. За хорошую кружку и добрые руки."
+    },
+    {
+      "id": "tavern_thanks_002",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Спасибо. Я сегодня с рассвета на ногах, а тут впервые сел как следует."
+    },
+    {
+      "id": "tavern_thanks_003",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вот так и надо встречать гнома: без вопросов о зарплате."
+    },
+    {
+      "id": "tavern_thanks_004",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Благодарю. Не каждый хозяин помнит, что я предпочитаю светлое."
+    },
+    {
+      "id": "tavern_thanks_005",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Забирай лишний пинт. Не всё же оставлять в «Дуб казино»."
+    },
+    {
+      "id": "tavern_thanks_006",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Ты напоил меня лучше, чем мой брат на собственной свадьбе. Спасибо."
+    },
+    {
+      "id": "tavern_thanks_007",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Благодарствую, мастер. Пивовар из тебя куда лучше, чем игрок в кости."
+    },
+    {
+      "id": "tavern_thanks_008",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Сегодня у меня добрый день, не жалко и тебе помочь."
+    },
+    {
+      "id": "tavern_thanks_009",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Спасибо, что не заставил ждать, пока борода до пола вырастет."
+    },
+    {
+      "id": "tavern_thanks_010",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вот за такое обслуживание я вернусь и завтра."
+    },
+    {
+      "id": "tavern_thanks_011",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Передай спасибо тому, кто варил. А, сам? Тогда дважды спасибо."
+    },
+    {
+      "id": "tavern_thanks_012",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Славная работа. Надеюсь, дома у тебя тоже будет чем накрыть стол."
+    },
+    {
+      "id": "tavern_thanks_013",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Приятно отдать пинты тому, кто зарабатывает их честно."
+    },
+    {
+      "id": "tavern_thanks_014",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Спасибо за тёплый приём. На улице нынче даже камни мёрзнут."
+    },
+    {
+      "id": "tavern_thanks_015",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Ты меня сегодня от ворчания спас. Семья будет благодарна."
+    },
+    {
+      "id": "tavern_thanks_016",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Пожалуй, расскажу о твоей таверне нашей артели."
+    },
+    {
+      "id": "tavern_thanks_017",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Сердечно благодарю. У тебя я хотя бы не чувствую себя кошельком на ножках."
+    },
+    {
+      "id": "tavern_thanks_018",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "За доброе слово и добрый эль — спасибо, хозяин."
+    },
+    {
+      "id": "tavern_thanks_019",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я не люблю хвалить молодых. Но сегодня придётся."
+    },
+    {
+      "id": "tavern_thanks_020",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Ты уж держись, ладно? Хороших пивоваров в городе мало."
+    },
+    {
+      "id": "tavern_thanks_021",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вот это сервис. Даже мой гербовый советник так не старается."
+    },
+    {
+      "id": "tavern_thanks_022",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Благодарю, что выслушал. Дома мне только и говорят: «Хватит про шахту»."
+    },
+    {
+      "id": "tavern_thanks_023",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Пинты пересчитал, всё верно. Спасибо за честность."
+    },
+    {
+      "id": "tavern_thanks_024",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Будь здоров. Пусть касса у тебя сегодня звенит до закрытия."
+    },
+    {
+      "id": "tavern_thanks_025",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Честь тебе и твоей бочке, хозяин."
+    },
+    {
+      "id": "tavern_thanks_026",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Спасибо за то, что здесь можно забыть про городские сплетни."
+    },
+    {
+      "id": "tavern_thanks_027",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Славно посидел. Зови, если снова сваришь такой сорт."
+    },
+    {
+      "id": "tavern_thanks_028",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Заслужил доброе слово, а я на добрые слова обычно скуп."
+    },
+    {
+      "id": "tavern_thanks_029",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Спасибо. С такой работой и семью прокормить можно."
+    },
+    {
+      "id": "tavern_thanks_030",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "У нас в квартале скоро праздник. Посоветую твою таверну."
+    },
+    {
+      "id": "tavern_thanks_031",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мне и дед рассказывал: уважай того, кто умеет варить. Благодарю."
+    },
+    {
+      "id": "tavern_thanks_032",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не знаю, что у тебя за заботы, но желаю, чтобы всё наладилось."
+    },
+    {
+      "id": "tavern_thanks_033",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вот за это я и люблю маленькие таверны. Спасибо тебе."
+    },
+    {
+      "id": "tavern_thanks_034",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Сегодня ты заработал не только пинты, но и моё уважение."
+    },
+    {
+      "id": "tavern_thanks_035",
+      "speaker": "tavern",
+      "category": "thanks",
+      "trigger_group": "order_delivered",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Благодарю за вечер. Пусть завтрашний будет ещё удачнее."
+    },
+    {
+      "id": "tavern_anger_001",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я что, в очередь за королевской аудиенцией встал? Где мой заказ?!"
+    },
+    {
+      "id": "tavern_anger_002",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Гномы горы пробивают быстрее, чем ты кружку наливаешь!"
+    },
+    {
+      "id": "tavern_anger_003",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Это пиво или наказание за мои прошлые грехи?"
+    },
+    {
+      "id": "tavern_anger_004",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я плачу пинтами, а не обещаниями! И жду того же от тебя."
+    },
+    {
+      "id": "tavern_anger_005",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "У тебя на стойке больше дел, чем в городской управе, а толку столько же."
+    },
+    {
+      "id": "tavern_anger_006",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "С таким обслуживанием до конца недели клиентов не останется."
+    },
+    {
+      "id": "tavern_anger_007",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если бы за ожидание платили, я уже выкупил бы «Дуб казино»."
+    },
+    {
+      "id": "tavern_anger_008",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Эй! Не испытывай мою доброту. Она у меня на сегодня почти кончилась."
+    },
+    {
+      "id": "tavern_anger_009",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вот только не надо мне улыбаться. Заказ исправь!"
+    },
+    {
+      "id": "tavern_anger_010",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я из шахты пришёл отдыхать, а не на вторую смену терпения."
+    },
+    {
+      "id": "tavern_anger_011",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Хозяин, ты меня вообще слышишь или разговариваешь с бочками?"
+    },
+    {
+      "id": "tavern_anger_012",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Даже у тролля в придорожном сарае дела идут быстрее."
+    },
+    {
+      "id": "tavern_anger_013",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не вынуждай меня объяснять соседям, куда больше не стоит ходить."
+    },
+    {
+      "id": "tavern_anger_014",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я сюда не долг отрабатывать пришёл. Я клиент!"
+    },
+    {
+      "id": "tavern_anger_015",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "В следующий раз поставь на входе надпись: «Запаситесь терпением»."
+    },
+    {
+      "id": "tavern_anger_016",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "У меня дома жена ждёт, а у тебя, похоже, время остановилось."
+    },
+    {
+      "id": "tavern_anger_017",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Сначала научись обслуживать гномов, потом мечтай о богатстве."
+    },
+    {
+      "id": "tavern_anger_018",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мне не нужны оправдания на три страницы. Мне нужен нормальный заказ."
+    },
+    {
+      "id": "tavern_anger_019",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Да чтоб мне бороду побрили, если я ещё раз так долго ждать стану!"
+    },
+    {
+      "id": "tavern_anger_020",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Хватит бегать мимо моего стола, я не предмет обстановки!"
+    },
+    {
+      "id": "tavern_anger_021",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вот интересно, на что здесь уходят мои пинты?"
+    },
+    {
+      "id": "tavern_anger_022",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Что, хозяин, все силы на какие-то другие дела потратил?"
+    },
+    {
+      "id": "tavern_anger_023",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мой дед бы за такое обслуживание сам полез за стойку."
+    },
+    {
+      "id": "tavern_anger_024",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я понимаю, у всех проблемы. Но почему я за твои плачу?"
+    },
+    {
+      "id": "tavern_anger_025",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Дружище, это таверна, а не испытание на выносливость в подземелье!"
+    },
+    {
+      "id": "tavern_anger_026",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "С каждым таким заказом соседняя пивная мне нравится всё больше."
+    },
+    {
+      "id": "tavern_anger_027",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Поправь дело сейчас, пока я ещё разговариваю нормально."
+    },
+    {
+      "id": "tavern_anger_028",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Своим знакомым, надеюсь, ты так же долго всё несёшь?"
+    },
+    {
+      "id": "tavern_anger_029",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Оставь сказки для любителей настольных приключений."
+    },
+    {
+      "id": "tavern_anger_030",
+      "speaker": "tavern",
+      "category": "anger",
+      "trigger_group": "service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вот и всё. Сегодня мои пинты тебя больше не увидят."
+    },
+    {
+      "id": "tavern_rumor_001",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Шепчутся, будто у «Дуб казино» теперь новый любимый должник. Кто бы это мог быть?"
+    },
+    {
+      "id": "tavern_rumor_002",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Слышал, пивовар опять взялся за старое ремесло. Надеюсь, речь о пиве."
+    },
+    {
+      "id": "tavern_rumor_003",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Говорят, эльфы в нашем квартале стали чаще появляться. Не по хмелю же соскучились."
+    },
+    {
+      "id": "tavern_rumor_004",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "У нас в кузнице спорили, можно ли заработать двести пинтов за неделю. Один ответил: «Если не спать»."
+    },
+    {
+      "id": "tavern_rumor_005",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Соседка видела банку с бабочкой у торговца. Клянётся, что та светилась."
+    },
+    {
+      "id": "tavern_rumor_006",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Полиция спрашивала на рынке про бывших алхимиков. Может, очередная кампания для отчётности."
+    },
+    {
+      "id": "tavern_rumor_007",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "В «Дубе» будто дают отсрочку до вечера конца недели. А проценты у них не гномьей мерки."
+    },
+    {
+      "id": "tavern_rumor_008",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Длинноухие, говорят, покупают у гномов такое, что в обычной лавке и не спросишь."
+    },
+    {
+      "id": "tavern_rumor_009",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мой брат сказал, что видел знакомую шапку у казино. Мало ли одинаковых шапок."
+    },
+    {
+      "id": "tavern_rumor_010",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [
+        "victim"
+      ],
+      "text": "Говорят, кое-кто стал жертвой слишком удачных кубиков соперника. Я бы проверил сами кости."
+    },
+    {
+      "id": "tavern_rumor_011",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Бабочек теперь на рынке спрашивают чаще, чем табак. Чудные времена."
+    },
+    {
+      "id": "tavern_rumor_012",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [
+        "decode"
+      ],
+      "text": "Кто-то болтал о записках на эльфийском. Без дешифровки и не поймёшь, заказ это или стихи."
+    },
+    {
+      "id": "tavern_rumor_013",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [
+        "auction"
+      ],
+      "text": "Слыхали про аукцион редкостей? Там за одну необычную бабочку просят больше недельного заработка."
+    },
+    {
+      "id": "tavern_rumor_014",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [
+        "witness"
+      ],
+      "text": "Бывший игрок из «Дуба» ищет свидетеля. Никто не хочет связываться с той компанией."
+    },
+    {
+      "id": "tavern_rumor_015",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Говорят, у хозяина этого заведения семейные хлопоты. Не будем лезть, пока сам не скажет."
+    },
+    {
+      "id": "tavern_rumor_016",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [
+        "incubator"
+      ],
+      "text": "На площади судачат про инкубатор для редких бабочек. Вот уж прибыльное хозяйство, если слух не врёт."
+    },
+    {
+      "id": "tavern_rumor_017",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [
+        "vane"
+      ],
+      "text": "Старый часовщик уверяет, что флюгер может служить знаком. А я думал, он просто ветер показывает."
+    },
+    {
+      "id": "tavern_rumor_018",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Кто-то пустил слух, что гномья полиция скоро устроит большой обход таверн."
+    },
+    {
+      "id": "tavern_rumor_019",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "У длинноухих нынче денег хватает, а вот с зельями, говорят, перебои."
+    },
+    {
+      "id": "tavern_rumor_020",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [
+        "heir"
+      ],
+      "text": "Знаешь наследника той эльфийской семьи? Болтают, он нанимает торговцев даже среди гномов."
+    },
+    {
+      "id": "tavern_rumor_021",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [
+        "algorithm"
+      ],
+      "text": "Слышал, у начальника полиции новый алгоритм проверки лавок. Посмотрим, хватит ли ему пальцев считать."
+    },
+    {
+      "id": "tavern_rumor_022",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Про одного должника говорили: проиграл сто, а вернуть велели двести. Щедрые у нас кредиторы."
+    },
+    {
+      "id": "tavern_rumor_023",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Купец уверяет, что в городе ходят поддельные заказы от эльфов. Вот кому на руку слухи."
+    },
+    {
+      "id": "tavern_rumor_024",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Уличные мальчишки говорят, банда ищет пивовара. Может, пить захотели. Может, и нет."
+    },
+    {
+      "id": "tavern_rumor_025",
+      "speaker": "tavern",
+      "category": "rumor",
+      "trigger_group": "suspicion_rising",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Тут столько слухов, что я уже не знаю, пришёл за пивом или на заседание суда."
+    },
+    {
+      "id": "tavern_accusation_001",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Слушай, хозяин. Ты ведь раньше зельями занимался? Не делай вид, что впервые слышишь."
+    },
+    {
+      "id": "tavern_accusation_002",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я спрашиваю без шуток: ты эльфам зелья продаёшь?"
+    },
+    {
+      "id": "tavern_accusation_003",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Отчего длинноухим так полюбилась твоя таверна? Они сюда не ради низких потолков ходят."
+    },
+    {
+      "id": "tavern_accusation_004",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Ты снова связался с бабочками? Я помню, чем ты раньше промышлял."
+    },
+    {
+      "id": "tavern_accusation_005",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "В «Дуб казино» тебя видели или это очередная байка?"
+    },
+    {
+      "id": "tavern_accusation_006",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Скажи честно: деньги тебе нужны на семью или на чей-то долг?"
+    },
+    {
+      "id": "tavern_accusation_007",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мне рассказывали про необычные заказы у тебя. Хочешь объяснить сам?"
+    },
+    {
+      "id": "tavern_accusation_008",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [
+        "alibi"
+      ],
+      "text": "Если полиция спросит, я не стану выдумывать тебе алиби."
+    },
+    {
+      "id": "tavern_accusation_009",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [
+        "witness"
+      ],
+      "text": "Ты ведь понимаешь, что один свидетель может пустить всю твою торговлю по швам?"
+    },
+    {
+      "id": "tavern_accusation_010",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Почему о твоих старых знакомых опять судачит весь рынок?"
+    },
+    {
+      "id": "tavern_accusation_011",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Скажи, это таверна или ты снова решил стать алхимиком?"
+    },
+    {
+      "id": "tavern_accusation_012",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Тебе действительно предлагают за бабочек столько, сколько рассказывают?"
+    },
+    {
+      "id": "tavern_accusation_013",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [
+        "incubator"
+      ],
+      "text": "Если у тебя инкубатор, что ты в нём выращиваешь? Я любопытный, не слепой."
+    },
+    {
+      "id": "tavern_accusation_014",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [
+        "auction"
+      ],
+      "text": "Аукцион редкостей — не самое обычное место для пивовара, согласись."
+    },
+    {
+      "id": "tavern_accusation_015",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [
+        "decode"
+      ],
+      "text": "Зачем хозяину пивной дешифровка эльфийских писем?"
+    },
+    {
+      "id": "tavern_accusation_016",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я не обвиняю тебя за знакомство с эльфами. Я спрашиваю про товар."
+    },
+    {
+      "id": "tavern_accusation_017",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "У тебя неприятности с бандой? Если да, не втягивай моих товарищей."
+    },
+    {
+      "id": "tavern_accusation_018",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [
+        "vane"
+      ],
+      "text": "Если флюгер у тебя не просто украшение, я предпочту об этом не знать."
+    },
+    {
+      "id": "tavern_accusation_019",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [
+        "heir"
+      ],
+      "text": "Вдруг тот наследник действительно заказывает у тебя редкости? Не шути с большими именами."
+    },
+    {
+      "id": "tavern_accusation_020",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Ты уверен, что твои прежние покупатели не подставят тебя ради пары пинтов?"
+    },
+    {
+      "id": "tavern_accusation_021",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [
+        "victim"
+      ],
+      "text": "Не хочу однажды оказаться жертвой чужой сделки, сидя за этой стойкой."
+    },
+    {
+      "id": "tavern_accusation_022",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [
+        "algorithm"
+      ],
+      "text": "Слышал, полиция теперь ведёт подозрительные лавки по особому алгоритму. Тебе есть о чём тревожиться?"
+    },
+    {
+      "id": "tavern_accusation_023",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Ты сегодня необычно торопишься. Кто-нибудь поставил тебе срок?"
+    },
+    {
+      "id": "tavern_accusation_024",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Скажи, приятель, если я попрошу обычное пиво, оно будет точно обычным?"
+    },
+    {
+      "id": "tavern_accusation_025",
+      "speaker": "tavern",
+      "category": "accusation",
+      "trigger_group": "suspicion_high",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я не доносчик. Но если из-за твоих дел пострадают мои друзья, разговор будет другой."
+    },
+    {
+      "id": "tavern_plot_001",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "casino_rumor",
+      "secret_word_tags": [],
+      "text": "В «Дуб казино» любят называть проигравшего не должником, а другом. Запомни разницу."
+    },
+    {
+      "id": "tavern_plot_002",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "casino_rumor",
+      "secret_word_tags": [
+        "victim"
+      ],
+      "text": "Жертва шулера редко может доказать обман. Особенно когда шулер сам хозяин стола."
+    },
+    {
+      "id": "tavern_plot_003",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "casino_rumor",
+      "secret_word_tags": [
+        "victim"
+      ],
+      "text": "Не всякая жертва азартной игры глупа. Иногда просто очень нужны деньги."
+    },
+    {
+      "id": "tavern_plot_004",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "casino_rumor",
+      "secret_word_tags": [],
+      "text": "Хочешь узнать, честно ли бросали кости? Поищи того, кто сидел напротив крупье."
+    },
+    {
+      "id": "tavern_plot_005",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "casino_rumor",
+      "secret_word_tags": [],
+      "text": "Я бы на твоём месте больше не ставил семейный ужин на удачный бросок."
+    },
+    {
+      "id": "tavern_plot_006",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "heir_trade_rumor",
+      "secret_word_tags": [
+        "heir"
+      ],
+      "text": "У богатых эльфов наследник получает сундук пинтов. У нас — отцовский молоток и его долги."
+    },
+    {
+      "id": "tavern_plot_007",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "heir_trade_rumor",
+      "secret_word_tags": [
+        "heir"
+      ],
+      "text": "Говорят, наследник эльфийского дома интересуется редкими бабочками. Такие покупатели цену не сбивают просто так."
+    },
+    {
+      "id": "tavern_plot_008",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "heir_trade_rumor",
+      "secret_word_tags": [
+        "heir"
+      ],
+      "text": "Если когда-нибудь встретишь наследника, сперва спроси, чего он хочет. Герб ещё не делает сделку хорошей."
+    },
+    {
+      "id": "tavern_plot_009",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "heir_trade_rumor",
+      "secret_word_tags": [
+        "heir"
+      ],
+      "text": "У наследника может быть больше врагов, чем у простого должника. Не завидуй чужим кошелькам."
+    },
+    {
+      "id": "tavern_plot_010",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "heir_trade_rumor",
+      "secret_word_tags": [
+        "heir"
+      ],
+      "text": "Простому гному тоже есть что оставить наследнику. Хотя бы доброе имя."
+    },
+    {
+      "id": "tavern_plot_011",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "alibi_advice",
+      "secret_word_tags": [
+        "alibi"
+      ],
+      "text": "Алиби — штука простая, если весь вечер честно стоял за стойкой."
+    },
+    {
+      "id": "tavern_plot_012",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "alibi_advice",
+      "secret_word_tags": [],
+      "text": "Записывай время заказов. Когда придёт полиция, память гнома окажется хуже бухгалтерской книги."
+    },
+    {
+      "id": "tavern_plot_013",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "alibi_advice",
+      "secret_word_tags": [
+        "witness"
+      ],
+      "text": "Если ищешь свидетеля своей работы, спроси тех, кого обслуживал лично."
+    },
+    {
+      "id": "tavern_plot_014",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "alibi_advice",
+      "secret_word_tags": [
+        "alibi"
+      ],
+      "text": "Не путай хорошее алиби с красивой сказкой. У полиции на сказки особый нюх."
+    },
+    {
+      "id": "tavern_plot_015",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "alibi_advice",
+      "secret_word_tags": [],
+      "text": "В книге заказов пинты складываются. На допросе складываются показания."
+    },
+    {
+      "id": "tavern_plot_016",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "ricochet_advice",
+      "secret_word_tags": [
+        "ricochet"
+      ],
+      "text": "Знаешь, у нас в кузнице слово «рикошет» означает, что виноват не тот, в кого прилетело."
+    },
+    {
+      "id": "tavern_plot_017",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "ricochet_advice",
+      "secret_word_tags": [
+        "ricochet"
+      ],
+      "text": "Кружкой махать легко. После рикошета платить за чужую посуду труднее."
+    },
+    {
+      "id": "tavern_plot_018",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "ricochet_advice",
+      "secret_word_tags": [],
+      "text": "В тесной таверне один неудачный бросок может обойтись дороже целой бочки."
+    },
+    {
+      "id": "tavern_plot_019",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "ricochet_advice",
+      "secret_word_tags": [],
+      "text": "Если начнётся драка, сперва выясни, кто бросил. Не всякий разбитый стакан — вина хозяина."
+    },
+    {
+      "id": "tavern_plot_020",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "ricochet_advice",
+      "secret_word_tags": [
+        "ricochet"
+      ],
+      "text": "В казино рикошетом называют чужую беду, которая в конце концов достаётся тебе."
+    },
+    {
+      "id": "tavern_plot_021",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "witness_advice",
+      "secret_word_tags": [
+        "witness"
+      ],
+      "text": "Свидетель из шахтёров обычно помнит смены лучше, чем лица."
+    },
+    {
+      "id": "tavern_plot_022",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "witness_advice",
+      "secret_word_tags": [],
+      "text": "Хочешь правдивых показаний — не обещай за них бесплатный эль."
+    },
+    {
+      "id": "tavern_plot_023",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "witness_advice",
+      "secret_word_tags": [
+        "witness"
+      ],
+      "text": "В «Дубе» свидетели внезапно теряют память, когда заходит хозяин."
+    },
+    {
+      "id": "tavern_plot_024",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "witness_advice",
+      "secret_word_tags": [],
+      "text": "Если кто видел только шапку, это ещё не значит, что видел самого гнома."
+    },
+    {
+      "id": "tavern_plot_025",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "witness_advice",
+      "secret_word_tags": [
+        "witness"
+      ],
+      "text": "Доброе отношение не купит тебе ложного свидетеля. Зато честный не побоится заговорить."
+    },
+    {
+      "id": "tavern_plot_026",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "butterfly_incubator_advice",
+      "secret_word_tags": [
+        "incubator"
+      ],
+      "text": "Инкубатор для бабочек — занятная штука. Говорят, там важнее терпение, чем сила."
+    },
+    {
+      "id": "tavern_plot_027",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "butterfly_incubator_advice",
+      "secret_word_tags": [],
+      "text": "Редкие бабочки, говорят, стоят дорого именно потому, что их трудно вырастить."
+    },
+    {
+      "id": "tavern_plot_028",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "butterfly_incubator_advice",
+      "secret_word_tags": [
+        "incubator"
+      ],
+      "text": "Если решишь завести инкубатор, сначала подумай, чем оплатишь содержание."
+    },
+    {
+      "id": "tavern_plot_029",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "butterfly_incubator_advice",
+      "secret_word_tags": [],
+      "text": "Мастер с рынка рассказывал, что два вида бабочек любят разные условия."
+    },
+    {
+      "id": "tavern_plot_030",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "butterfly_incubator_advice",
+      "secret_word_tags": [],
+      "text": "Пиво торопить не стоит. С бабочками, слышал, та же беда."
+    },
+    {
+      "id": "tavern_plot_031",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "decode_advice",
+      "secret_word_tags": [
+        "decode"
+      ],
+      "text": "Дешифровка — не волшебство. Это когда чужая записка перестаёт выглядеть как куриные следы."
+    },
+    {
+      "id": "tavern_plot_032",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "decode_advice",
+      "secret_word_tags": [],
+      "text": "Я бы сперва понял, чего от меня хотят в письме, а потом обещал срок."
+    },
+    {
+      "id": "tavern_plot_033",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "decode_advice",
+      "secret_word_tags": [],
+      "text": "Эльфийский знак можно принять за цветок, а смысл окажется совсем другим."
+    },
+    {
+      "id": "tavern_plot_034",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "decode_advice",
+      "secret_word_tags": [
+        "decode"
+      ],
+      "text": "Ошибёшься при дешифровке — и дорогой товар никому не понадобится."
+    },
+    {
+      "id": "tavern_plot_035",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "decode_advice",
+      "secret_word_tags": [],
+      "text": "Старый писарь говорит, что один неверный знак способен превратить прибыль в убыток."
+    },
+    {
+      "id": "tavern_plot_036",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "auction_advice",
+      "secret_word_tags": [
+        "auction"
+      ],
+      "text": "На аукционе продают редкости, но покупают порой собственное тщеславие."
+    },
+    {
+      "id": "tavern_plot_037",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "auction_advice",
+      "secret_word_tags": [],
+      "text": "Если пойдёшь на торги, не повторяй ошибку тех, кто в «Дубе» забывает про предел ставки."
+    },
+    {
+      "id": "tavern_plot_038",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "auction_advice",
+      "secret_word_tags": [],
+      "text": "Дорогой лот не всегда прибыльный. Я однажды купил золотую лопату — копает как железная."
+    },
+    {
+      "id": "tavern_plot_039",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "auction_advice",
+      "secret_word_tags": [
+        "auction"
+      ],
+      "text": "В аукционе хотя бы понятно, за что расстаёшься с пинтами. В казино — не всегда."
+    },
+    {
+      "id": "tavern_plot_040",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "auction_advice",
+      "secret_word_tags": [],
+      "text": "Сначала посчитай, сколько можешь потратить, потом поднимай руку на торгах."
+    },
+    {
+      "id": "tavern_plot_041",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "vane_advice",
+      "secret_word_tags": [
+        "vane"
+      ],
+      "text": "Флюгер на крыше — дело мастера, а не гадалки. Если заедает, сам ветер не виноват."
+    },
+    {
+      "id": "tavern_plot_042",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "vane_advice",
+      "secret_word_tags": [],
+      "text": "Любопытно, как далеко с улицы видны крыши наших таверн."
+    },
+    {
+      "id": "tavern_plot_043",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "vane_advice",
+      "secret_word_tags": [],
+      "text": "Говорят, торговцы иногда договариваются о знаках. Но знак ещё не доказывает продажу."
+    },
+    {
+      "id": "tavern_plot_044",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "vane_advice",
+      "secret_word_tags": [
+        "vane"
+      ],
+      "text": "Когда город шумит, даже простой скрип флюгера кажется подозрительным."
+    },
+    {
+      "id": "tavern_plot_045",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "vane_advice",
+      "secret_word_tags": [
+        "vane"
+      ],
+      "text": "У старого жестянщика спроси, как чинят флюгеры. Я сам на крышу больше ни ногой."
+    },
+    {
+      "id": "tavern_plot_046",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "suspicion_advice",
+      "secret_word_tags": [
+        "algorithm"
+      ],
+      "text": "Алгоритм полиции может записать даже меня в подозрительные. Я ведь каждый вечер здесь."
+    },
+    {
+      "id": "tavern_plot_047",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "suspicion_advice",
+      "secret_word_tags": [],
+      "text": "У городской управы свои счёты. Не думай, что одно подозрение уже означает приговор."
+    },
+    {
+      "id": "tavern_plot_048",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "suspicion_advice",
+      "secret_word_tags": [],
+      "text": "Один плохой слух принесёт тебе больше неприятностей, чем пять добрых отзывов принесут прибыли."
+    },
+    {
+      "id": "tavern_plot_049",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "suspicion_advice",
+      "secret_word_tags": [],
+      "text": "Если тебя проверяют, не забывай про обычных клиентов. Они тоже пинты приносят."
+    },
+    {
+      "id": "tavern_plot_050",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "suspicion_advice",
+      "secret_word_tags": [],
+      "text": "Хорошая книга продаж полезнее любой болтовни о том, какой ты честный."
+    },
+    {
+      "id": "tavern_plot_051",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "debt_week_advice",
+      "secret_word_tags": [],
+      "text": "Семья не спросит, сколько ты выиграл в кости. Она спросит, есть ли ужин."
+    },
+    {
+      "id": "tavern_plot_052",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "debt_week_advice",
+      "secret_word_tags": [],
+      "text": "До конца недели ещё есть время, но часы никогда не были друзьями должников."
+    },
+    {
+      "id": "tavern_plot_053",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "debt_week_advice",
+      "secret_word_tags": [],
+      "text": "Двести пинтов — это серьёзные деньги. Не для бандита, так для рабочего гнома точно."
+    },
+    {
+      "id": "tavern_plot_054",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "debt_week_advice",
+      "secret_word_tags": [],
+      "text": "В шесть вечера колокол звучит одинаково для всех. Кто-то идёт ужинать, кто-то — отдавать долги."
+    },
+    {
+      "id": "tavern_plot_055",
+      "speaker": "tavern",
+      "category": "plot",
+      "trigger_group": "quest_context",
+      "event_hint": "debt_week_advice",
+      "secret_word_tags": [],
+      "text": "Запомни, хозяин: таверна может пережить дурной вечер. Главное, чтобы её хозяин пережил неделю."
+    },
+    {
+      "id": "police_arrival_001",
+      "speaker": "police",
+      "category": "arrival",
+      "trigger_group": "police_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Городская полиция. Кружки оставьте в покое, а документы приготовьте."
+    },
+    {
+      "id": "police_arrival_002",
+      "speaker": "police",
+      "category": "arrival",
+      "trigger_group": "police_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Сержант Брум. Нет, мы не заказывали столик. Мы по службе."
+    },
+    {
+      "id": "police_arrival_003",
+      "speaker": "police",
+      "category": "arrival",
+      "trigger_group": "police_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Граждане, продолжайте отдыхать. Если, конечно, у вас от нашей формы не пропал аппетит."
+    },
+    {
+      "id": "police_arrival_004",
+      "speaker": "police",
+      "category": "arrival",
+      "trigger_group": "police_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Хозяин, у нас есть пара вопросов к вашему заведению. Начнём без крика."
+    },
+    {
+      "id": "police_arrival_005",
+      "speaker": "police",
+      "category": "arrival",
+      "trigger_group": "police_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Напарник, не смотри на бочки так жалобно. Выпьем после смены."
+    },
+    {
+      "id": "police_arrival_006",
+      "speaker": "police",
+      "category": "arrival",
+      "trigger_group": "police_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Городской обход. Кто здесь отвечает за товар и кассу?"
+    },
+    {
+      "id": "police_arrival_007",
+      "speaker": "police",
+      "category": "arrival",
+      "trigger_group": "police_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не надо нам скидок. Участок и так считает, что мы слишком часто ходим по тавернам."
+    },
+    {
+      "id": "police_arrival_008",
+      "speaker": "police",
+      "category": "arrival",
+      "trigger_group": "police_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "С вашего позволения, осмотрим заведение. А без позволения — обсудим основание проверки."
+    },
+    {
+      "id": "police_arrival_009",
+      "speaker": "police",
+      "category": "arrival",
+      "trigger_group": "police_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Спокойно. Пока у нас вопросы, а не приговор."
+    },
+    {
+      "id": "police_arrival_010",
+      "speaker": "police",
+      "category": "arrival",
+      "trigger_group": "police_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "В квартале ходят любопытные разговоры. Решили познакомиться с вами лично."
+    },
+    {
+      "id": "police_arrival_011",
+      "speaker": "police",
+      "category": "arrival",
+      "trigger_group": "police_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Хозяин, от стойки на минуту. У посетителей есть время допить."
+    },
+    {
+      "id": "police_arrival_012",
+      "speaker": "police",
+      "category": "arrival",
+      "trigger_group": "police_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Эй, молодец у двери, шапку поправь. Мы не на параде."
+    },
+    {
+      "id": "police_arrival_013",
+      "speaker": "police",
+      "category": "arrival",
+      "trigger_group": "police_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Добрый вечер. Надеюсь, торговля у вас такая же чистая, как кружки должны быть."
+    },
+    {
+      "id": "police_arrival_014",
+      "speaker": "police",
+      "category": "arrival",
+      "trigger_group": "police_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "У меня нос на хмель, у напарника — на неприятности. Посмотрим, кто сегодня прав."
+    },
+    {
+      "id": "police_arrival_015",
+      "speaker": "police",
+      "category": "arrival",
+      "trigger_group": "police_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Полиция. Если здесь всё в порядке, то и вечер у нас будет короткий."
+    },
+    {
+      "id": "police_routine_search_001",
+      "speaker": "police",
+      "category": "routine_search",
+      "trigger_group": "police_search",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Покажите книгу продаж. Нам интересны записи, не качество почерка."
+    },
+    {
+      "id": "police_routine_search_002",
+      "speaker": "police",
+      "category": "routine_search",
+      "trigger_group": "police_search",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Что из имеющегося товара вы варите сами, а что закупаете?"
+    },
+    {
+      "id": "police_routine_search_003",
+      "speaker": "police",
+      "category": "routine_search",
+      "trigger_group": "police_search",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Сколько бочек поступило за эту неделю? Сверим с тем, что у вас записано."
+    },
+    {
+      "id": "police_routine_search_004",
+      "speaker": "police",
+      "category": "routine_search",
+      "trigger_group": "police_search",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Куда ведут служебные помещения? Покажите, не торопясь."
+    },
+    {
+      "id": "police_routine_search_005",
+      "speaker": "police",
+      "category": "routine_search",
+      "trigger_group": "police_search",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Нам надо отличить пивоваренное сырьё от прочих товаров. Поможете?"
+    },
+    {
+      "id": "police_routine_search_006",
+      "speaker": "police",
+      "category": "routine_search",
+      "trigger_group": "police_search",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Есть ли у вас флаконы с товарами, кроме обычных напитков?"
+    },
+    {
+      "id": "police_routine_search_007",
+      "speaker": "police",
+      "category": "routine_search",
+      "trigger_group": "police_search",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Сведения о поставщиках есть? Начнём с них."
+    },
+    {
+      "id": "police_routine_search_008",
+      "speaker": "police",
+      "category": "routine_search",
+      "trigger_group": "police_search",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Напарник, записывай факты, а не то, что тебе показалось."
+    },
+    {
+      "id": "police_routine_search_009",
+      "speaker": "police",
+      "category": "routine_search",
+      "trigger_group": "police_search",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "К кассе пока вопросов нет. Проверим остальное, прежде чем делать выводы."
+    },
+    {
+      "id": "police_routine_search_010",
+      "speaker": "police",
+      "category": "routine_search",
+      "trigger_group": "police_search",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вы торгуете живыми насекомыми? Если да, покажите документы на товар."
+    },
+    {
+      "id": "police_routine_search_011",
+      "speaker": "police",
+      "category": "routine_search",
+      "trigger_group": "police_search",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Сколько у вас помощников? Или всё хозяйство держится на одной бороде?"
+    },
+    {
+      "id": "police_routine_search_012",
+      "speaker": "police",
+      "category": "routine_search",
+      "trigger_group": "police_search",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Прошу не перемещать товары, пока идёт осмотр."
+    },
+    {
+      "id": "police_routine_search_013",
+      "speaker": "police",
+      "category": "routine_search",
+      "trigger_group": "police_search",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если у вас есть алхимическое оборудование, о нём лучше сказать до окончания проверки."
+    },
+    {
+      "id": "police_routine_search_014",
+      "speaker": "police",
+      "category": "routine_search",
+      "trigger_group": "police_search",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не каждую странную покупку надо считать нарушением. Сопоставим записи."
+    },
+    {
+      "id": "police_routine_search_015",
+      "speaker": "police",
+      "category": "routine_search",
+      "trigger_group": "police_search",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Приведите документацию в порядок. Нам обоим так будет проще."
+    },
+    {
+      "id": "police_interrogation_001",
+      "speaker": "police",
+      "category": "interrogation",
+      "trigger_group": "police_question",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Раньше вы занимались другой торговлей. Что заставило вас сменить ремесло?"
+    },
+    {
+      "id": "police_interrogation_002",
+      "speaker": "police",
+      "category": "interrogation",
+      "trigger_group": "police_question",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Почему люди снова связывают ваше имя с алхимией?"
+    },
+    {
+      "id": "police_interrogation_003",
+      "speaker": "police",
+      "category": "interrogation",
+      "trigger_group": "police_question",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вы знаете торговцев из эльфийского квартала лично или только по слухам?"
+    },
+    {
+      "id": "police_interrogation_004",
+      "speaker": "police",
+      "category": "interrogation",
+      "trigger_group": "police_question",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вам предлагали особую плату за товар, которого нет в обычном меню?"
+    },
+    {
+      "id": "police_interrogation_005",
+      "speaker": "police",
+      "category": "interrogation",
+      "trigger_group": "police_question",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я спрашиваю не о происхождении клиента. Я спрашиваю, что вы ему продали."
+    },
+    {
+      "id": "police_interrogation_006",
+      "speaker": "police",
+      "category": "interrogation",
+      "trigger_group": "police_question",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Сведения о долгах у нас пока непроверенные. Хотите объяснить, откуда разговоры?"
+    },
+    {
+      "id": "police_interrogation_007",
+      "speaker": "police",
+      "category": "interrogation",
+      "trigger_group": "police_question",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вы бывали в «Дуб казино»? Не будем сразу смешивать игру в кости и торговлю."
+    },
+    {
+      "id": "police_interrogation_008",
+      "speaker": "police",
+      "category": "interrogation",
+      "trigger_group": "police_question",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если вам кто-то угрожает, можете сообщить об этом отдельно."
+    },
+    {
+      "id": "police_interrogation_009",
+      "speaker": "police",
+      "category": "interrogation",
+      "trigger_group": "police_question",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Когда последний раз занимались продажей зелий или бабочек?"
+    },
+    {
+      "id": "police_interrogation_010",
+      "speaker": "police",
+      "category": "interrogation",
+      "trigger_group": "police_question",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "У вас есть основания думать, что кто-то распространяет ложные слухи?"
+    },
+    {
+      "id": "police_interrogation_011",
+      "speaker": "police",
+      "category": "interrogation",
+      "trigger_group": "police_question",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Кто устанавливает цену на необычные товары — вы или покупатель?"
+    },
+    {
+      "id": "police_interrogation_012",
+      "speaker": "police",
+      "category": "interrogation",
+      "trigger_group": "police_question",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Бывало ли, что вас просили принять заказ без обычных документов?"
+    },
+    {
+      "id": "police_interrogation_013",
+      "speaker": "police",
+      "category": "interrogation",
+      "trigger_group": "police_question",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не торопитесь отвечать. Нам нужна точность, а не самая красивая версия."
+    },
+    {
+      "id": "police_interrogation_014",
+      "speaker": "police",
+      "category": "interrogation",
+      "trigger_group": "police_question",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вы вернулись к старому делу по собственному желанию или обстоятельства заставили?"
+    },
+    {
+      "id": "police_interrogation_015",
+      "speaker": "police",
+      "category": "interrogation",
+      "trigger_group": "police_question",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вам не нужно соглашаться с моими предположениями. Нужны проверяемые ответы."
+    },
+    {
+      "id": "police_alibi_001",
+      "speaker": "police",
+      "category": "alibi",
+      "trigger_group": "alibi_check",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Где вы находились в тот промежуток, о котором мы спрашиваем?"
+    },
+    {
+      "id": "police_alibi_002",
+      "speaker": "police",
+      "category": "alibi",
+      "trigger_group": "alibi_check",
+      "event_hint": null,
+      "secret_word_tags": [
+        "alibi"
+      ],
+      "text": "Алиби не бывает общим на всю неделю. Разберём конкретное время."
+    },
+    {
+      "id": "police_alibi_003",
+      "speaker": "police",
+      "category": "alibi",
+      "trigger_group": "alibi_check",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если обслуживали посетителя лично, кто может подтвердить этот заказ?"
+    },
+    {
+      "id": "police_alibi_004",
+      "speaker": "police",
+      "category": "alibi",
+      "trigger_group": "alibi_check",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Запись о платеже полезна, но сама по себе не говорит, кто стоял у стойки."
+    },
+    {
+      "id": "police_alibi_005",
+      "speaker": "police",
+      "category": "alibi",
+      "trigger_group": "alibi_check",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Можете назвать клиента, который помнит вас в тот вечер?"
+    },
+    {
+      "id": "police_alibi_006",
+      "speaker": "police",
+      "category": "alibi",
+      "trigger_group": "alibi_check",
+      "event_hint": null,
+      "secret_word_tags": [
+        "witness"
+      ],
+      "text": "У часов бывают погрешности. У свидетелей — тоже. Сверим оба источника."
+    },
+    {
+      "id": "police_alibi_007",
+      "speaker": "police",
+      "category": "alibi",
+      "trigger_group": "alibi_check",
+      "event_hint": null,
+      "secret_word_tags": [
+        "alibi"
+      ],
+      "text": "Алиби строится на фактах. Не просите соседа его сочинять."
+    },
+    {
+      "id": "police_alibi_008",
+      "speaker": "police",
+      "category": "alibi",
+      "trigger_group": "alibi_check",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Кто видел, когда вы открыли и когда закрыли таверну?"
+    },
+    {
+      "id": "police_alibi_009",
+      "speaker": "police",
+      "category": "alibi",
+      "trigger_group": "alibi_check",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Между двумя заказами мог быть перерыв. Что вы делали в это время?"
+    },
+    {
+      "id": "police_alibi_010",
+      "speaker": "police",
+      "category": "alibi",
+      "trigger_group": "alibi_check",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не помните точный час? Так и запишем, без выдумок."
+    },
+    {
+      "id": "police_alibi_011",
+      "speaker": "police",
+      "category": "alibi",
+      "trigger_group": "alibi_check",
+      "event_hint": null,
+      "secret_word_tags": [
+        "witness"
+      ],
+      "text": "Даже если свидетель ваш друг, проверим его рассказ независимо."
+    },
+    {
+      "id": "police_alibi_012",
+      "speaker": "police",
+      "category": "alibi",
+      "trigger_group": "alibi_check",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если в книге есть исправление, объясните, когда оно появилось."
+    },
+    {
+      "id": "police_alibi_013",
+      "speaker": "police",
+      "category": "alibi",
+      "trigger_group": "alibi_check",
+      "event_hint": null,
+      "secret_word_tags": [
+        "alibi"
+      ],
+      "text": "Хорошее алиби может снять один вопрос, но не все сразу."
+    },
+    {
+      "id": "police_alibi_014",
+      "speaker": "police",
+      "category": "alibi",
+      "trigger_group": "alibi_check",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Покажите документы, если хотите, чтобы мы учли их при проверке."
+    },
+    {
+      "id": "police_alibi_015",
+      "speaker": "police",
+      "category": "alibi",
+      "trigger_group": "alibi_check",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не обещаю, что поверю с первого слова. Обещаю проверить."
+    },
+    {
+      "id": "police_witness_victim_001",
+      "speaker": "police",
+      "category": "witness_victim",
+      "trigger_group": "victim_investigation",
+      "event_hint": null,
+      "secret_word_tags": [
+        "victim"
+      ],
+      "text": "Жертва угроз и обвиняемый в торговле могут оказаться одним человеком. Разберёмся."
+    },
+    {
+      "id": "police_witness_victim_002",
+      "speaker": "police",
+      "category": "witness_victim",
+      "trigger_group": "victim_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вы слышали, что кредиторы угрожали кому-то из местных? Нас интересуют имена, не догадки."
+    },
+    {
+      "id": "police_witness_victim_003",
+      "speaker": "police",
+      "category": "witness_victim",
+      "trigger_group": "victim_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Кто-нибудь лично слышал разговоры о сроках возврата долга?"
+    },
+    {
+      "id": "police_witness_victim_004",
+      "speaker": "police",
+      "category": "witness_victim",
+      "trigger_group": "victim_investigation",
+      "event_hint": null,
+      "secret_word_tags": [
+        "witness"
+      ],
+      "text": "Прошу свидетеля рассказать только то, что он видел сам."
+    },
+    {
+      "id": "police_witness_victim_005",
+      "speaker": "police",
+      "category": "witness_victim",
+      "trigger_group": "victim_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если вы не узнали лицо, не пытайтесь угадать его по цвету шапки."
+    },
+    {
+      "id": "police_witness_victim_006",
+      "speaker": "police",
+      "category": "witness_victim",
+      "trigger_group": "victim_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Потеря денег за игрой ещё не доказывает обман со стороны крупье."
+    },
+    {
+      "id": "police_witness_victim_007",
+      "speaker": "police",
+      "category": "witness_victim",
+      "trigger_group": "victim_investigation",
+      "event_hint": null,
+      "secret_word_tags": [
+        "victim"
+      ],
+      "text": "Не будем объявлять кого-то жертвой шулерства, пока не проверим обстоятельства."
+    },
+    {
+      "id": "police_witness_victim_008",
+      "speaker": "police",
+      "category": "witness_victim",
+      "trigger_group": "victim_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вы знаете, кому принадлежали игровые кости, или лишь слышали об этом?"
+    },
+    {
+      "id": "police_witness_victim_009",
+      "speaker": "police",
+      "category": "witness_victim",
+      "trigger_group": "victim_investigation",
+      "event_hint": null,
+      "secret_word_tags": [
+        "witness"
+      ],
+      "text": "Свидетель из таверны может помнить покупку, не зная содержимого товара."
+    },
+    {
+      "id": "police_witness_victim_010",
+      "speaker": "police",
+      "category": "witness_victim",
+      "trigger_group": "victim_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если посетитель боится давать показания, предложим поговорить без толпы."
+    },
+    {
+      "id": "police_witness_victim_011",
+      "speaker": "police",
+      "category": "witness_victim",
+      "trigger_group": "victim_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Нельзя считать любой долг доказательством незаконной торговли."
+    },
+    {
+      "id": "police_witness_victim_012",
+      "speaker": "police",
+      "category": "witness_victim",
+      "trigger_group": "victim_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Слова «все знают» в протокол не вносятся. Назовите конкретный источник."
+    },
+    {
+      "id": "police_witness_victim_013",
+      "speaker": "police",
+      "category": "witness_victim",
+      "trigger_group": "victim_investigation",
+      "event_hint": null,
+      "secret_word_tags": [
+        "victim"
+      ],
+      "text": "Если вы стали жертвой угроз, это можно расследовать отдельно от торговых нарушений."
+    },
+    {
+      "id": "police_witness_victim_014",
+      "speaker": "police",
+      "category": "witness_victim",
+      "trigger_group": "victim_investigation",
+      "event_hint": null,
+      "secret_word_tags": [
+        "witness"
+      ],
+      "text": "Ни один свидетель не обязан соглашаться с моей версией событий."
+    },
+    {
+      "id": "police_witness_victim_015",
+      "speaker": "police",
+      "category": "witness_victim",
+      "trigger_group": "victim_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Нас интересует связь между сообщениями о казино и торговле. Пока её надо доказать."
+    },
+    {
+      "id": "police_heir_001",
+      "speaker": "police",
+      "category": "heir",
+      "trigger_group": "heir_investigation",
+      "event_hint": null,
+      "secret_word_tags": [
+        "heir"
+      ],
+      "text": "Поступали сообщения об эльфийском наследнике. Вы слышали это имя?"
+    },
+    {
+      "id": "police_heir_002",
+      "speaker": "police",
+      "category": "heir",
+      "trigger_group": "heir_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Высокое происхождение покупателя не освобождает торговца от правил."
+    },
+    {
+      "id": "police_heir_003",
+      "speaker": "police",
+      "category": "heir",
+      "trigger_group": "heir_investigation",
+      "event_hint": null,
+      "secret_word_tags": [
+        "heir"
+      ],
+      "text": "Если наследник заказывает редкости, выясним, кому на самом деле предназначен товар."
+    },
+    {
+      "id": "police_heir_004",
+      "speaker": "police",
+      "category": "heir",
+      "trigger_group": "heir_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Наличие герба на письме не гарантирует, что письмо подлинное."
+    },
+    {
+      "id": "police_heir_005",
+      "speaker": "police",
+      "category": "heir",
+      "trigger_group": "heir_investigation",
+      "event_hint": null,
+      "secret_word_tags": [
+        "heir"
+      ],
+      "text": "Вам доводилось видеть заказчика, называвшего себя наследником?"
+    },
+    {
+      "id": "police_heir_006",
+      "speaker": "police",
+      "category": "heir",
+      "trigger_group": "heir_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не пытайтесь определить титул посетителя по дороговизне его плаща."
+    },
+    {
+      "id": "police_heir_007",
+      "speaker": "police",
+      "category": "heir",
+      "trigger_group": "heir_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если письмо написано от имени семьи, проверим, действительно ли оно от неё."
+    },
+    {
+      "id": "police_heir_008",
+      "speaker": "police",
+      "category": "heir",
+      "trigger_group": "heir_investigation",
+      "event_hint": null,
+      "secret_word_tags": [
+        "heir"
+      ],
+      "text": "Наследник может быть обычным клиентом. Мы не строим дело на одной фамилии."
+    },
+    {
+      "id": "police_heir_009",
+      "speaker": "police",
+      "category": "heir",
+      "trigger_group": "heir_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Были ли у вас предложения продать особенно редкие экземпляры за необычную цену?"
+    },
+    {
+      "id": "police_heir_010",
+      "speaker": "police",
+      "category": "heir",
+      "trigger_group": "heir_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Кто сообщил вам, что покупатель связан с эльфийской знатью?"
+    },
+    {
+      "id": "police_heir_011",
+      "speaker": "police",
+      "category": "heir",
+      "trigger_group": "heir_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "В городе много самозванцев. Некоторые даже убедительнее настоящих дворян."
+    },
+    {
+      "id": "police_heir_012",
+      "speaker": "police",
+      "category": "heir",
+      "trigger_group": "heir_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вы знаете, кто оплачивает такие заказы, или видели только посыльного?"
+    },
+    {
+      "id": "police_heir_013",
+      "speaker": "police",
+      "category": "heir",
+      "trigger_group": "heir_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Сначала установим личность, потом будем обсуждать возможную сделку."
+    },
+    {
+      "id": "police_heir_014",
+      "speaker": "police",
+      "category": "heir",
+      "trigger_group": "heir_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Покажите сведения о заказе, если они у вас есть."
+    },
+    {
+      "id": "police_heir_015",
+      "speaker": "police",
+      "category": "heir",
+      "trigger_group": "heir_investigation",
+      "event_hint": null,
+      "secret_word_tags": [
+        "heir"
+      ],
+      "text": "По наследнику пока собираем информацию. Не называйте чужое имя виновным раньше времени."
+    },
+    {
+      "id": "police_incubator_decode_001",
+      "speaker": "police",
+      "category": "incubator_decode",
+      "trigger_group": "lab_evidence",
+      "event_hint": null,
+      "secret_word_tags": [
+        "incubator"
+      ],
+      "text": "Содержите бабочек в инкубаторе? Нам нужно знать, какие именно виды."
+    },
+    {
+      "id": "police_incubator_decode_002",
+      "speaker": "police",
+      "category": "incubator_decode",
+      "trigger_group": "lab_evidence",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не путайте обычную садовую живность с редким алхимическим сырьём."
+    },
+    {
+      "id": "police_incubator_decode_003",
+      "speaker": "police",
+      "category": "incubator_decode",
+      "trigger_group": "lab_evidence",
+      "event_hint": null,
+      "secret_word_tags": [
+        "incubator"
+      ],
+      "text": "Если есть инкубатор, укажите, кто его обслуживает."
+    },
+    {
+      "id": "police_incubator_decode_004",
+      "speaker": "police",
+      "category": "incubator_decode",
+      "trigger_group": "lab_evidence",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Оборудование само по себе ничего не доказывает. Нас интересует результат работы."
+    },
+    {
+      "id": "police_incubator_decode_005",
+      "speaker": "police",
+      "category": "incubator_decode",
+      "trigger_group": "lab_evidence",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Нам понадобится описание выращиваемых экземпляров, если таковые имеются."
+    },
+    {
+      "id": "police_incubator_decode_006",
+      "speaker": "police",
+      "category": "incubator_decode",
+      "trigger_group": "lab_evidence",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Какие сведения вы можете предоставить о происхождении этих товаров?"
+    },
+    {
+      "id": "police_incubator_decode_007",
+      "speaker": "police",
+      "category": "incubator_decode",
+      "trigger_group": "lab_evidence",
+      "event_hint": null,
+      "secret_word_tags": [
+        "incubator"
+      ],
+      "text": "Инкубатор для бабочек не превращает пивовара в преступника автоматически."
+    },
+    {
+      "id": "police_incubator_decode_008",
+      "speaker": "police",
+      "category": "incubator_decode",
+      "trigger_group": "lab_evidence",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Что вы обычно делаете с выращенными экземплярами — продаёте или используете сами?"
+    },
+    {
+      "id": "police_incubator_decode_009",
+      "speaker": "police",
+      "category": "incubator_decode",
+      "trigger_group": "lab_evidence",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "У нас есть сведения об эльфийских письмах. Умеете читать их письменность?"
+    },
+    {
+      "id": "police_incubator_decode_010",
+      "speaker": "police",
+      "category": "incubator_decode",
+      "trigger_group": "lab_evidence",
+      "event_hint": null,
+      "secret_word_tags": [
+        "decode"
+      ],
+      "text": "Дешифровка должна подтвердить содержание текста, а не нашу догадку о нём."
+    },
+    {
+      "id": "police_incubator_decode_011",
+      "speaker": "police",
+      "category": "incubator_decode",
+      "trigger_group": "lab_evidence",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если заказ написан шифром, специалист проверит его независимо."
+    },
+    {
+      "id": "police_incubator_decode_012",
+      "speaker": "police",
+      "category": "incubator_decode",
+      "trigger_group": "lab_evidence",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Покажите исходную запись, если хотите объяснить её смысл."
+    },
+    {
+      "id": "police_incubator_decode_013",
+      "speaker": "police",
+      "category": "incubator_decode",
+      "trigger_group": "lab_evidence",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Непонятный знак в письме ещё не означает запрещённый товар."
+    },
+    {
+      "id": "police_incubator_decode_014",
+      "speaker": "police",
+      "category": "incubator_decode",
+      "trigger_group": "lab_evidence",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Сколько подобных заказов вам предлагали? Не обязательно принятых, любых."
+    },
+    {
+      "id": "police_incubator_decode_015",
+      "speaker": "police",
+      "category": "incubator_decode",
+      "trigger_group": "lab_evidence",
+      "event_hint": null,
+      "secret_word_tags": [
+        "decode"
+      ],
+      "text": "Результаты дешифровки и осмотра оборудования нужно сопоставить, если оба исследования состоятся."
+    },
+    {
+      "id": "police_auction_vane_001",
+      "speaker": "police",
+      "category": "auction_vane",
+      "trigger_group": "network_evidence",
+      "event_hint": null,
+      "secret_word_tags": [
+        "auction"
+      ],
+      "text": "Проверяем сведения о торгах редкостями. Бывали на таких аукционах?"
+    },
+    {
+      "id": "police_auction_vane_002",
+      "speaker": "police",
+      "category": "auction_vane",
+      "trigger_group": "network_evidence",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Какие товары вас интересуют на рынке, кроме солода и хмеля?"
+    },
+    {
+      "id": "police_auction_vane_003",
+      "speaker": "police",
+      "category": "auction_vane",
+      "trigger_group": "network_evidence",
+      "event_hint": null,
+      "secret_word_tags": [
+        "auction"
+      ],
+      "text": "Аукцион не преступление. Незаконное происхождение лота — другой вопрос."
+    },
+    {
+      "id": "police_auction_vane_004",
+      "speaker": "police",
+      "category": "auction_vane",
+      "trigger_group": "network_evidence",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если вы участвовали в торгах, сохранились ли документы о покупке?"
+    },
+    {
+      "id": "police_auction_vane_005",
+      "speaker": "police",
+      "category": "auction_vane",
+      "trigger_group": "network_evidence",
+      "event_hint": null,
+      "secret_word_tags": [
+        "auction"
+      ],
+      "text": "Назовите распорядителя аукциона, если знакомы с ним."
+    },
+    {
+      "id": "police_auction_vane_006",
+      "speaker": "police",
+      "category": "auction_vane",
+      "trigger_group": "network_evidence",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Кто определяет стоимость редких бабочек в городе? Нам нужна справка о рынке."
+    },
+    {
+      "id": "police_auction_vane_007",
+      "speaker": "police",
+      "category": "auction_vane",
+      "trigger_group": "network_evidence",
+      "event_hint": null,
+      "secret_word_tags": [
+        "vane"
+      ],
+      "text": "Говорят, некоторые флюгеры используют не только для определения ветра. Ваш обычный?"
+    },
+    {
+      "id": "police_auction_vane_008",
+      "speaker": "police",
+      "category": "auction_vane",
+      "trigger_group": "network_evidence",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Кто обслуживает крышу заведения и её механизмы?"
+    },
+    {
+      "id": "police_auction_vane_009",
+      "speaker": "police",
+      "category": "auction_vane",
+      "trigger_group": "network_evidence",
+      "event_hint": null,
+      "secret_word_tags": [
+        "vane"
+      ],
+      "text": "Флюгер может заедать. Не станем принимать его положение за доказательство без проверки."
+    },
+    {
+      "id": "police_auction_vane_010",
+      "speaker": "police",
+      "category": "auction_vane",
+      "trigger_group": "network_evidence",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Кто-нибудь объяснял вам смысл каких-либо условных сигналов?"
+    },
+    {
+      "id": "police_auction_vane_011",
+      "speaker": "police",
+      "category": "auction_vane",
+      "trigger_group": "network_evidence",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если у нас появится схема сигналов, сравним её с наблюдениями."
+    },
+    {
+      "id": "police_auction_vane_012",
+      "speaker": "police",
+      "category": "auction_vane",
+      "trigger_group": "network_evidence",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Покупка дорогой редкости не доказывает, что вы потом продали её эльфам."
+    },
+    {
+      "id": "police_auction_vane_013",
+      "speaker": "police",
+      "category": "auction_vane",
+      "trigger_group": "network_evidence",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "У нас есть вопросы к организаторам торговли. Не обязательно к каждому покупателю."
+    },
+    {
+      "id": "police_auction_vane_014",
+      "speaker": "police",
+      "category": "auction_vane",
+      "trigger_group": "network_evidence",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Напарник, сначала установи факты о торгах. Крыши оставь на потом."
+    },
+    {
+      "id": "police_auction_vane_015",
+      "speaker": "police",
+      "category": "auction_vane",
+      "trigger_group": "network_evidence",
+      "event_hint": null,
+      "secret_word_tags": [
+        "auction"
+      ],
+      "text": "Если подтвердится, что разговоры об аукционе выдуманы, отметим это в деле."
+    },
+    {
+      "id": "police_algorithm_ricochet_001",
+      "speaker": "police",
+      "category": "algorithm_ricochet",
+      "trigger_group": "incident_analysis",
+      "event_hint": null,
+      "secret_word_tags": [
+        "algorithm"
+      ],
+      "text": "Наш алгоритм проверки учитывает сообщения о торговле, но не заменяет следователя."
+    },
+    {
+      "id": "police_algorithm_ricochet_002",
+      "speaker": "police",
+      "category": "algorithm_ricochet",
+      "trigger_group": "incident_analysis",
+      "event_hint": null,
+      "secret_word_tags": [
+        "algorithm"
+      ],
+      "text": "Не пугайтесь слова «алгоритм». Это всего лишь порядок сверки сведений."
+    },
+    {
+      "id": "police_algorithm_ricochet_003",
+      "speaker": "police",
+      "category": "algorithm_ricochet",
+      "trigger_group": "incident_analysis",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Большой оборот сам по себе не нарушение. Может, вы просто хороший пивовар."
+    },
+    {
+      "id": "police_algorithm_ricochet_004",
+      "speaker": "police",
+      "category": "algorithm_ricochet",
+      "trigger_group": "incident_analysis",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Несколько одинаковых слухов не становятся несколькими независимыми доказательствами."
+    },
+    {
+      "id": "police_algorithm_ricochet_005",
+      "speaker": "police",
+      "category": "algorithm_ricochet",
+      "trigger_group": "incident_analysis",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если найдём ошибку в записях, пересмотрим оценку подозрения."
+    },
+    {
+      "id": "police_algorithm_ricochet_006",
+      "speaker": "police",
+      "category": "algorithm_ricochet",
+      "trigger_group": "incident_analysis",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Нам важны обстоятельства сделки, а не только число жалоб."
+    },
+    {
+      "id": "police_algorithm_ricochet_007",
+      "speaker": "police",
+      "category": "algorithm_ricochet",
+      "trigger_group": "incident_analysis",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Иногда расчёты подозрительности грешат тем же, чем азартные игроки: слишком верят цифрам."
+    },
+    {
+      "id": "police_algorithm_ricochet_008",
+      "speaker": "police",
+      "category": "algorithm_ricochet",
+      "trigger_group": "incident_analysis",
+      "event_hint": null,
+      "secret_word_tags": [
+        "ricochet"
+      ],
+      "text": "Прежде чем обвинять кого-то в драке, нужно исключить случайный рикошет."
+    },
+    {
+      "id": "police_algorithm_ricochet_009",
+      "speaker": "police",
+      "category": "algorithm_ricochet",
+      "trigger_group": "incident_analysis",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Удар кружки о стойку и прямой бросок — разные обстоятельства."
+    },
+    {
+      "id": "police_algorithm_ricochet_010",
+      "speaker": "police",
+      "category": "algorithm_ricochet",
+      "trigger_group": "incident_analysis",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Кто-нибудь видел, откуда полетел предмет, если произошёл инцидент?"
+    },
+    {
+      "id": "police_algorithm_ricochet_011",
+      "speaker": "police",
+      "category": "algorithm_ricochet",
+      "trigger_group": "incident_analysis",
+      "event_hint": null,
+      "secret_word_tags": [
+        "ricochet"
+      ],
+      "text": "В случае рикошета важно выяснить первый удар, а не только последний."
+    },
+    {
+      "id": "police_algorithm_ricochet_012",
+      "speaker": "police",
+      "category": "algorithm_ricochet",
+      "trigger_group": "incident_analysis",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если посуда разбилась случайно, не надо делать из этого уголовную хронику."
+    },
+    {
+      "id": "police_algorithm_ricochet_013",
+      "speaker": "police",
+      "category": "algorithm_ricochet",
+      "trigger_group": "incident_analysis",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Сначала разберёмся с возможными повреждениями, потом вернёмся к торговле."
+    },
+    {
+      "id": "police_algorithm_ricochet_014",
+      "speaker": "police",
+      "category": "algorithm_ricochet",
+      "trigger_group": "incident_analysis",
+      "event_hint": null,
+      "secret_word_tags": [
+        "ricochet",
+        "witness",
+        "algorithm"
+      ],
+      "text": "Ни алгоритм, ни рикошет не объясняют всё без свидетелей."
+    },
+    {
+      "id": "police_algorithm_ricochet_015",
+      "speaker": "police",
+      "category": "algorithm_ricochet",
+      "trigger_group": "incident_analysis",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Напарник, пиши простыми словами. Хозяин не обязан знать весь наш служебный жаргон."
+    },
+    {
+      "id": "police_outcome_001",
+      "speaker": "police",
+      "category": "outcome",
+      "trigger_group": "police_resolution",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Проверка завершена. Дальнейшие выводы будут в протоколе."
+    },
+    {
+      "id": "police_outcome_002",
+      "speaker": "police",
+      "category": "outcome",
+      "trigger_group": "police_resolution",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "На сегодня вопросов достаточно. Если понадобятся уточнения, вернёмся."
+    },
+    {
+      "id": "police_outcome_003",
+      "speaker": "police",
+      "category": "outcome",
+      "trigger_group": "police_resolution",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не стану обещать, что больше никогда не зайду. Это мой участок."
+    },
+    {
+      "id": "police_outcome_004",
+      "speaker": "police",
+      "category": "outcome",
+      "trigger_group": "police_resolution",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Хорошо, хозяин. Можете продолжать работу."
+    },
+    {
+      "id": "police_outcome_005",
+      "speaker": "police",
+      "category": "outcome",
+      "trigger_group": "police_resolution",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Напарник, пошли. Следующий адрес сам себя не проверит."
+    },
+    {
+      "id": "police_outcome_006",
+      "speaker": "police",
+      "category": "outcome",
+      "trigger_group": "police_resolution",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Запомните: слухи — не доказательства, но и игнорировать их мы не можем."
+    },
+    {
+      "id": "police_outcome_007",
+      "speaker": "police",
+      "category": "outcome",
+      "trigger_group": "police_resolution",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если возникнут новые сведения, у вас будет возможность дать объяснение."
+    },
+    {
+      "id": "police_outcome_008",
+      "speaker": "police",
+      "category": "outcome",
+      "trigger_group": "police_resolution",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Служебное дело окончено на сегодня. Берегите книгу продаж."
+    },
+    {
+      "id": "police_outcome_009",
+      "speaker": "police",
+      "category": "outcome",
+      "trigger_group": "police_resolution",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Можете снова заниматься клиентами. Мы больше не задерживаем зал."
+    },
+    {
+      "id": "police_outcome_010",
+      "speaker": "police",
+      "category": "outcome",
+      "trigger_group": "police_resolution",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Надеюсь, при следующей встрече у нас будет меньше бумаг."
+    },
+    {
+      "id": "police_outcome_011",
+      "speaker": "police",
+      "category": "outcome",
+      "trigger_group": "police_resolution",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Выслушали обе стороны. Теперь нам предстоит сверка в участке."
+    },
+    {
+      "id": "police_outcome_012",
+      "speaker": "police",
+      "category": "outcome",
+      "trigger_group": "police_resolution",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "До свидания. И не принимайте наш визит за личную обиду."
+    },
+    {
+      "id": "police_outcome_013",
+      "speaker": "police",
+      "category": "outcome",
+      "trigger_group": "police_resolution",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я бы с удовольствием остался выпить, но у меня ещё половина квартала впереди."
+    },
+    {
+      "id": "police_outcome_014",
+      "speaker": "police",
+      "category": "outcome",
+      "trigger_group": "police_resolution",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Передайте посетителям, что проход свободен. Мы уходим."
+    },
+    {
+      "id": "police_outcome_015",
+      "speaker": "police",
+      "category": "outcome",
+      "trigger_group": "police_resolution",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Хорошего вечера, хозяин. Пусть следующий наш разговор будет о сорте пива."
+    },
+    {
+      "id": "elf_arrival_001",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Добрый вечер, мастер. Вы ведь принимаете гостей и повыше обычного?"
+    },
+    {
+      "id": "elf_arrival_002",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Как приятно вновь оказаться в городе, где всё пахнет солодом и железом."
+    },
+    {
+      "id": "elf_arrival_003",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не беспокойтесь, я умею наклоняться под гномьими дверями. Опыт имеется."
+    },
+    {
+      "id": "elf_arrival_004",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Давно вас не видел. Неужели теперь вы только пивовар?"
+    },
+    {
+      "id": "elf_arrival_005",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мне рекомендовали ваше заведение. Рекомендация была довольно загадочной."
+    },
+    {
+      "id": "elf_arrival_006",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "У вас можно просто посидеть и не обсуждать разницу между нашими народами?"
+    },
+    {
+      "id": "elf_arrival_007",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не обращайте внимания на плащ. У нас на родине так одеваются даже садовники."
+    },
+    {
+      "id": "elf_arrival_008",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Скажите, прежний хозяин алхимической лавки случайно не ваш родственник?"
+    },
+    {
+      "id": "elf_arrival_009",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Сегодня мне хочется тишины. Даже лес иногда бывает слишком шумным."
+    },
+    {
+      "id": "elf_arrival_010",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Удивительно, какие маленькие столы выдерживают такие большие кружки."
+    },
+    {
+      "id": "elf_arrival_011",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Здравствуйте. Я пришёл издалека, но, думаю, вы догадываетесь, зачем."
+    },
+    {
+      "id": "elf_arrival_012",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "В вашем городе всё изменилось, кроме запаха гномьего эля."
+    },
+    {
+      "id": "elf_arrival_013",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не бойтесь, я пришёл с пинтами, а не с лекцией о превосходстве лесного вина."
+    },
+    {
+      "id": "elf_arrival_014",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вы тот самый мастер, о котором говорят на рынке? Рад знакомству."
+    },
+    {
+      "id": "elf_arrival_015",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "У нас среди эльфов тоже есть любители хорошего пива. Просто некоторые это скрывают."
+    },
+    {
+      "id": "elf_arrival_016",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Могу присесть? Обещаю не загораживать свет остальным посетителям."
+    },
+    {
+      "id": "elf_arrival_017",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Слышал, в этом квартале сохранилось настоящее ремесло. Решил проверить."
+    },
+    {
+      "id": "elf_arrival_018",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я не впервые бываю среди гномов. Но каждый раз забываю про дверные косяки."
+    },
+    {
+      "id": "elf_arrival_019",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Ваше заведение выглядит куда приветливее, чем вывеска «Дуб казино»."
+    },
+    {
+      "id": "elf_arrival_020",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Примите привет от торговцев с лесной дороги. Они помнят ваши прежние работы."
+    },
+    {
+      "id": "elf_arrival_021",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мне сегодня нужно и отдохнуть, и обсудить кое-какие покупки."
+    },
+    {
+      "id": "elf_arrival_022",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не судите о моём кошельке по длине ушей. Я умею платить."
+    },
+    {
+      "id": "elf_arrival_023",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Хозяин, вы выглядите занятым. Подожду, пока освободитесь."
+    },
+    {
+      "id": "elf_arrival_024",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "В других тавернах меня сперва спрашивают, откуда я. Надеюсь, здесь начнут с меню."
+    },
+    {
+      "id": "elf_arrival_025",
+      "speaker": "elf",
+      "category": "arrival",
+      "trigger_group": "elf_arrival",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Ну здравствуй, старый город. Посмотрим, осталось ли здесь что-нибудь доброе."
+    },
+    {
+      "id": "elf_orders_001",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мне нужен флакон простого зелья. Если есть выбор, покажите варианты."
+    },
+    {
+      "id": "elf_orders_002",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Ищу бабочку для коллекции. Живую, а не нарисованную на этикетке."
+    },
+    {
+      "id": "elf_orders_003",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Скажите, какие зелья вы вообще можете предложить сегодня?"
+    },
+    {
+      "id": "elf_orders_004",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мне нужен редкий экземпляр с целыми крыльями. Можете выполнить такой заказ?"
+    },
+    {
+      "id": "elf_orders_005",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Обычный эль для начала. Остальное обсудим, когда пойму, что вы продаёте."
+    },
+    {
+      "id": "elf_orders_006",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Зелье для долгой дороги. Не самое крепкое, мне ещё надо соображать."
+    },
+    {
+      "id": "elf_orders_007",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "У моего наставника юбилей. Он собирает бабочек, а не дорогие безделушки."
+    },
+    {
+      "id": "elf_orders_008",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не обещайте мне редкость, если её у вас нет. Я могу выбрать другой товар."
+    },
+    {
+      "id": "elf_orders_009",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Ищу зелье хорошего качества, а не самое красивое название."
+    },
+    {
+      "id": "elf_orders_010",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Покажите, какие бабочки доступны. Я различаю виды, если что."
+    },
+    {
+      "id": "elf_orders_011",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мне нужен только один экземпляр. Не заставляйте меня покупать всю коллекцию."
+    },
+    {
+      "id": "elf_orders_012",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Заказ для лекаря из лесного поселения. Он просил узнать о ваших зельях."
+    },
+    {
+      "id": "elf_orders_013",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Сегодня интересуюсь лишь бабочками. В следующий раз, возможно, возьму и настой."
+    },
+    {
+      "id": "elf_orders_014",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Есть что-нибудь подходящее для начинающего алхимика?"
+    },
+    {
+      "id": "elf_orders_015",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Хочу посмотреть товар, прежде чем обсуждать пинты. Старые привычки купца."
+    },
+    {
+      "id": "elf_orders_016",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Можно приготовить зелье по обычному рецепту, без экспериментов?"
+    },
+    {
+      "id": "elf_orders_017",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мне нужна бабочка с необычным рисунком на крыльях. Вид важнее редкости."
+    },
+    {
+      "id": "elf_orders_018",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я собираю подарки для семьи. Чем можете порадовать любителя алхимии?"
+    },
+    {
+      "id": "elf_orders_019",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если сегодня нет нужного зелья, скажите прямо. Не хочу ждать зря."
+    },
+    {
+      "id": "elf_orders_020",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Дайте знать, сколько времени занимает подготовка редкого экземпляра."
+    },
+    {
+      "id": "elf_orders_021",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я предпочитаю надёжные зелья, а не те, о которых потом пишут баллады."
+    },
+    {
+      "id": "elf_orders_022",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Моему ученику нужна одна бабочка для наблюдения. Подскажите, есть ли подходящая."
+    },
+    {
+      "id": "elf_orders_023",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Хотелось бы приобрести товар на всю дорогу до дома. Что у вас имеется?"
+    },
+    {
+      "id": "elf_orders_024",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мне не нужна целая бочка чудес. Достаточно маленького флакона."
+    },
+    {
+      "id": "elf_orders_025",
+      "speaker": "elf",
+      "category": "orders",
+      "trigger_group": "potion_order",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Сегодня у меня заказ не для себя. Поэтому качество особенно важно."
+    },
+    {
+      "id": "elf_trade_001",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Назовите цену в пинтах. Я не собираюсь оценивать товар по длине разговора."
+    },
+    {
+      "id": "elf_trade_002",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Дороговато для обычного экземпляра. Что в нём особенного?"
+    },
+    {
+      "id": "elf_trade_003",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если качество хорошее, торговаться до последней пинты не стану."
+    },
+    {
+      "id": "elf_trade_004",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мы оба знаем, что редкость не всегда означает ценность. Покажите, за что плачу."
+    },
+    {
+      "id": "elf_trade_005",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мне нравится ваше ремесло, но мой кошелёк не разделяет всех ваших надежд."
+    },
+    {
+      "id": "elf_trade_006",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "У меня есть предел расходов. В казино, говорят, об этом забывают чаще всего."
+    },
+    {
+      "id": "elf_trade_007",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Можно обсуждать цену спокойно. Ни вам, ни мне не нужны громкие обещания."
+    },
+    {
+      "id": "elf_trade_008",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "За живую бабочку с повреждённым крылом я столько не отдам."
+    },
+    {
+      "id": "elf_trade_009",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "За хорошо приготовленное зелье плачу охотно. За легенду вокруг него — нет."
+    },
+    {
+      "id": "elf_trade_010",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Время тоже стоит пинтов. Скажите, когда сможете выполнить заказ."
+    },
+    {
+      "id": "elf_trade_011",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если вам срочно нужны деньги, это не значит, что я должен покупать всё подряд."
+    },
+    {
+      "id": "elf_trade_012",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не хочу пользоваться вашим затруднением. Назовите справедливую цену."
+    },
+    {
+      "id": "elf_trade_013",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я не кредитор из «Дуба». Не предлагаю вам долги вместо оплаты."
+    },
+    {
+      "id": "elf_trade_014",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Возможно, договоримся на несколько покупок, если первая пройдёт хорошо."
+    },
+    {
+      "id": "elf_trade_015",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мои знакомые предпочитают гномьих мастеров. Но они весьма разборчивы."
+    },
+    {
+      "id": "elf_trade_016",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Пинты у меня настоящие. Надеюсь, и товар такой же."
+    },
+    {
+      "id": "elf_trade_017",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не нужно обещать невозможное ради сделки. Мы можем выбрать менее редкую вещь."
+    },
+    {
+      "id": "elf_trade_018",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если цена изменилась, объясните почему. У товара есть стоимость, у доверия тоже."
+    },
+    {
+      "id": "elf_trade_019",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мне важнее предсказуемое качество, чем самая низкая цена на рынке."
+    },
+    {
+      "id": "elf_trade_020",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вам прибыль, мне товар. Славный договор, пока никто не мудрит."
+    },
+    {
+      "id": "elf_trade_021",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я могу вернуться за новым заказом, если нынешний меня устроит."
+    },
+    {
+      "id": "elf_trade_022",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Никаких ставок на удачу. Сегодня мы торгуем, а не играем в кости."
+    },
+    {
+      "id": "elf_trade_023",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Скажите, готовы ли вы принять оплату по той цене, о которой договорились?"
+    },
+    {
+      "id": "elf_trade_024",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Честный торг обычно заканчивается тем, что оба немного недовольны. Значит, близки к согласию."
+    },
+    {
+      "id": "elf_trade_025",
+      "speaker": "elf",
+      "category": "trade",
+      "trigger_group": "trade_negotiation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Хозяин, не продавайте себе в убыток. Завтра мне тоже понадобятся хорошие мастера."
+    },
+    {
+      "id": "elf_gratitude_001",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Благодарю. Приятно иметь дело с тем, кто ценит своё ремесло."
+    },
+    {
+      "id": "elf_gratitude_002",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Ваши руки не зря помнят старую работу. Спасибо за качество."
+    },
+    {
+      "id": "elf_gratitude_003",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вот это достойный товар. Не всякий алхимик моего народа так умеет."
+    },
+    {
+      "id": "elf_gratitude_004",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Спасибо, мастер. Я боялся, что дорога сюда окажется напрасной."
+    },
+    {
+      "id": "elf_gratitude_005",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вы сдержали слово. Это редкость дороже любой бабочки."
+    },
+    {
+      "id": "elf_gratitude_006",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "С удовольствием расскажу о вас тем, кому доверяю."
+    },
+    {
+      "id": "elf_gratitude_007",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Благодарю за честную цену. После сегодняшней сделки я останусь при своём мнении о гномах — хорошем."
+    },
+    {
+      "id": "elf_gratitude_008",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вам бы открыть школу мастерства. Только потолки сделайте повыше."
+    },
+    {
+      "id": "elf_gratitude_009",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Спасибо. Теперь я могу отправляться домой без ещё одной заботы."
+    },
+    {
+      "id": "elf_gratitude_010",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Сегодня мои пинты попали в правильные руки."
+    },
+    {
+      "id": "elf_gratitude_011",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вы не стали предлагать мне красивую замену вместо нужного товара. Ценю это."
+    },
+    {
+      "id": "elf_gratitude_012",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Наконец-то кто-то понимает, что эльфу тоже нужно нормальное обслуживание."
+    },
+    {
+      "id": "elf_gratitude_013",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Хорошая работа. Мой наставник оценил бы такую аккуратность."
+    },
+    {
+      "id": "elf_gratitude_014",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Благодарю за терпение. Я и сам бываю нелёгким покупателем."
+    },
+    {
+      "id": "elf_gratitude_015",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Пусть ваша семья никогда не знает нужды. Вы заслужили добрый вечер."
+    },
+    {
+      "id": "elf_gratitude_016",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Приятно, что старое мастерство не пропало бесследно."
+    },
+    {
+      "id": "elf_gratitude_017",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не знаю, какие у вас планы, но желаю, чтобы пинтов на них хватило."
+    },
+    {
+      "id": "elf_gratitude_018",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Спасибо за уважительное отношение. В этом городе оно встречается не везде."
+    },
+    {
+      "id": "elf_gratitude_019",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Признаю: поездка в гномий квартал была удачной."
+    },
+    {
+      "id": "elf_gratitude_020",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вы выполнили свою часть сделки. Теперь моя очередь помнить об этом."
+    },
+    {
+      "id": "elf_gratitude_021",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Доброго вам вечера, мастер. И спокойной недели, если судьба позволит."
+    },
+    {
+      "id": "elf_gratitude_022",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мои знакомые ещё услышат о вашей работе. Спасибо."
+    },
+    {
+      "id": "elf_gratitude_023",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "С таким качеством я бы и второй раз проделал весь путь сюда."
+    },
+    {
+      "id": "elf_gratitude_024",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Благодарю. В хорошей торговле главное — не чувствовать себя обманутым после оплаты."
+    },
+    {
+      "id": "elf_gratitude_025",
+      "speaker": "elf",
+      "category": "gratitude",
+      "trigger_group": "elf_service_success",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Сегодня вы подарили мне причину доверять вам завтра."
+    },
+    {
+      "id": "elf_anger_001",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я пришёл за товаром, а не за упражнением в терпении."
+    },
+    {
+      "id": "elf_anger_002",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мы договаривались об одном. Почему теперь я должен довольствоваться другим?"
+    },
+    {
+      "id": "elf_anger_003",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если у вас проблемы с пинтами, не решайте их за мой счёт."
+    },
+    {
+      "id": "elf_anger_004",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не прикрывайте плохую работу красивыми рассказами о гномьих традициях."
+    },
+    {
+      "id": "elf_anger_005",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "У меня дорога впереди. Ваши задержки мне обходятся слишком дорого."
+    },
+    {
+      "id": "elf_anger_006",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я запомнил цену, о которой мы говорили. Не пытайтесь менять её на ходу."
+    },
+    {
+      "id": "elf_anger_007",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не называйте редкостью всё, что вам трудно продать."
+    },
+    {
+      "id": "elf_anger_008",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "У нас в лесах так ведут дела только торговцы поддельными амулетами."
+    },
+    {
+      "id": "elf_anger_009",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если не можете выполнить заказ, скажите это, не заставляйте ждать."
+    },
+    {
+      "id": "elf_anger_010",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Моя доверчивость тоже имеет предел. Вы к нему подошли."
+    },
+    {
+      "id": "elf_anger_011",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я не обязан платить за ваши ошибки только потому, что приехал издалека."
+    },
+    {
+      "id": "elf_anger_012",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вы хотите, чтобы я вернулся к вам завтра? Тогда исправьте сегодняшний заказ."
+    },
+    {
+      "id": "elf_anger_013",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не всякая бабочка становится ценной от того, что вы произнесли слово «редкая»."
+    },
+    {
+      "id": "elf_anger_014",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не обещайте зелью свойства, которых оно не имеет."
+    },
+    {
+      "id": "elf_anger_015",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Уважение к покупателю начинается с выполнения договорённости."
+    },
+    {
+      "id": "elf_anger_016",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я не пришёл сюда играть в кости. Мне нужен предсказуемый результат."
+    },
+    {
+      "id": "elf_anger_017",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мне безразлично, кто у вас забрал время. Я тоже ваш клиент."
+    },
+    {
+      "id": "elf_anger_018",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Возможно, у вас трудная неделя. У меня она от этого легче не становится."
+    },
+    {
+      "id": "elf_anger_019",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Слова у вас хорошие. Жаль, что заказ оказался хуже."
+    },
+    {
+      "id": "elf_anger_020",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не пытайтесь разговаривать со мной как с кошельком, у которого выросли уши."
+    },
+    {
+      "id": "elf_anger_021",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мне придётся искать другого мастера, если так будет продолжаться."
+    },
+    {
+      "id": "elf_anger_022",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Сделайте то, о чём договорились, и тогда поговорим о следующих покупках."
+    },
+    {
+      "id": "elf_anger_023",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я не собираюсь устраивать сцену. Но моё недовольство вполне настоящее."
+    },
+    {
+      "id": "elf_anger_024",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вы могли бы просто предупредить заранее. Тогда мы оба не теряли бы время."
+    },
+    {
+      "id": "elf_anger_025",
+      "speaker": "elf",
+      "category": "anger",
+      "trigger_group": "elf_service_failed",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "На сегодня достаточно. Мои пинты подождут более надёжного предложения."
+    },
+    {
+      "id": "elf_secret_001",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Слышал, вы снова принимаете заказы на то, чем занимались прежде. Это правда?"
+    },
+    {
+      "id": "elf_secret_002",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не хочу обсуждать редкие товары на весь зал. Можно поговорить спокойно?"
+    },
+    {
+      "id": "elf_secret_003",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я не знаю, что заставило вас вернуться к старой работе. И не стану расспрашивать без причины."
+    },
+    {
+      "id": "elf_secret_004",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "У меня предложение на эту неделю. Вы готовы хотя бы его выслушать?"
+    },
+    {
+      "id": "elf_secret_005",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Интересуют зелья и бабочки. Обычная торговля пивом — не единственная причина моего визита."
+    },
+    {
+      "id": "elf_secret_006",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мои знакомые помнят ваши прежние цены, но многое с тех пор изменилось."
+    },
+    {
+      "id": "elf_secret_007",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Некоторые покупатели готовы платить больше за редкий товар. Однако обещаний без товара я не принимаю."
+    },
+    {
+      "id": "elf_secret_008",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если вам нужен спокойный вечер, от предложения можно отказаться. Я не из тех, кто требует согласия."
+    },
+    {
+      "id": "elf_secret_009",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "На рынке уже шепчутся о вашем ремесле. Решите сами, стоит ли его возобновлять."
+    },
+    {
+      "id": "elf_secret_010",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Говорят, вы знаете эльфийские рецепты. Мне интересно, что из этого правда."
+    },
+    {
+      "id": "elf_secret_011",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Есть покупатели, предпочитающие заранее согласовать заказ. Вас такое устраивает?"
+    },
+    {
+      "id": "elf_secret_012",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Прежде чем говорить о больших суммах, давайте определим, что вам по силам."
+    },
+    {
+      "id": "elf_secret_013",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Человек с долгом иногда обещает больше, чем способен выполнить. Не повторяйте эту ошибку."
+    },
+    {
+      "id": "elf_secret_014",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мои пинты не стоят вашей жизни, мастер. Решайте с холодной головой."
+    },
+    {
+      "id": "elf_secret_015",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я пришёл предложить сделку, а не требовать, чтобы вы мне чем-то рисковали."
+    },
+    {
+      "id": "elf_secret_016",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если услышите, будто я связан с «Дуб казино», не верьте без доказательств."
+    },
+    {
+      "id": "elf_secret_017",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Старое ремесло умеет приносить новые неприятности. Вам это, думаю, знакомо."
+    },
+    {
+      "id": "elf_secret_018",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Заказчик хочет знать, берётесь ли вы за редкости. Нужен простой ответ."
+    },
+    {
+      "id": "elf_secret_019",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не стану расспрашивать о вашей семье. Но заказы лучше принимать по силам."
+    },
+    {
+      "id": "elf_secret_020",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "В лесном квартале о вас помнят как о мастере, а не как о пивоваре."
+    },
+    {
+      "id": "elf_secret_021",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Возможно, мы сможем помочь друг другу. Без обещаний богатства за один вечер."
+    },
+    {
+      "id": "elf_secret_022",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вы вправе сказать «нет». Я торгую товарами, не чужой свободой."
+    },
+    {
+      "id": "elf_secret_023",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мне любопытно, почему вы выбрали именно эту неделю для возвращения к ремеслу."
+    },
+    {
+      "id": "elf_secret_024",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я предпочитаю говорить о цене и качестве, а не о тайнах ваших кредиторов."
+    },
+    {
+      "id": "elf_secret_025",
+      "speaker": "elf",
+      "category": "secret",
+      "trigger_group": "elf_secret_contact",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если решите снова заниматься прежней торговлей, я готов обсуждать покупки."
+    },
+    {
+      "id": "elf_heir_001",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [
+        "heir"
+      ],
+      "text": "Служу дому Серебряного Листа. Наш наследник увлекается редкими бабочками."
+    },
+    {
+      "id": "elf_heir_002",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не принимайте всякий дворянский герб за гарантию оплаты. У знати тоже бывают долги."
+    },
+    {
+      "id": "elf_heir_003",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [
+        "heir"
+      ],
+      "text": "Если наследнику понадобится заказ, он предпочтёт хорошего мастера громкому имени."
+    },
+    {
+      "id": "elf_heir_004",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я вырос при дворе. Поверьте, титул не избавляет от неприятных обязательств."
+    },
+    {
+      "id": "elf_heir_005",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [
+        "heir"
+      ],
+      "text": "Молодой наследник однажды потратил целое состояние на коллекцию. Не хочу, чтобы он повторил это."
+    },
+    {
+      "id": "elf_heir_006",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "У нашего дома есть интерес к старинным алхимическим составам. Вы работаете с такими?"
+    },
+    {
+      "id": "elf_heir_007",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [
+        "heir"
+      ],
+      "text": "Пожалуйста, не поднимайте цену только потому, что услышали слово «наследник»."
+    },
+    {
+      "id": "elf_heir_008",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "У принца есть выбор из сотен мастеров. У хорошего мастера тоже должен быть выбор покупателей."
+    },
+    {
+      "id": "elf_heir_009",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [
+        "heir"
+      ],
+      "text": "Говорят, один наследник отказался от придворных забав ради изучения бабочек. Забавно, правда?"
+    },
+    {
+      "id": "elf_heir_010",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если вам предложат заказ от имени знати, сперва уточните, кто за него отвечает."
+    },
+    {
+      "id": "elf_heir_011",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [
+        "heir"
+      ],
+      "text": "Наследник может купить флакон дороже вашей таверны. Но это не делает флакон лучше."
+    },
+    {
+      "id": "elf_heir_012",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не все молодые дворяне понимают, что пинты надо зарабатывать. Мне кажется, вам это объяснять не нужно."
+    },
+    {
+      "id": "elf_heir_013",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мой господин ценит тех, кто не бросает ремесло при первых трудностях."
+    },
+    {
+      "id": "elf_heir_014",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [
+        "heir"
+      ],
+      "text": "Порой наследник бедного мастера богаче наследника короля — если мерить умением жить."
+    },
+    {
+      "id": "elf_heir_015",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мне поручили узнать, какие редкости имеются у городских торговцев."
+    },
+    {
+      "id": "elf_heir_016",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Слухи о вашем прошлом дошли даже до людей при дворе. Я предпочитаю судить по работе."
+    },
+    {
+      "id": "elf_heir_017",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Наш дом не требует, чтобы вы отказались от обычных клиентов ради одного дорогого заказа."
+    },
+    {
+      "id": "elf_heir_018",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [
+        "heir"
+      ],
+      "text": "Если будем заключать договор для наследника, обсудим его отдельно."
+    },
+    {
+      "id": "elf_heir_019",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Подарок для дворянина должен быть интересным, а не просто дорогим."
+    },
+    {
+      "id": "elf_heir_020",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мне поручено оценить качество местных товаров, не обещать золотые горы."
+    },
+    {
+      "id": "elf_heir_021",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Некоторые придворные называют любую необычную вещь сокровищем. Я знаю разницу."
+    },
+    {
+      "id": "elf_heir_022",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Старшие в нашем доме считают азартные игры дурной привычкой. Младшие, конечно, спорят."
+    },
+    {
+      "id": "elf_heir_023",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [
+        "heir"
+      ],
+      "text": "Если ваш товар понравится наследнику, это может стать хорошим знаком для вашей репутации."
+    },
+    {
+      "id": "elf_heir_024",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Помните: даже заказ из богатого дома не стоит того, чтобы забыть про собственную семью."
+    },
+    {
+      "id": "elf_heir_025",
+      "speaker": "elf",
+      "category": "heir",
+      "trigger_group": "heir_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мой господин ищет мастеров, которым можно доверять. Скажите, готовы ли вы работать с ним?"
+    },
+    {
+      "id": "elf_incubator_001",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [
+        "incubator"
+      ],
+      "text": "Если выращиваете бабочек, инкубатор может помочь сохранить условия для редких видов."
+    },
+    {
+      "id": "elf_incubator_002",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не все бабочки выносят одинаковое тепло. У них характеры не проще, чем у гномов."
+    },
+    {
+      "id": "elf_incubator_003",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Живой экземпляр ценится не только за окраску, но и за хорошее состояние."
+    },
+    {
+      "id": "elf_incubator_004",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [
+        "incubator"
+      ],
+      "text": "Если вам предложат купить инкубатор, сравните расходы с возможной выручкой."
+    },
+    {
+      "id": "elf_incubator_005",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я видел мастеров, которые разорились на редкостях, так и не дождавшись первого урожая."
+    },
+    {
+      "id": "elf_incubator_006",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мой учитель говорил: бабочка не знает, что у её владельца срочный долг."
+    },
+    {
+      "id": "elf_incubator_007",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не стоит рассчитывать прибыль от экземпляров, которых ещё нет."
+    },
+    {
+      "id": "elf_incubator_008",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "При разведении редких видов терпение дороже самого дорогого стекла."
+    },
+    {
+      "id": "elf_incubator_009",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [
+        "incubator"
+      ],
+      "text": "Если инкубатор требует ухода, не забывайте о нём, пока разливаете пиво."
+    },
+    {
+      "id": "elf_incubator_010",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Для коллекционера важно происхождение бабочки. Что можете о нём рассказать?"
+    },
+    {
+      "id": "elf_incubator_011",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Обычные виды не так прибыльны, зато с ними меньше неопределённости."
+    },
+    {
+      "id": "elf_incubator_012",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Редкий вид может оказаться дорогой прихотью. Сначала узнайте, есть ли спрос."
+    },
+    {
+      "id": "elf_incubator_013",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не покупайте оборудование только потому, что продавец обещал богатство."
+    },
+    {
+      "id": "elf_incubator_014",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если получите хороший выводок, готов обсудить покупку нескольких экземпляров."
+    },
+    {
+      "id": "elf_incubator_015",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [
+        "incubator"
+      ],
+      "text": "Инкубатор и пивоварня удивительно похожи: обоим вредят спешка и невнимательность."
+    },
+    {
+      "id": "elf_incubator_016",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я ищу экземпляры с неповреждёнными крыльями, а не просто необычным названием."
+    },
+    {
+      "id": "elf_incubator_017",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не обещайте бабочку к сроку, если ещё не знаете, когда она появится."
+    },
+    {
+      "id": "elf_incubator_018",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "У хорошего разводчика должны быть и терпение, и план расходов."
+    },
+    {
+      "id": "elf_incubator_019",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Сколько экземпляров вы вообще способны подготовить за неделю? Мне важно знать заранее."
+    },
+    {
+      "id": "elf_incubator_020",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Могу представить, почему вы взялись за редкости: одна удачная продажа порой стоит многих кружек."
+    },
+    {
+      "id": "elf_incubator_021",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [
+        "incubator"
+      ],
+      "text": "Но одна неудача в инкубаторе тоже может стоить очень дорого."
+    },
+    {
+      "id": "elf_incubator_022",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если выращивать редкости невыгодно, лучше об этом узнать до покупки оборудования."
+    },
+    {
+      "id": "elf_incubator_023",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "У каждого вида своя ценность. Не полагайтесь исключительно на чужие рассказы о цене."
+    },
+    {
+      "id": "elf_incubator_024",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Когда увижу готового экземпляра, смогу сказать, интересен ли он моему заказчику."
+    },
+    {
+      "id": "elf_incubator_025",
+      "speaker": "elf",
+      "category": "incubator",
+      "trigger_group": "incubator_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Пусть ваши бабочки растут в спокойствии. Хоть кто-то в городе должен жить без долгов."
+    },
+    {
+      "id": "elf_decode_auction_001",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Эльфийские торговцы иногда пишут заказы на своём языке. Умеете их читать?"
+    },
+    {
+      "id": "elf_decode_auction_002",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [
+        "decode"
+      ],
+      "text": "Если требуется дешифровка, не угадывайте смысл незнакомых знаков по настроению."
+    },
+    {
+      "id": "elf_decode_auction_003",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Один мой ученик перепутал слово «бабочка» со словом «бабушка». Дорогой получился урок."
+    },
+    {
+      "id": "elf_decode_auction_004",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Прежде чем принять письменный заказ, надо понимать, какой именно товар просят."
+    },
+    {
+      "id": "elf_decode_auction_005",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Старый словарь может пригодиться, если захотите работать с нашими купцами."
+    },
+    {
+      "id": "elf_decode_auction_006",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [
+        "decode"
+      ],
+      "text": "При дешифровке всегда лучше признать ошибку, чем изготовить не то."
+    },
+    {
+      "id": "elf_decode_auction_007",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я бы не платил за перевод, если он лишь повторяет предположение заказчика."
+    },
+    {
+      "id": "elf_decode_auction_008",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "В разных эльфийских землях одно и то же название может обозначать разные виды."
+    },
+    {
+      "id": "elf_decode_auction_009",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если записка непонятна, попросите уточнить её содержание до начала работы."
+    },
+    {
+      "id": "elf_decode_auction_010",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [
+        "decode"
+      ],
+      "text": "Дешифровка полезна только тогда, когда помогает выполнить заказ, а не впечатлить гостей."
+    },
+    {
+      "id": "elf_decode_auction_011",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Иногда дорогой заказ выглядит невинно просто потому, что вы ещё не поняли его смысл."
+    },
+    {
+      "id": "elf_decode_auction_012",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я могу обсудить обычный заказ и без письма. Не всякий покупатель любит загадки."
+    },
+    {
+      "id": "elf_decode_auction_013",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [
+        "auction"
+      ],
+      "text": "На аукционах редкостей бывают и хорошие лоты, и дорогие разочарования."
+    },
+    {
+      "id": "elf_decode_auction_014",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [
+        "auction"
+      ],
+      "text": "Если пойдёте на аукцион, заранее решите, сколько пинтов можете потратить."
+    },
+    {
+      "id": "elf_decode_auction_015",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не пытайтесь выиграть торги любой ценой. Вы ведь не за азартом туда идёте."
+    },
+    {
+      "id": "elf_decode_auction_016",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "За редкую бабочку коллекционер может дать много, но сначала убедитесь, что она ему нужна."
+    },
+    {
+      "id": "elf_decode_auction_017",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Однажды видел, как двое купцов торговались за пустую коробку. Оба считали себя умнее другого."
+    },
+    {
+      "id": "elf_decode_auction_018",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не поднимайте ставку только потому, что соперник неприятно улыбается."
+    },
+    {
+      "id": "elf_decode_auction_019",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [
+        "auction"
+      ],
+      "text": "На аукционе цена растёт быстро. Ваши пинты от этого не размножаются."
+    },
+    {
+      "id": "elf_decode_auction_020",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если лот вам не по карману, отказ от покупки — тоже удачное решение."
+    },
+    {
+      "id": "elf_decode_auction_021",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Для редкого заказа иногда стоит поискать подходящий товар на торгах. Но не обещаю, что найдёте."
+    },
+    {
+      "id": "elf_decode_auction_022",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "У каждого распорядителя свои условия. Прочитайте их перед первой ставкой."
+    },
+    {
+      "id": "elf_decode_auction_023",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не отдавайте деньги за красивую историю о происхождении лота без подтверждения."
+    },
+    {
+      "id": "elf_decode_auction_024",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [
+        "decode"
+      ],
+      "text": "Дешифровка заказа может помочь понять, стоит ли вообще идти на торги."
+    },
+    {
+      "id": "elf_decode_auction_025",
+      "speaker": "elf",
+      "category": "decode_auction",
+      "trigger_group": "decode_auction_quest",
+      "event_hint": null,
+      "secret_word_tags": [
+        "auction"
+      ],
+      "text": "Пусть ваши сделки на аукционе будут удачнее бросков в «Дуб казино»."
+    },
+    {
+      "id": "elf_investigation_001",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Гномья полиция задаёт вопросы о торговле. Я предпочитаю, чтобы на них отвечали правдиво."
+    },
+    {
+      "id": "elf_investigation_002",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [
+        "alibi"
+      ],
+      "text": "Если вам понадобится алиби, ищите того, кто действительно видел вас за работой."
+    },
+    {
+      "id": "elf_investigation_003",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я могу подтвердить лишь собственный визит. Всё остальное было бы выдумкой."
+    },
+    {
+      "id": "elf_investigation_004",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не принимайте спокойный голос полицейского за обещание, что всё обойдётся."
+    },
+    {
+      "id": "elf_investigation_005",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [
+        "witness"
+      ],
+      "text": "Свидетель не обязан быть вашим врагом. Но и друга не просите лгать."
+    },
+    {
+      "id": "elf_investigation_006",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [
+        "victim"
+      ],
+      "text": "Если кто-то стал жертвой угроз, это отдельная беда, даже если он торговец."
+    },
+    {
+      "id": "elf_investigation_007",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Говорят, кредиторы любят приходить ровно к сроку. Но слухи не равны доказательствам."
+    },
+    {
+      "id": "elf_investigation_008",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "У нас тоже есть полиция. Уши у неё длиннее, а терпение примерно такое же."
+    },
+    {
+      "id": "elf_investigation_009",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я не хочу, чтобы обычные покупатели пострадали из-за чьих-то тайных дел."
+    },
+    {
+      "id": "elf_investigation_010",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если ваши прежние сделки вызывают вопросы, не обещайте мне, что их никогда не зададут."
+    },
+    {
+      "id": "elf_investigation_011",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [
+        "witness"
+      ],
+      "text": "Свидетель может ошибиться даже искренне. Поэтому полезно проверять подробности."
+    },
+    {
+      "id": "elf_investigation_012",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Мне не нравится, когда по одному плащу делают вывод о том, чем торговали."
+    },
+    {
+      "id": "elf_investigation_013",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Я не стану покупать товар, если не понимаю его происхождение."
+    },
+    {
+      "id": "elf_investigation_014",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если разговоры про «Дуб казино» правдивы, у вас сейчас непростое положение."
+    },
+    {
+      "id": "elf_investigation_015",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [
+        "algorithm"
+      ],
+      "text": "Алгоритм полиции может быть несовершенным, но рассчитывать на его ошибки я бы не стал."
+    },
+    {
+      "id": "elf_investigation_016",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [
+        "ricochet"
+      ],
+      "text": "Если из-за рикошета в зале разбилась кружка, не надо обвинять первого попавшегося гостя."
+    },
+    {
+      "id": "elf_investigation_017",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Не каждое знакомство между гномом и эльфом должно превращаться в следственное дело."
+    },
+    {
+      "id": "elf_investigation_018",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Когда кто-то говорит, что всё видел, спросите, что именно он видел."
+    },
+    {
+      "id": "elf_investigation_019",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [
+        "alibi"
+      ],
+      "text": "Алиби подтверждает конкретное время, а не доброе имя на всю жизнь."
+    },
+    {
+      "id": "elf_investigation_020",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Вы вправе отказаться от сделки, если считаете, что она принесёт больше бед, чем пинтов."
+    },
+    {
+      "id": "elf_investigation_021",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Время до конца недели дорого, но не дороже вашей семьи."
+    },
+    {
+      "id": "elf_investigation_022",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Долг перед бандой и вопросы полиции — разные вещи. Не смешивайте их в голове."
+    },
+    {
+      "id": "elf_investigation_023",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Если вам грозят за проигрыш, это не делает каждый ваш последующий поступок правильным или неправильным."
+    },
+    {
+      "id": "elf_investigation_024",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Хорошая репутация не отменяет ошибок, но даёт людям причину выслушать вас."
+    },
+    {
+      "id": "elf_investigation_025",
+      "speaker": "elf",
+      "category": "investigation",
+      "trigger_group": "elf_investigation",
+      "event_hint": null,
+      "secret_word_tags": [],
+      "text": "Когда эта неделя закончится, надеюсь, мы сможем говорить не о долгах, а о хорошем пиве."
+    }
+  ]
+}

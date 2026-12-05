@@ -1,16 +1,58 @@
 [
-  { "id": "water",   "name": "Ключевая вода",   "color": [0.55, 0.75, 0.9], "category": "liquid", "hint_type": "color", "hint_text": "Прозрачная, холодная", "stench": 0.0, "tier": 1 },
-  { "id": "malt",    "name": "Солод",           "color": [0.78, 0.6, 0.32], "category": "grain",  "hint_type": "color", "hint_text": "Соломенного цвета",  "stench": 0.1, "tier": 1 },
-  { "id": "hops",    "name": "Хмель",           "color": [0.6, 0.75, 0.35], "category": "herb",   "hint_type": "smell", "hint_text": "Терпко пахнет",     "stench": 0.2, "tier": 1 },
-  { "id": "yeast",   "name": "Дрожжи",          "color": [0.9, 0.85, 0.6],  "category": "living", "hint_type": "feel",  "hint_text": "Шевелятся",          "stench": 0.3, "tier": 1 },
-  { "id": "wheat",   "name": "Мягкое зерно",    "color": [0.85, 0.78, 0.5], "category": "grain",  "hint_type": "color", "hint_text": "Бледное, мутное",    "stench": 0.1, "tier": 1 },
-  { "id": "berries", "name": "Лесные ягоды",    "color": [0.65, 0.15, 0.3], "category": "fruit",  "hint_type": "color", "hint_text": "Тёмно-красные",      "stench": 0.15, "tier": 2 },
-  { "id": "honey",   "name": "Тёмный мёд",      "color": [0.75, 0.5, 0.15], "category": "sweet",  "hint_type": "smell", "hint_text": "Сладко-тяжёлый",     "stench": 0.2, "tier": 2 },
-  { "id": "ashcap",  "name": "Пепельный гриб",  "color": [0.5, 0.48, 0.5],  "category": "fungus", "hint_type": "smell", "hint_text": "Пахнет костром",     "stench": 0.5, "tier": 2 },
-  { "id": "dreamroot", "name": "Корень грёз",   "color": [0.45, 0.3, 0.7],  "category": "root",   "hint_type": "feel",  "hint_text": "Тёплый на ощупь",    "stench": 0.6, "tier": 3 },
-  { "id": "ironbark", "name": "Железная кора",  "color": [0.4, 0.35, 0.3],  "category": "bark",   "hint_type": "feel",  "hint_text": "Твёрдая, холодная",  "stench": 0.35, "tier": 2 },
-  { "id": "bourbon",  "name": "Бурбон",         "color": [0.62, 0.32, 0.12],"category": "liquid", "hint_type": "color", "hint_text": "Янтарное, дымное",   "stench": 0.25, "tier": 2 },
-  { "id": "wine",     "name": "Вино",           "color": [0.55, 0.12, 0.24],"category": "liquid", "hint_type": "color", "hint_text": "Тёмное, кислое",     "stench": 0.15, "tier": 2 },
-  { "id": "moonshine","name": "Самогон",        "color": [0.86, 0.86, 0.82],"category": "liquid", "hint_type": "feel",  "hint_text": "Прозрачное, жгучее", "stench": 0.45, "tier": 3 },
-  { "id": "butterfly","name": "Бабочки",        "color": [0.35, 0.7, 0.9],  "category": "rare",   "hint_type": "smell", "hint_text": "Дурманит, блестит",  "stench": 0.55, "tier": 3 }
+  {
+    "id": "water", "name": "Ключевая вода", "category": "base", "alchemy": true,
+    "color": [0.55, 0.75, 0.9], "attrs": [], "boils": 0, "stench": 0.0, "tier": 1,
+    "hint_type": "жидкость",
+    "hint_text": "Основа. Не ингредиент — просто на чём всё варится, в кувшине на столе она всегда есть."
+  },
+  {
+    "id": "acorn", "name": "Жёлудь древнего дуба", "category": "forage", "alchemy": true,
+    "color": [0.55, 0.42, 0.2], "attrs": ["life", "form"], "boils": 2, "stench": 0.1, "tier": 1,
+    "prop": "res://assets/models/meshok.glb", "prop_size": 0.34,
+    "hint_type": "ощупь",
+    "hint_text": "С дуба, помнящего восемь пожаров. Набухает, тяжелеет, упрямо держит форму и идёт ко дну. Всё живое вокруг него крепнет и растёт."
+  },
+  {
+    "id": "orchid", "name": "Лепестки кровавой орхидеи", "category": "forage", "alchemy": true,
+    "color": [0.62, 0.12, 0.2], "attrs": ["life", "fog"], "boils": 1, "stench": 0.35, "tier": 1,
+    "prop": "res://assets/models/stupa.glb", "prop_size": 0.24,
+    "hint_type": "запах",
+    "hint_text": "Растёт на том, что умерло. Тонет сразу, красит всё в цвет мяса и пахнет железом. От её пара засыпают без снов, а живое растёт заново — но уже не так."
+  },
+  {
+    "id": "pollen", "name": "Пыльца рога единорога", "category": "forage", "alchemy": true,
+    "color": [0.85, 0.95, 0.8], "attrs": ["life", "solvent"], "boils": 0, "stench": 0.05, "tier": 2,
+    "prop": "res://assets/models/nektar.glb", "prop_size": 0.24,
+    "hint_type": "свет",
+    "hint_text": "Сыплется с рога только тогда, когда единорог врал. В воде светится и промывает всё до чистого — яд, чары, сон. Живое от неё оживает."
+  },
+  {
+    "id": "foot", "name": "Жабья лапка", "category": "forage", "alchemy": true,
+    "color": [0.45, 0.55, 0.32], "attrs": ["form", "fog"], "boils": 1, "stench": 0.3, "tier": 2,
+    "prop": "res://assets/models/shkural.glb", "prop_size": 0.3,
+    "hint_type": "ощупь",
+    "hint_text": "Всё ещё помнит прыжок. В котле подпрыгивает, делает варево почти невесомым, а тело — каким угодно."
+  },
+  {
+    "id": "hair", "name": "Волшебный волос Мага", "category": "forage", "alchemy": true,
+    "color": [0.72, 0.68, 0.55], "attrs": ["fog", "solvent"], "boils": 2, "stench": 0.15, "tier": 3,
+    "prop": "res://assets/models/retorta.glb", "prop_size": 0.3, "prop_rot_x": -90.0,
+    "hint_type": "движение",
+    "hint_text": "Вырван в момент заклинания, поэтому до сих пор держит мысль: шевелится сам и слушается. Чужие чары растворяет, как чернила в воде."
+  },
+  {
+    "id": "venom", "name": "Муравьиный яд", "category": "forage", "alchemy": true,
+    "grindable": false,
+    "color": [0.29, 0.64, 0.15], "attrs": ["solvent", "form"], "boils": 0, "stench": 0.45, "tier": 2,
+    "prop": "res://assets/models/kolba.glb", "prop_size": 0.28,
+    "hint_type": "запах",
+    "hint_text": "Краденый у муравья за его же работу. Ест всё мёртвое: замок, верёвку, камень. Живое меняет до неузнаваемости, но не трогает."
+  },
+
+  { "id": "malt",    "name": "Солод",        "category": "grain",  "alchemy": false, "color": [0.78, 0.6, 0.32], "attrs": [], "boils": 0, "stench": 0.1,  "tier": 1, "hint_type": "цвет",   "hint_text": "Соломенного цвета" },
+  { "id": "hops",    "name": "Хмель",        "category": "herb",   "alchemy": false, "color": [0.6, 0.75, 0.35], "attrs": [], "boils": 0, "stench": 0.2,  "tier": 1, "hint_type": "запах", "hint_text": "Терпко пахнет" },
+  { "id": "yeast",   "name": "Дрожжи",       "category": "living", "alchemy": false, "color": [0.9, 0.85, 0.6],  "attrs": [], "boils": 0, "stench": 0.3,  "tier": 1, "hint_type": "ощупь", "hint_text": "Шевелятся" },
+  { "id": "wheat",   "name": "Мягкое зерно", "category": "grain",  "alchemy": false, "color": [0.85, 0.78, 0.5], "attrs": [], "boils": 0, "stench": 0.1,  "tier": 1, "hint_type": "цвет",  "hint_text": "Бледное, мутное" },
+  { "id": "berries", "name": "Лесные ягоды", "category": "fruit",  "alchemy": false, "color": [0.65, 0.15, 0.3], "attrs": [], "boils": 0, "stench": 0.15, "tier": 2, "hint_type": "цвет",  "hint_text": "Тёмно-красные" },
+  { "id": "honey",   "name": "Тёмный мёд",   "category": "sweet",  "alchemy": false, "color": [0.75, 0.5, 0.15], "attrs": [], "boils": 0, "stench": 0.2,  "tier": 2, "hint_type": "запах", "hint_text": "Сладко-тяжёлый" }
 ]

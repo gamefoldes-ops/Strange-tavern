@@ -1,0 +1,17 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/props/coin_pile.gd" id="1_coin"]
+[ext_resource type="PackedScene" path="res://assets/models/money1.glb" id="2_p1"]
+[ext_resource type="PackedScene" path="res://assets/models/money2.glb" id="3_p2"]
+[ext_resource type="PackedScene" path="res://assets/models/money3.glb" id="4_p3"]
+
+[node name="CoinPile" type="StaticBody3D"]
+script = ExtResource("1_coin")
+
+[node name="Money1" parent="." instance=ExtResource("2_p1")]
+
+[node name="Money2" parent="." instance=ExtResource("3_p2")]
+visible = false
+
+[node name="Money3" parent="." instance=ExtResource("4_p3")]
+visible = false

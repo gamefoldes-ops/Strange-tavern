@@ -1,109 +1,49 @@
 [gd_scene format=3 uid="uid://dixj2gpf1cks0"]
 
-[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="1_main"]
-[ext_resource type="PackedScene" path="res://scenes/beer/beer_kettle.tscn" id="2_kettle"]
-[ext_resource type="PackedScene" path="res://scenes/register.tscn" id="4_register"]
-[ext_resource type="Script" uid="uid://dgl6wl4nm44rg" path="res://scripts/customer_spawner.gd" id="5_spawner"]
-[ext_resource type="Script" uid="uid://3tttjedebar0" path="res://scripts/hud.gd" id="6_hud"]
-[ext_resource type="Script" path="res://scripts/ui/cheat_panel.gd" id="7_cheat"]
-[ext_resource type="PackedScene" path="res://scenes/alchemy/alchemy_table.tscn" id="8_alch"]
-[ext_resource type="PackedScene" path="res://scenes/beer/well.tscn" id="9_well"]
-[ext_resource type="PackedScene" path="res://scenes/beer/malt_sack.tscn" id="10_sack"]
-[ext_resource type="PackedScene" path="res://scenes/beer/beer_barrel.tscn" id="11_barrel"]
-
-[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_sky"]
-
-[sub_resource type="Sky" id="Sky_default"]
-sky_material = SubResource("ProceduralSkyMaterial_sky")
-
-[sub_resource type="Environment" id="Environment_world"]
-background_mode = 2
-sky = SubResource("Sky_default")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ground"]
-albedo_color = Color(0.35, 0.28, 0.2, 1)
-
-[sub_resource type="PlaneMesh" id="PlaneMesh_ground"]
-size = Vector2(20, 20)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_ground"]
-size = Vector3(20, 1, 20)
+[ext_resource type="PackedScene" uid="uid://cf77xegsk7cp5" path="res://scenes/player.tscn" id="1_player"]
+[ext_resource type="PackedScene" path="res://scenes/world.tscn" id="2_world"]
+[ext_resource type="PackedScene" uid="uid://jmhtr8n7n032" path="res://scenes/beer/beer_station.tscn" id="3_beer"]
+[ext_resource type="PackedScene" uid="uid://b0ik8jhfitind" path="res://scenes/alchemy/alchemy_table.tscn" id="4_alch"]
+[ext_resource type="PackedScene" uid="uid://cmrq5tboxqvks" path="res://scenes/tavern/sale_area.tscn" id="5_sale"]
+[ext_resource type="PackedScene" uid="uid://c7y2anlugnl6q" path="res://scenes/tavern/guests.tscn" id="6_guests"]
+[ext_resource type="PackedScene" path="res://scenes/ui/ui_layer.tscn" id="7_ui"]
+[ext_resource type="Script" uid="uid://bhwxw1hhvo7ct" path="res://scripts/story/debt_ending.gd" id="8_debt"]
+[ext_resource type="ArrayMesh" uid="uid://byyb8u8tonplo" path="res://assets/meshes/wall.tres" id="9_85g3d"]
+[ext_resource type="Script" path="res://scripts/tavern/tavern_lights.gd" id="10_lights"]
 
 [node name="Main" type="Node3D" unique_id=1808919388]
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=65865438]
-environment = SubResource("Environment_world")
-
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1622324533]
-transform = Transform3D(0.8253356, 0.39910355, -0.39942145, 0, 0.7073882, 0.7068252, 0.5646425, -0.583368, 0.5838327, 0, 0, 0)
-shadow_enabled = true
-
-[node name="Ground" type="StaticBody3D" parent="." unique_id=1693011965]
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="Ground" unique_id=69619160]
-material_override = SubResource("StandardMaterial3D_ground")
-mesh = SubResource("PlaneMesh_ground")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground" unique_id=935139060]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
-shape = SubResource("BoxShape3D_ground")
-
-[node name="Player" parent="." unique_id=1743245522 instance=ExtResource("1_main")]
+[node name="Player" parent="." unique_id=1743245522 instance=ExtResource("1_player")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+sack_pos = Vector3(0.37, -0.46, -0.42)
+arms_size = 1.51
 
-[node name="BeerKettle" parent="." unique_id=278427700 instance=ExtResource("2_kettle")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.0501614, 0, -3.4602833)
+[node name="World" parent="." unique_id=1525234663 instance=ExtResource("2_world")]
+transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, 0, 0, 0)
 
-[node name="AlchemyTable" parent="." instance=ExtResource("8_alch")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5, 0, -3.5)
+[node name="BeerStation" parent="." unique_id=1361687893 instance=ExtResource("3_beer")]
+transform = Transform3D(0.47, 0, 0, 0, 0.47, 0, 0, 0, 0.47, -1.5955443, -0.6342417, -4.5262995)
 
-[node name="Register" parent="." unique_id=1778937424 instance=ExtResource("4_register")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.5, 0, -5)
+[node name="AlchemyTable" parent="." unique_id=134245788 instance=ExtResource("4_alch")]
+transform = Transform3D(0.7549944, 0, -0.0029170066, 0, 0.75499994, 0, 0.0029170066, 0, 0.7549944, -3.6053607, -1.4271133, -3.4980552)
 
-[node name="Spawner" type="Node3D" parent="." unique_id=1388752637]
-script = ExtResource("5_spawner")
+[node name="SaleArea" parent="." unique_id=642186360 instance=ExtResource("5_sale")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.87154233, 0.12629604, 3.8245602)
 
-[node name="HUD" type="CanvasLayer" parent="." unique_id=756747295]
-script = ExtResource("6_hud")
+[node name="Guests" parent="." unique_id=1245155962 instance=ExtResource("6_guests")]
 
-[node name="CheatPanel" type="CanvasLayer" parent="."]
-script = ExtResource("7_cheat")
+[node name="Lights" type="Node3D" parent="." unique_id=2102141059]
+script = ExtResource("10_lights")
 
-[node name="Well" parent="." instance=ExtResource("9_well")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3, 0, -1.3)
+[node name="UI" parent="." unique_id=1417862760 instance=ExtResource("7_ui")]
 
-[node name="MaltSack_barley" parent="." instance=ExtResource("10_sack")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.7, 0, -1.7)
-beer_style = "lager"
-sack_label = "Ячменный солод"
-grain = Vector3(0.78, 0.6, 0.32)
+[node name="DebtDeadline" type="Node" parent="." unique_id=1637866060]
+script = ExtResource("8_debt")
 
-[node name="MaltSack_ale" parent="." instance=ExtResource("10_sack")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, -2.6)
-beer_style = "dark_ale"
-sack_label = "Хмелевой солод"
-grain = Vector3(0.42, 0.34, 0.18)
+[node name="Wall" type="MeshInstance3D" parent="." unique_id=1476243086]
+transform = Transform3D(-1.6085791e-07, -3.68, 0, 3.68, -1.6085791e-07, 0, 0, 0, 3.68, 0.6266171, 0, -9.785)
+mesh = ExtResource("9_85g3d")
 
-[node name="MaltSack_honey" parent="." instance=ExtResource("10_sack")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.3, 0, -2.5)
-beer_style = "honey_brew"
-sack_label = "Медовый солод"
-grain = Vector3(0.85, 0.6, 0.2)
-
-[node name="MaltSack_wheat" parent="." instance=ExtResource("10_sack")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9, 0, -1.6)
-beer_style = "wheat_beer"
-sack_label = "Пшеничный солод"
-grain = Vector3(0.85, 0.78, 0.5)
-
-[node name="BeerBarrel1" parent="." instance=ExtResource("11_barrel")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.0, 0, -8.0)
-model_yaw = -90.0
-
-[node name="BeerBarrel2" parent="." instance=ExtResource("11_barrel")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0, -8.0)
-model_yaw = -90.0
-
-[node name="BeerBarrel3" parent="." instance=ExtResource("11_barrel")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4, 0, -8.0)
-model_yaw = -90.0
+[node name="Wall2" type="MeshInstance3D" parent="." unique_id=631256945]
+transform = Transform3D(6.9835546e-15, 1.5976512e-07, 3.655, 3.655, -1.5976512e-07, 5.925178e-22, 1.5976512e-07, 3.655, -1.5976512e-07, 4.271617, 0, -6.105)
+mesh = ExtResource("9_85g3d")

@@ -1,0 +1,81 @@
+{
+  "_source": "GNOMEBREW_Game_Design_Подозрения.docx (Downloads), v1.0 — starting balance, tune freely",
+
+  "tiers": [
+    { "from": 0,   "name": "Спокойно" },
+    { "from": 20,  "name": "Слухи" },
+    { "from": 40,  "name": "Доносы" },
+    { "from": 60,  "name": "Обыск" },
+    { "from": 80,  "name": "Наблюдение" },
+    { "from": 100, "name": "Срочный обыск" }
+  ],
+
+  "events": {
+    "saw_potion":      15,
+    "saw_butterfly":   10,
+    "saw_elf_sale":    35,
+    "heard_talk":      10,
+    "broke_flask":     15,
+    "ignored_for_elf":  5,
+    "saw_incubator":   30,
+    "bribe_honest":    40,
+    "lied":            25,
+    "evidence_found":  50,
+    "great_service":   -3,
+    "good_beer":       -2,
+    "free_beer":       -5,
+    "alibi":          -15,
+    "check_passed":   -10,
+    "search_passed":  -25,
+    "flask_warning":    5,
+    "quiet_day":      -10
+  },
+
+  "event_sense": {
+    "heard_talk": "hear",
+    "broke_flask": "hear",
+    "stench": "hear"
+  },
+
+  "witness_types": {
+    "worker":     { "name": "Работяга",                   "notice": 0.35, "weight": 0.75 },
+    "gossip":     { "name": "Сплетник",                   "notice": 0.9,  "weight": 1.25, "spreads": true },
+    "undercover": { "name": "Полицейский под прикрытием", "notice": 1.0,  "weight": 1.5,  "reports": true, "watches": true },
+    "mafioso":    { "name": "Мафиози",                    "notice": 0.8,  "weight": 0.0 },
+    "drunk":      { "name": "Пьяница",                    "notice": 0.5,  "weight": 0.5,  "forget_seconds": 30.0 },
+    "citizen":    { "name": "Законопослушный гражданин",  "notice": 0.75, "weight": 1.25, "reports": true }
+  },
+
+  "view_distance": 9.0,
+  "view_angle_deg": 120.0,
+  "hear_distance": 4.5,
+  "eye_height": 1.5,
+  "extra_witness_share": 0.25,
+  "alarm_from": 15,
+  "gossip_delay": 2.0,
+  "gossip_radius": 7.0,
+  "gossip_share": 0.5,
+  "indicator_seconds": 3.0,
+  "great_service_patience": 0.5,
+
+  "police": {
+    "_note": "a rising meter earns a visit; the tier decides how far the guard goes",
+    "visit_from": 40,
+    "search_from": 60,
+    "watch_from": 80,
+    "cooldown_seconds": 45,
+    "watch_repeat_seconds": 25,
+    "urgent_repeat_seconds": 15,
+    "repeat_limit": 2,
+    "line_seconds": 3.0
+  },
+
+  "alibi_seconds": 120,
+
+  "potion_pressure": {
+    "_note": "a steady potion trade, not a single sale, is what starts the rumors",
+    "window_seconds": 300,
+    "sales": 3,
+    "suspicion": 8
+  }
+}

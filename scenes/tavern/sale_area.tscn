@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://cmrq5tboxqvks"]
+
+[ext_resource type="Script" uid="uid://bmpp7pw0osm52" path="res://scripts/register.gd" id="1_reg"]
+[ext_resource type="Script" uid="uid://dgttynyh0vbju" path="res://scripts/beer/keg_rack.gd" id="2_rack"]
+[ext_resource type="ArrayMesh" uid="uid://c33jne2r1dgec" path="res://assets/meshes/stoika.tres" id="3_cuhix"]
+[ext_resource type="PackedScene" path="res://scenes/tavern/auction_board.tscn" id="4_board"]
+[ext_resource type="PackedScene" uid="uid://dyf8kansxhifc" path="res://assets/models/barnaiastoka.glb" id="5_stoika"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_reg"]
+size = Vector3(3.5164063, 0.7561035, 0.75009763)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_shelf"]
+albedo_color = Color(0.3, 0.2, 0.12, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_shelf"]
+material = SubResource("StandardMaterial3D_shelf")
+size = Vector3(0.5598389, 0.06, 0.816333)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w2s06"]
+size = Vector3(0.67285156, 0.71539307, 0.5439453)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ifeun"]
+size = Vector3(1.0913124, 0.9509926, 0.21668112)
+
+[node name="SaleArea" type="Node3D" unique_id=1371301459]
+
+[node name="Register" type="StaticBody3D" parent="." unique_id=408124343]
+transform = Transform3D(0.575, 0, 0, 0, 0.575, 0, 0, 0, 0.575, -1.5, 0, -5.9296346)
+script = ExtResource("1_reg")
+
+[node name="Counter" parent="Register" unique_id=2007391476 instance=ExtResource("5_stoika")]
+transform = Transform3D(-0.33, 0, 4.9828618e-08, 0, 0.33, 0, -4.9828618e-08, 0, -0.33, 2.293694, 0.34750068, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Register" unique_id=39755573]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.558203, 0.39599666, 0.024951935)
+shape = SubResource("BoxShape3D_reg")
+
+[node name="MugShelf" type="Node3D" parent="Register" unique_id=1227078451]
+transform = Transform3D(-3.3448718e-08, 0, 0.7652174, 0, 1.2, 0, -1.052174, 0, -4.5991982e-08, -0.6685395, 1.0775113, -0.08898544)
+
+[node name="Plank" type="MeshInstance3D" parent="Register/MugShelf" unique_id=1531196993]
+transform = Transform3D(1, 0, -1.7408297e-13, 0, 1, 0, 1.7763568e-14, 0, 1, -0.13188744, -0.29350924, 0.2081666)
+mesh = SubResource("BoxMesh_shelf")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="Register" unique_id=2066138165]
+transform = Transform3D(0.8132732, 0, 0.58188194, 0, 1, 0, -0.58188194, 0, 0.8132732, 1.8990803, 0.37985286, -0.35007572)
+shape = SubResource("BoxShape3D_w2s06")
+
+[node name="KegRack" type="StaticBody3D" parent="." unique_id=1029874252]
+transform = Transform3D(1.53, 0, 0, 0, 1.53, 0, 0, 0, 1.53, -1.5, 0, -6.8031683)
+script = ExtResource("2_rack")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="KegRack" unique_id=2096967046]
+transform = Transform3D(-4.4585615e-09, 0, -0.081, 0, 0.207, 0, 0.102, 0, -3.5406225e-09, -0.24719024, 0.471669, -0.11461067)
+mesh = ExtResource("3_cuhix")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="KegRack" unique_id=1534641683]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.10795128, 0.47776225, -0.12038946)
+shape = SubResource("BoxShape3D_ifeun")
+
+[node name="AuctionBoard" parent="." unique_id=884213907 instance=ExtResource("4_board")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.7019508, -0.57470655, -5.56614)

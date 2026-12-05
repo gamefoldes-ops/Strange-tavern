@@ -25,8 +25,8 @@ func _ready() -> void:
 	var unknown := BrewLogic.brew(["water", "berries", "ashcap"], 0.8, 0.8)
 	checks += 1; fails += _expect(unknown.product_id == "slop" and not unknown.matched, "unknown combo -> slop")
 
-	var stench: float = BrewLogic.combo_stench(["water", "dreamroot", "honey"])
-	checks += 1; fails += _expect(stench > 0.2 and stench < 0.4, "potion combo stench ~0.27")
+	var stench: float = BrewLogic.combo_stench(["orchid", "venom"])
+	checks += 1; fails += _expect(stench > 0.35 and stench < 0.5, "bench stench from orchid+venom ~0.4")
 
 	# integration: boot the real scene, spawn via spawner (auto-arrival is off)
 	var main: Node = load("res://scenes/main.tscn").instantiate()

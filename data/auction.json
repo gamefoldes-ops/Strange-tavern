@@ -1,0 +1,20 @@
+{
+  "seconds_per_lot": 12.0,
+  "bid_step": 2,
+  "jump_step": 5,
+  "rival_delay_min": 0.9,
+  "rival_delay_max": 1.8,
+  "rivals": [
+    { "name": "Купец Брэм",    "cap_min": 1.4, "cap_max": 2.2, "temper": 0.55 },
+    { "name": "Старуха Хильда", "cap_min": 1.2, "cap_max": 1.8, "temper": 0.25 },
+    { "name": "Пивовар Йорн",   "cap_min": 1.8, "cap_max": 2.8, "temper": 0.8 }
+  ],
+  "lots": [
+    { "name": "Пшеничный солод", "item": "wheat",    "qty": 3, "base": 5 },
+    { "name": "Хмелевой солод",  "item": "hops",     "qty": 2, "base": 7 },
+    { "name": "Ячменный солод",  "item": "malt",     "qty": 3, "base": 4 },
+    { "name": "Мёд",             "item": "honey",    "qty": 1, "base": 9 },
+    { "name": "Дрожжи",          "item": "yeast",    "qty": 2, "base": 6 },
+    { "name": "Дрова",           "item": "firewood", "qty": 4, "base": 3 }
+  ]
+}
