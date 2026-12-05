@@ -642,11 +642,7 @@ func key_action(keycode: int) -> bool:
 			_drain()
 			return true
 		KEY_U:
-			if _tune_on:
-				tune_end(true)
-			else:
-				tune_begin()
-			return true
+			return false   # debug tuner off in release
 	return false
 
 

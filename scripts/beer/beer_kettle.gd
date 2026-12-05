@@ -700,14 +700,7 @@ var _foam_mat: StandardMaterial3D
 
 
 func key_action(k: int) -> bool:
-	if k != KEY_U:
-		return false
-	if _tune_on:
-		tune_end(true)
-	else:
-		tune_begin()
-	get_viewport().set_input_as_handled()
-	return true
+	return false   # debug tuner off in release
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -1311,10 +1304,11 @@ func _fit_ladle() -> void:
 		var longest: float = maxf(bb.size.x, maxf(bb.size.y, bb.size.z))
 		if longest > 0.001:
 			_ladle.scale *= plen / longest
-		# scoop down, handle up at 18° off vertical (checked against the raw model:
-		# at +90 the scoop lands on TOP and hangs over the rim). The x offset is
+		# scoop down, handle up at 18° off vertical; the extra half-turn about z
+		# swaps the ends so the BOWL is the lowest point — otherwise the scoop
+		# rides above the rim and the paddle stirs the air. The x offset is
 		# the orbit radius: the pivot's Y-turn walks the scoop around the pot.
-		_ladle.rotation = Vector3(deg_to_rad(-72.0), 0.0, 0.0)
+		_ladle.rotation = Vector3(deg_to_rad(-72.0), 0.0, PI)
 		_ladle.position = Vector3(_bore_r * 0.5, 0.0, 0.0)
 		bb = _aabb_of(_ladle)
 		# hang the lowest point 5 cm under the pivot plane, whatever the model's

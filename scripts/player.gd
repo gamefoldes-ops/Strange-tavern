@@ -1173,12 +1173,9 @@ func _set_captured(captured: bool) -> void:
 
 
 func _unhandled_input(event: InputEvent) -> void:
-	if event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_F2:
-		toggle_fly()
-		get_viewport().set_input_as_handled()
-		return
-	if event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_F3:
-		_toggle_tune()
+	# debug keys are off in the release build: swallow F2 (fly) and F3 (pose tune)
+	if event is InputEventKey and event.pressed and not event.echo \
+			and (event.keycode == KEY_F2 or event.keycode == KEY_F3):
 		get_viewport().set_input_as_handled()
 		return
 	if _tune_on and event is InputEventKey and event.pressed and not event.echo:

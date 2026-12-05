@@ -275,14 +275,7 @@ func _save_tune() -> void:
 
 
 func key_action(k: int) -> bool:
-	if k != KEY_R:
-		return false
-	if _tune_on:
-		tune_end(true)
-	else:
-		tune_begin()
-	get_viewport().set_input_as_handled()
-	return true
+	return false   # debug tuner off in release
 
 
 func _unhandled_input(event: InputEvent) -> void:

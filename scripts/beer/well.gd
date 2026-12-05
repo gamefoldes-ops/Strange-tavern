@@ -624,14 +624,7 @@ var well_water_h := 0.015
 
 
 func key_action(k: int) -> bool:
-	if k != KEY_H:
-		return false
-	if _tune_on:
-		tune_end(true)
-	else:
-		tune_begin()
-	get_viewport().set_input_as_handled()
-	return true
+	return false   # debug tuner off in release
 
 
 func _unhandled_input(event: InputEvent) -> void:

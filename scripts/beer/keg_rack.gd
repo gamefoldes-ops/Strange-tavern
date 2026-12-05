@@ -301,14 +301,7 @@ func get_prompt() -> String:
 ## R/F/H/T to the aimed thing); the movement keys afterwards come straight here,
 ## so looking away does not cut the mode short.
 func key_action(k: int) -> bool:
-	if k != KEY_T:
-		return false
-	if _tune_on:
-		tune_end(true)
-	else:
-		tune_begin()
-	get_viewport().set_input_as_handled()
-	return true
+	return false   # debug tuner off in release
 
 
 func _unhandled_input(event: InputEvent) -> void:
