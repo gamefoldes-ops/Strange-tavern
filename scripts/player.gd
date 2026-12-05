@@ -816,7 +816,11 @@ func _authored_prop_model(id: String) -> Node3D:
 					break
 		if src == null:
 			continue
-		return src.duplicate() as Node3D
+		var copy := src.duplicate() as Node3D
+		# an empty pile hides its model; the handful in the hand is still real
+		if copy != null:
+			copy.visible = true
+		return copy
 	return null
 
 
@@ -1306,6 +1310,12 @@ func _put_down() -> void:
 		return
 	var d := Dropped.drop(lvl, kind, style, quality, at, text, GameState.carry_amount,
 		GameState.carry_ground)
+	if d != null:
+		# nowhere free at all (a corner): the prop lands under our feet, and its
+		# collider would shove the capsule through the wall — leave it on a layer
+		# the player does not collide with; E (a ray) still finds it
+		if Vector2(at.x - global_position.x, at.z - global_position.z).length() < 0.35:
+			d.collision_layer = 2
 	if d != null and kind == "keg":
 		# the cask keeps the way it was rolled: lying across your path, not stood
 		# up on its chime by the random yaw every other drop gets
@@ -1318,8 +1328,13 @@ func _put_down() -> void:
 ## until the prop's OWN footprint fits beside the furniture — a bucket dropped
 ## while facing the well used to end up inside its stone, invisible and out of
 ## reach — then set down on the floor found under that spot, not a guessed height.
+## A wall right under the crosshair blocks every step ahead, so the sides and
+## then the back are tried too: putting the prop into the player's own capsule
+## made the physics push him through the wall and off the map.
 func _drop_point(kind: String) -> Vector3:
 	var fwd := -global_transform.basis.z
+	fwd.y = 0.0
+	fwd = fwd.normalized()
 	var space := get_world_3d().direct_space_state
 	var base := global_position
 	var half := clampf(0.5 * float(Dropped.SIZES.get(kind, 0.3)) + 0.08, 0.15, 0.36)
@@ -1327,25 +1342,31 @@ func _drop_point(kind: String) -> Vector3:
 	foot.size = Vector3(half * 2.0, 0.32, half * 2.0)
 	var spot := base
 	var floor_y := base.y   # the capsule's feet sit ON the root: its y is the floor
-	for dist in [0.7, 0.52, 0.36, 0.22, 0.0]:
-		var cand := Vector3(base.x + fwd.x * dist, 0.0, base.z + fwd.z * dist)
-		var y := base.y
-		var down := PhysicsRayQueryParameters3D.create(
-			cand + Vector3(0.0, base.y + 0.4, 0.0), cand + Vector3(0.0, base.y - 2.0, 0.0))
-		down.exclude = [get_rid()]
-		var f := space.intersect_ray(down)
-		if not f.is_empty():
-			y = float(f["position"].y)
-		spot = cand
-		floor_y = y
-		var probe := PhysicsShapeQueryParameters3D.new()
-		probe.shape = foot
-		probe.transform = Transform3D(Basis.IDENTITY,
-			Vector3(cand.x, y + 0.05 + foot.size.y * 0.5, cand.z))
-		probe.exclude = [get_rid()]
-		probe.collide_with_bodies = true
-		probe.collide_with_areas = false
-		if space.intersect_shape(probe, 1).is_empty():
+	var dirs := [fwd, Vector3(-fwd.z, 0.0, fwd.x), Vector3(fwd.z, 0.0, -fwd.x), -fwd]
+	var found := false
+	for dist in [0.7, 0.52, 0.36, 0.22]:
+		for dir in dirs:
+			var cand: Vector3 = base + dir * dist
+			var y := base.y
+			var down := PhysicsRayQueryParameters3D.create(
+				cand + Vector3(0.0, base.y + 0.4, 0.0), cand + Vector3(0.0, base.y - 2.0, 0.0))
+			down.exclude = [get_rid()]
+			var f := space.intersect_ray(down)
+			if not f.is_empty():
+				y = float(f["position"].y)
+			spot = cand
+			floor_y = y
+			var probe := PhysicsShapeQueryParameters3D.new()
+			probe.shape = foot
+			probe.transform = Transform3D(Basis.IDENTITY,
+				Vector3(cand.x, y + 0.05 + foot.size.y * 0.5, cand.z))
+			probe.exclude = [get_rid()]
+			probe.collide_with_bodies = true
+			probe.collide_with_areas = false
+			if space.intersect_shape(probe, 1).is_empty():
+				found = true
+				break
+		if found:
 			break
 	return Vector3(spot.x, floor_y + 0.01, spot.z)
 
@@ -1679,7 +1700,7 @@ func _tune_name(t: String) -> String:
 			return "левая рука (%s)" % _state_label(_hand_state())
 		"hand_r":
 			return "правая рука (%s)" % _state_label(_hand_state())
-	return "предмет (%s)" % t
+	return "предмет: %s" % _state_label(t)
 
 
 ## How a carry state reads in the tuner: what the hands are holding.
@@ -1699,6 +1720,8 @@ func _state_label(state: String) -> String:
 			return "дрова"
 		"ladle":
 			return "черпак"
+		"rod":
+			return "удочка"
 		"yeast":
 			return "дрожжи"
 		"mug":

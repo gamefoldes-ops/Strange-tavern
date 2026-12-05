@@ -21,6 +21,9 @@ extends Interactable
 ## be sealed before a check.
 @export var lockable := false
 @export var lock_key := KEY_F
+## An entrance door hangs a bell: opening it rings "door_bell" on top of the
+## creak. Normal interior doors leave this off.
+@export var bell := false
 
 var _open := false
 var _locked := false
@@ -54,6 +57,9 @@ func interact(_player: Node) -> void:
 		GameState.say("Заперто — отопри (F).")
 		return
 	_open = not _open
+	Sfx.play("door", global_position)
+	if bell:
+		Sfx.play("door_bell", global_position)
 	var target := _yaw0
 	if _open:
 		target += deg_to_rad(open_angle_deg) * (1.0 if hinge_side == 0 else -1.0)

@@ -46,6 +46,14 @@ func _ready() -> void:
 	# pile from the bag (E with this ingredient framed in the corner inventory).
 	_left = 0
 	_build()
+	_show_pile()
+
+
+## An empty container does not draw its ingredient: the bench showed a full
+## mortar and sack with nothing in stock (the authored model stayed visible).
+func _show_pile() -> void:
+	if _model != null:
+		_model.visible = _left > 0
 
 
 func _info() -> Dictionary:
@@ -157,6 +165,7 @@ func _take() -> void:
 	_cooldown = GameData.al("prop_cooldown", 0.35)
 	var nm := str(_info().get("name", ingredient_id))
 	if not _anim_enabled:
+		_show_pile()
 		GameState.set_carry("ing", ingredient_id)
 		GameState.say("В руках: %s. Неси к котлу (E)." % nm)
 		return
@@ -167,6 +176,7 @@ func _take() -> void:
 	up.tween_property(_model, "position:y", 0.0, GameData.al("lift_seconds", 0.55) * 0.5)
 	up.parallel().tween_property(_model, "rotation:y", 0.0, GameData.al("lift_seconds", 0.55) * 0.5)
 	up.tween_callback(func() -> void:
+		_show_pile()
 		GameState.set_busy(false)
 		GameState.set_carry("ing", ingredient_id)
 		GameState.say("В руках: %s. Неси к котлу (E)." % nm))
@@ -184,6 +194,7 @@ func _place() -> void:
 		return
 	_left += 1
 	_cooldown = GameData.al("prop_cooldown", 0.35)
+	_show_pile()
 	GameState.say("Положил на кучку: %s. Теперь %d."
 		% [str(_info().get("name", ingredient_id)), _left])
 	_hop()
@@ -195,6 +206,7 @@ func add_supply(n: int) -> void:
 	if n <= 0:
 		return
 	_left += n
+	_show_pile()
 	_hop()
 
 
@@ -217,6 +229,7 @@ func supply_where() -> String:
 ## Cheat / test hook: refill the container.
 func refill() -> void:
 	_left = stock if stock > 0 else int(GameData.al("prop_stock", 9.0))
+	_show_pile()
 
 
 func take_left() -> int:

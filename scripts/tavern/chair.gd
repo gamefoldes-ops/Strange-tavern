@@ -11,6 +11,9 @@ var table: Node3D
 var occupant: Node = null
 var top_y := 0.45          # world height of the seat plank
 var facing := Vector3(0, 0, 1)  # which way the sitter looks (toward the table)
+var pair_centre := Vector3.INF  # plank this stool actually stands at (his layout
+                                # does not always parent a stool to its own table)
+var pair_top := 0.0
 
 
 func _ready() -> void:
@@ -71,22 +74,32 @@ func release(who: Node) -> void:
 func mug_spot() -> Vector3:
 	var dir := facing
 	if table != null:
-		var to_table := table.global_position - global_position
+		var to_table := _table_centre() - global_position
 		to_table.y = 0.0
 		if to_table.length() > 0.05:
 			dir = to_table.normalized()
 	var ty := top_y + 0.28
 	if table != null:
-		ty = float(table.top_y)
+		ty = pair_top if pair_centre != Vector3.INF else float(table.top_y)
 	var flat := Vector3(global_position.x, 0.0, global_position.z)
 	return flat + dir * _reach() + Vector3(0, ty + 0.02, 0)
+
+
+func _table_centre() -> Vector3:
+	if pair_centre != Vector3.INF:
+		return pair_centre
+	if table == null:
+		return global_position
+	if table.has_method("center_point"):
+		return table.center_point()
+	return table.global_position
 
 
 func _reach() -> float:
 	if table == null:
 		return 0.3
-	var d := Vector2(table.global_position.x - global_position.x,
-		table.global_position.z - global_position.z).length()
+	var tc := _table_centre()
+	var d := Vector2(tc.x - global_position.x, tc.z - global_position.z).length()
 	return clampf(d * 0.45, 0.18, 0.7)
 
 

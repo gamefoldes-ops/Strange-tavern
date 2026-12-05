@@ -1,10 +1,10 @@
 [
-  { "id": "bruno",  "name": "Бруно-шахтёр",   "color": [0.75, 0.3, 0.25], "wants": "beer", "line": "Кружку настоящего, не вашу бурду!", "pay": 5,  "patience": 45, "witness": "worker", "potion_chance": 0.2, "model": "gnom3", "regular": true, "fav_style": "lager" },
-  { "id": "greta",  "name": "Грета",          "color": [0.3, 0.55, 0.4],  "wants": "beer", "line": "Пивка налей, зачем мучить.",      "pay": 5,  "patience": 40, "witness": "gossip", "model": "gnom4", "regular": true, "fav_style": "wheat_beer" },
-  { "id": "thor",   "name": "Тор каменщик",   "color": [0.5, 0.45, 0.6],  "wants": "beer", "line": "Тёмного. И побыстрей, стена ждёт.",  "pay": 6,  "patience": 35, "witness": "worker", "potion_chance": 0.2, "model": "gnom6" },
-  { "id": "old_mila", "name": "Мила",         "color": [0.7, 0.6, 0.35],  "wants": "beer", "line": "Вечер, кружка, тишина — красота.",   "pay": 5,  "patience": 50, "witness": "citizen", "model": "gnom3", "regular": true, "fav_style": "dark_ale" },
-  { "id": "captain", "name": "Капитан стражи", "color": [0.85, 0.8, 0.5], "wants": "beer", "line": "Медовухи. И чтобы никто не видел.", "pay": 12, "patience": 30, "witness": "undercover", "model": "police" },
-  { "id": "elf_merchant",    "name": "Эльф-купец",                   "race": "elf", "color": [0.55, 0.7, 0.85], "wants": "potion", "patience": 60 },
-  { "id": "elf_silver_leaf", "name": "Слуга дома Серебряного Листа", "race": "elf", "color": [0.82, 0.84, 0.92], "wants": "potion", "patience": 55 },
-  { "id": "elf_herbalist",   "name": "Эльфийка-травница",            "race": "elf", "color": [0.45, 0.75, 0.55], "wants": "potion", "patience": 50 }
+  { "id": "bruno",  "name": "Бруно-шахтёр",   "color": [0.75, 0.3, 0.25], "wants": "beer", "line": "Кружку настоящего, не вашу бурду!", "pay": 5,  "patience": 75, "witness": "worker", "potion_chance": 0.2, "model": "gnom3", "regular": true, "fav_style": "lager" },
+  { "id": "greta",  "name": "Грета",          "color": [0.3, 0.55, 0.4],  "wants": "beer", "line": "Пивка налей, зачем мучить.",      "pay": 5,  "patience": 70, "witness": "gossip", "model": "gnom4", "regular": true, "fav_style": "wheat_beer" },
+  { "id": "thor",   "name": "Тор каменщик",   "color": [0.5, 0.45, 0.6],  "wants": "beer", "line": "Тёмного. И побыстрей, стена ждёт.",  "pay": 6,  "patience": 60, "witness": "worker", "potion_chance": 0.2, "model": "gnom6" },
+  { "id": "old_mila", "name": "Мила",         "color": [0.7, 0.6, 0.35],  "wants": "beer", "line": "Вечер, кружка, тишина — красота.",   "pay": 5,  "patience": 85, "witness": "citizen", "model": "gnom3", "regular": true, "fav_style": "dark_ale" },
+  { "id": "captain", "name": "Капитан стражи", "color": [0.85, 0.8, 0.5], "wants": "beer", "line": "Медовухи. И чтобы никто не видел.", "pay": 12, "patience": 50, "witness": "undercover", "model": "police" },
+  { "id": "elf_merchant",    "name": "Эльф-купец",                   "race": "elf", "color": [0.55, 0.7, 0.85], "wants": "potion", "patience": 90 },
+  { "id": "elf_silver_leaf", "name": "Слуга дома Серебряного Листа", "race": "elf", "color": [0.6, 0.64, 0.76], "wants": "potion", "patience": 85 },
+  { "id": "elf_herbalist",   "name": "Эльфийка-травница",            "race": "elf", "color": [0.45, 0.75, 0.55], "wants": "potion", "patience": 80 }
 ]

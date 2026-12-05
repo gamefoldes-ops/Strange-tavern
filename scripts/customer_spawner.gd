@@ -30,6 +30,7 @@ var _next_no := 0
 func _ready() -> void:
 	add_to_group("spawner")
 	_anchor_queue()
+	_anchor_door()
 	var watch: Node = preload("res://scripts/tavern/police_watch.gd").new()
 	watch.name = "PoliceWatch"
 	watch.door = door
@@ -58,6 +59,21 @@ func _find_register() -> Node3D:
 		if n is Node3D and n.name == "Register":
 			return n as Node3D
 	return null
+
+
+## Where guests walk in and out is the tavern's own entrance, not a guessed
+## corner: the door leaf hangs on its hinge, so the doorway is the middle of its
+## measured envelope. The authored `door` export stays as the fallback for
+## single-scene tests without a level door.
+func _anchor_door() -> void:
+	var level := get_tree().current_scene
+	if level == null:
+		return
+	var d := level.find_child("DoorMain", true, false) as Node3D
+	if d == null:
+		return
+	var c := PropFit.aabb_of(d).get_center()
+	door = Vector3(c.x, 0.0, c.z)
 
 
 func _schedule(after: float) -> void:
@@ -136,6 +152,7 @@ func _spawn(client: Dictionary, potion: bool, announce := false) -> bool:
 	cust.setup(client, slot, door, potion)
 	cust.set_queue_no(_next_no)
 	_next_no += 1
+	Sfx.play("door_bell", door)
 	return true
 
 

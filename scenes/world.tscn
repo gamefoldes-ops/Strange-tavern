@@ -12,6 +12,7 @@ sky_material = SubResource("ProceduralSkyMaterial_sky")
 [sub_resource type="Environment" id="Environment_world"]
 background_mode = 2
 sky = SubResource("Sky_default")
+ambient_light_source = 1
 
 [node name="World" type="Node3D"]
 
@@ -20,6 +21,7 @@ environment = SubResource("Environment_world")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
 transform = Transform3D(0.8253356, 0.39910355, -0.39942145, 0, 0.7073882, 0.7068252, 0.5646425, -0.583368, 0.5838327, 0, 0, 0)
+visible = false
 shadow_enabled = true
 
 [node name="Map" parent="." instance=ExtResource("1_map")]

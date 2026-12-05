@@ -258,6 +258,9 @@ func show_hint(on: bool) -> void:
 func card(texture_path: String, text: String, hold: float, width := 520.0) -> void:
 	if skipped:
 		return
+	# cards roll on black: the fader was drawn after this box, so a card left
+	# behind it was simply invisible — «Конец» and the credits never showed
+	_card_box.move_to_front()
 	var node: Control
 	if texture_path != "":
 		var tr := TextureRect.new()

@@ -24,6 +24,7 @@ var go_to_menu := true    # tests stay in the level
 var cs: CutsceneLayer
 
 var _cam: Camera3D
+var _cam_home := Transform3D()   # where the head was before the club
 var _actors: Array = []
 var _boss
 var _thugs: Array = []
@@ -437,8 +438,11 @@ func _steps(secs: float) -> void:
 	var n := int(secs / 0.38)
 	for i in n:
 		tw.tween_callback(func() -> void:
-			if _boss != null and is_instance_valid(_boss):
-				Stage.sfx(self, "step_stone", _boss.global_position))
+			# every gnome on the move gets his own steps: only the boss had them,
+			# so the two thugs glided in silently
+			for a in [_boss] + _thugs:
+				if a != null and is_instance_valid(a):
+					Stage.sfx(self, "step_stone", (a as Node3D).global_position))
 		tw.tween_interval(0.38)
 
 
@@ -447,7 +451,8 @@ func _hit(strength: float) -> void:
 	Stage.sfx(self, "dump", _cam.global_position)
 	Stage.sfx(self, "tool_down", _cam.global_position)
 	cs.flash_red(0.55 * strength, 0.22, 1.2)
-	var home := _cam.global_transform
+	_cam_home = _cam.global_transform
+	var home := _cam_home
 	var low := home.origin + Vector3(0.0, -0.45 * strength, 0.0)
 	var tw := cs.tween()
 	tw.tween_method(func(k: float) -> void:
@@ -461,13 +466,31 @@ func _hit(strength: float) -> void:
 	tw.tween_callback(_daze)
 
 
-## The dazed sway after the blow.
+## The head comes back up from the club's tilt, then wobbles gently: leaving the
+## camera rolled 24° and sunk half a metre made the whole rest of the ending —
+## the boss's line and the credits — play sideways.
 func _daze() -> void:
 	if cs == null or cs.skipped or not is_instance_valid(_cam):
 		return
-	var sway := cs.tween().set_loops(6)
-	sway.tween_property(_cam, "rotation:z", 0.06, 0.7).set_trans(Tween.TRANS_SINE).as_relative()
-	sway.tween_property(_cam, "rotation:z", -0.06, 0.7).set_trans(Tween.TRANS_SINE).as_relative()
+	var from := _cam.global_transform
+	var up := cs.tween()
+	up.tween_method(func(k: float) -> void:
+		if not is_instance_valid(_cam):
+			return
+		var t := from
+		t.origin = from.origin.lerp(_cam_home.origin, k)
+		t.basis = from.basis.slerp(_cam_home.basis, k).orthonormalized()
+		_cam.global_transform = t, 0.0, 1.0, 1.8).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+	up.tween_callback(_sway)
+
+
+## The dazed sway: a small roll around the now-upright view.
+func _sway() -> void:
+	if cs == null or cs.skipped or not is_instance_valid(_cam):
+		return
+	var sway := cs.tween().set_loops(4)
+	sway.tween_property(_cam, "rotation:z", 0.05, 0.7).set_trans(Tween.TRANS_SINE).as_relative()
+	sway.tween_property(_cam, "rotation:z", -0.05, 0.7).set_trans(Tween.TRANS_SINE).as_relative()
 
 
 ## «Шум в ушах»: the room heard through cotton — a low-pass on the sound and

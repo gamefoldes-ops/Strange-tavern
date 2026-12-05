@@ -101,6 +101,7 @@ func _play() -> void:
 	# the hero's pile slides across to the boss: the last ~100 pints are gone
 	for g in _gang:
 		g.laugh(3)
+		Stage.sfx(self, "chair", g.global_position)
 	Stage.sfx(self, "take_dry", _hero_pile.global_position)
 	var rake := cs.tween()
 	rake.tween_property(_hero_pile, "global_position", _boss_pile.global_position + Vector3(0.12, 0.0, 0.05), 1.1) \
@@ -108,6 +109,7 @@ func _play() -> void:
 	await cs.wait(1.4)
 	if cs.skipped: return
 	_boss.laugh(2)
+	Stage.sfx(self, "chair", _boss.global_position)
 	await cs.wait(0.9)
 	if cs.skipped: return
 
@@ -116,6 +118,7 @@ func _play() -> void:
 	_shot(c + Vector3(0.45, 1.0, -0.15), hero_head)
 	_move(c + Vector3(0.3, 1.0, -0.03), 5.0)
 	_hero.sob(4)
+	Stage.sfx(self, "chair", _hero.global_position)
 	await cs.wait(0.6)
 	await cs.say_entry(line("plea"))
 	if cs.skipped: return
@@ -286,7 +289,8 @@ func _build_hall() -> void:
 	add_child(_hall)
 	var c := TABLE_AT
 	Stage.ground(_hall, c + Vector3(0.0, -0.005, 0.0), 9.0, Color(0.16, 0.11, 0.07))
-	var table := Stage.prop(_hall, "res://assets/models/stol.glb", c, 0.62)
+	# the plank ends well short of the stools: knees under it, bodies clear of it
+	var table := Stage.table(_hall, "res://assets/models/stol.glb", c, 1.0, 0.62)
 	var top := Stage.top_of(table)
 	var seats := {
 		"hero": Vector3(0.0, 0.0, 0.8), "boss": Vector3(0.0, 0.0, -0.8),

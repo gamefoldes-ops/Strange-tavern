@@ -194,7 +194,11 @@ func _authored_pile_model() -> Node3D:
 		var src := (p as Node).get_node_or_null("Model") as Node3D
 		if src == null:
 			continue
-		return src.duplicate() as Node3D
+		var copy := src.duplicate() as Node3D
+		# an empty pile hides its model; the handful in the world is still real
+		if copy != null:
+			copy.visible = true
+		return copy
 	return null
 
 

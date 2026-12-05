@@ -250,6 +250,8 @@ func _physics_process(delta: float) -> void:
 			pass  # the tween drives this phase
 		State.LEAVE:
 			if _walk_to(_leave_to, WALK_SPEED, delta):
+				Sfx.play("door", _leave_to)
+				Sfx.play("door_bell", _leave_to)
 				queue_free()
 	if _gnome != null:
 		_gnome.set_walking(_walking and not is_seated())
@@ -511,6 +513,11 @@ func _sit_down() -> void:
 	state = State.SIT
 	_state_t = GameData.tv("savor_seconds", 1.4) / _police_haste()
 	_release_walk_pose()
+	# the walk stops within 15 cm of the chair; seating him from there left the
+	# gnome perched on the edge/back of the stool, so he lands on its middle
+	if chair != null:
+		global_position = Vector3(chair.global_position.x, global_position.y,
+			chair.global_position.z)
 	_seat_top = chair.top_y
 	rotation.y = atan2(chair.facing.x, chair.facing.z)
 	if _gnome != null:
@@ -686,10 +693,16 @@ func _walk_to(point: Vector3, speed: float, delta: float) -> bool:
 	var to := Vector3(point.x - flat.x, 0.0, point.z - flat.z)
 	if to.length() < 0.15:
 		return true
-	# round the tables, never through them (the centre table above all)
-	var dir := TableAvoid.heading(get_tree(), flat, point)
-	if dir == Vector3.ZERO:
+	# round the tables, never through them (the centre table above all) — but the
+	# last step to a seat is straight: the detour keeps circling a chair that
+	# sits on the rim of the table's avoidance circle and he never arrives
+	var dir := Vector3.ZERO
+	if to.length() < 0.9:
 		dir = to.normalized()
+	else:
+		dir = TableAvoid.heading(get_tree(), flat, point)
+		if dir == Vector3.ZERO:
+			dir = to.normalized()
 	_walking = true
 	global_position = flat + dir * speed * delta
 	rotation.y = atan2(dir.x, dir.z)
