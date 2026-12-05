@@ -25,6 +25,7 @@ const Regulars := preload("res://scripts/tavern/regulars.gd")
 @onready var _parent: Node = get_parent()
 
 var _next_no := 0
+var _door_node: Node3D = null
 
 
 func _ready() -> void:
@@ -74,6 +75,14 @@ func _anchor_door() -> void:
 		return
 	var c := PropFit.aabb_of(d).get_center()
 	door = Vector3(c.x, 0.0, c.z)
+	_door_node = d
+	d.add_to_group("entrance_door")
+
+
+## Swings the entrance for one guest walking through it, then shuts it.
+func swing_door(open: bool) -> void:
+	if _door_node != null and _door_node.has_method("set_open"):
+		_door_node.set_open(open)
 
 
 func _schedule(after: float) -> void:
@@ -153,6 +162,8 @@ func _spawn(client: Dictionary, potion: bool, announce := false) -> bool:
 	cust.set_queue_no(_next_no)
 	_next_no += 1
 	Sfx.play("door_bell", door)
+	swing_door(true)
+	get_tree().create_timer(1.6).timeout.connect(swing_door.bind(false))
 	return true
 
 

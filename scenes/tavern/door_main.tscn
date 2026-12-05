@@ -5,5 +5,6 @@
 
 [node name="DoorMain" type="StaticBody3D"]
 script = ExtResource("1_door")
+open_angle_deg = -100.0
 
 [node name="Model" parent="." instance=ExtResource("2_glb")]

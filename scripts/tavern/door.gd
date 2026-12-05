@@ -29,6 +29,9 @@ var _open := false
 var _locked := false
 var _tween: Tween
 var _yaw0 := 0.0
+## Decorative entrance only: the dark "night" disc that shows while the leaf is
+## swung away, turning the faked doorway into an opening.
+var _hole: MeshInstance3D = null
 
 
 func _ready() -> void:
@@ -60,6 +63,22 @@ func interact(_player: Node) -> void:
 	Sfx.play("door", global_position)
 	if bell:
 		Sfx.play("door_bell", global_position)
+	_swing()
+
+
+## NPC passage: swings the leaf with no prompt, no lock and no sound of its own
+## (the caller voices the creak/bell). A decorative entrance uses this so guests
+## are seen walking through an opening door instead of clipping through a shut one.
+func set_open(open: bool) -> void:
+	if _open == open:
+		return
+	_open = open
+	_swing()
+
+
+func _swing() -> void:
+	if _hole != null:
+		_hole.visible = _open
 	var target := _yaw0
 	if _open:
 		target += deg_to_rad(open_angle_deg) * (1.0 if hinge_side == 0 else -1.0)
@@ -101,6 +120,38 @@ func _build() -> void:
 	var hinge_x: float = box.position.x if hinge_side == 0 else box.end.x
 	model.position -= Vector3(hinge_x, 0, 0)
 	if decorative:
+		# the imported map is a closed shell — the entrance leaf is flush with a
+		# solid wall. A dark disc at the leaf's spot, shown only while the leaf is
+		# swung away, turns the open doorway into a night-time opening instead of
+		# a bare wall (guests walk out of that darkness).
+		var disc := MeshInstance3D.new()
+		var cm := CylinderMesh.new()
+		cm.top_radius = maxf(box.size.x, box.size.y) * 0.46
+		cm.bottom_radius = cm.top_radius
+		cm.height = 0.02
+		disc.mesh = cm
+		var dmat := StandardMaterial3D.new()
+		dmat.albedo_color = Color(0.015, 0.012, 0.01)
+		dmat.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+		dmat.cull_mode = BaseMaterial3D.CULL_DISABLED
+		disc.material_override = dmat
+		disc.rotation.x = PI / 2.0
+		var gp := global_transform * (box.get_center() - Vector3(hinge_x, 0, 0))
+		var inward := -gp
+		inward.y = 0.0
+		if inward.length() > 0.01:
+			inward = inward.normalized()
+		else:
+			inward = Vector3.FORWARD
+		gp += inward * 0.05
+		disc.visible = false
+		# the swing turns this very node, so the "night" disc hangs in world
+		# space on the wall instead of riding the leaf.
+		disc.top_level = true
+		add_child(disc)
+		disc.global_position = gp
+		disc.global_rotation = Vector3(PI / 2.0, atan2(inward.x, inward.z), 0.0)
+		_hole = disc
 		return
 
 	var shape := BoxShape3D.new()

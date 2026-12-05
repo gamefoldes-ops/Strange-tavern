@@ -48,6 +48,7 @@ var chair: Node3D = null
 
 var _target := Vector3.ZERO
 var _leave_to := Vector3.ZERO
+var _door_asked := false
 var _bubble: Label3D
 var _wait_hint := ""
 var _body_color := Color(0.6, 0.5, 0.4)
@@ -249,9 +250,15 @@ func _physics_process(delta: float) -> void:
 		State.DRINK:
 			pass  # the tween drives this phase
 		State.LEAVE:
+			if not _door_asked and flat_dist_to(_leave_to) < 1.4:
+				_door_asked = true
+				var dn := get_tree().get_first_node_in_group("entrance_door")
+				if dn != null and dn.has_method("set_open"):
+					dn.set_open(true)
 			if _walk_to(_leave_to, WALK_SPEED, delta):
 				Sfx.play("door", _leave_to)
 				Sfx.play("door_bell", _leave_to)
+				_shut_door_soon()
 				queue_free()
 	if _gnome != null:
 		_gnome.set_walking(_walking and not is_seated())
@@ -492,6 +499,21 @@ func _release_chair() -> void:
 	if chair != null:
 		chair.release(self)
 		chair = null
+
+
+func flat_dist_to(p: Vector3) -> float:
+	return Vector2(global_position.x - p.x, global_position.z - p.z).length()
+
+
+## One guest has just vanished through the entrance: let the leaf fall back shut.
+func _shut_door_soon() -> void:
+	var dn := get_tree().get_first_node_in_group("entrance_door")
+	if dn == null:
+		return
+	var t := get_tree().create_timer(1.0)
+	t.timeout.connect(func() -> void:
+		if is_instance_valid(dn) and dn.has_method("set_open"):
+			dn.set_open(false))
 
 
 func _put_mug_in_hand() -> void:

@@ -27,8 +27,9 @@ shadow_enabled = true
 [node name="Map" parent="." instance=ExtResource("1_map")]
 
 [node name="DoorMain" parent="." instance=ExtResource("2_dmain")]
-transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0.7576, 1.1494, 3.5429)
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -1.2424, 1.1494, 3.5429)
 decorative = true
+hinge_side = 1
 
 [node name="DoorKitchen" parent="." instance=ExtResource("3_dsimple")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9775, 1.1928, -4.447)
